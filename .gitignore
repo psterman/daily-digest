@@ -1,0 +1,14 @@
+# 论坛账号凭证只在本地，绝不能入库
+config.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 本地生成的静态站点（云端每次重新生成并发布）
+output/
+
+# 编辑器 / 系统文件
+.DS_Store
+.idea/
+.vscode/

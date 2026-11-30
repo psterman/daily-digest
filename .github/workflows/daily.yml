@@ -1,0 +1,64 @@
+name: 每天生成 4D4Y 分类 RSS
+
+# 每天 UTC 00:00（北京时间 08:00）自动跑；也可在 Actions 页面手动触发
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # state.json 记录已抓过的帖子 ID。缓存必须跨 run 保留，
+      # 否则每次都会把同样的帖子当成"新帖"重复发布。
+      - name: 恢复抓取状态
+        uses: actions/cache@v4
+        with:
+          path: state.json
+          key: rss-state-${{ github.run_id }}
+          restore-keys: |
+            rss-state-
+
+      - name: 装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 装依赖
+        run: pip install curl_cffi beautifulsoup4 lxml
+
+      - name: 计算 Pages 订阅地址
+        id: site
+        run: |
+          OWNER="${{ github.repository_owner }}"
+          REPO="${{ github.event.repository.name }}"
+          if [ "$REPO" = "${OWNER}.github.io" ]; then
+            echo "base=https://${OWNER}.github.io/" >> "$GITHUB_OUTPUT"
+          else
+            echo "base=https://${OWNER}.github.io/${REPO}/" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 生成 RSS
+        env:
+          HIPDA_COOKIE: ${{ secrets.HIPDA_COOKIE }}
+          HIPDA_USER: ${{ secrets.HIPDA_USER }}
+          HIPDA_PASS: ${{ secrets.HIPDA_PASS }}
+          RSS_FID: '2'
+          RSS_BOARD_NAME: Discovery
+          RSS_PUBLIC_BASE: ${{ steps.site.outputs.base }}
+          RSS_SHARECODE: ''
+        run: python build_rss.py
+
+      - name: 发布到 GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./output
+          publish_branch: gh-pages
+          keep_files: false

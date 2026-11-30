@@ -1,0 +1,14 @@
+{
+  "base": "https://www.4d4y.com/forum",
+  "boards": [
+    { "fid": 2, "name": "Discovery" },
+    { "fid": 6, "name": "汽车" },
+    { "fid": 7, "name": "投资" }
+  ],
+  "cookie": "",
+  "username": "",
+  "password": "",
+  "max_items": 20,
+  "fetch_body": true,
+  "max_body_chars": 6000
+}
