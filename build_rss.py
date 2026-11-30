@@ -303,7 +303,27 @@ def main():
         if str(k).isdigit() and f"{k}:all" not in state:
             state[f"{k}:all"] = state[k]
 
-    all_items, seen_guid = [], set()
+    all_items, seen_guid, body_cache = [], set(), {}
+
+    def fetch_body(tid, link):
+        """同一帖只抓一次；正文为空时重试，避免限流时只剩标题。"""
+        if tid in body_cache:
+            return body_cache[tid]
+        for attempt in range(3):
+            try:
+                rr = s.get(link, timeout=30)
+                ps = BeautifulSoup(decode(rr.content), "lxml")
+                body = parse_thread_body(ps, int(cfg.get("max_body_chars", 6000)))
+                if body:
+                    body_cache[tid] = body
+                    time.sleep(0.6)
+                    return body
+            except Exception:
+                pass
+            time.sleep(1.5 * (attempt + 1))
+        body_cache[tid] = ""
+        return ""
+
     for b in boards:
         fid, name = str(b["fid"]), b["name"]
         key = board_state_key(b)
@@ -327,15 +347,7 @@ def main():
         items = []
         for tid, title in new:
             link = f"{base}/viewthread.php?tid={tid}"
-            body = ""
-            if cfg.get("fetch_body", True):
-                try:
-                    rr = s.get(link, timeout=30)
-                    ps = BeautifulSoup(decode(rr.content), "lxml")
-                    body = parse_thread_body(ps, int(cfg.get("max_body_chars", 6000)))
-                except Exception as e:
-                    body = f"(正文抓取失败: {e})"
-                time.sleep(0.25)
+            body = fetch_body(tid, link) if cfg.get("fetch_body", True) else ""
             items.append({
                 "tid": tid, "title": title, "link": link, "body": body or title,
                 "date": datetime.now(timezone.utc),

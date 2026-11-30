@@ -21,9 +21,9 @@ jobs:
         uses: actions/cache@v4
         with:
           path: state.json
-          key: rss-state-${{ github.run_id }}
+          key: rss-state-v2-${{ github.run_id }}
           restore-keys: |
-            rss-state-
+            rss-state-v2-
 
       - name: 装 Python
         uses: actions/setup-python@v5
