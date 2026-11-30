@@ -1,0 +1,22 @@
+{
+  "fid": 2,
+  "name": "全部",
+  "max_items": 30,
+  "types": [
+    { "typeid": 9, "name": "聚会" },
+    { "typeid": 33, "name": "汽车" },
+    { "typeid": 38, "name": "大杂烩" },
+    { "typeid": 40, "name": "助学" },
+    { "typeid": 56, "name": "Discovery" },
+    { "typeid": 57, "name": "投资" },
+    { "typeid": 58, "name": "职场" },
+    { "typeid": 65, "name": "文艺" },
+    { "typeid": 66, "name": "版喃" },
+    { "typeid": 67, "name": "显摆" },
+    { "typeid": 79, "name": "晒物劝败" },
+    { "typeid": 81, "name": "装修" },
+    { "typeid": 82, "name": "推片" },
+    { "typeid": 39, "name": "YY" },
+    { "typeid": 19, "name": "站务" }
+  ]
+}

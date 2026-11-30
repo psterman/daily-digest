@@ -49,8 +49,6 @@ jobs:
           HIPDA_COOKIE: ${{ secrets.HIPDA_COOKIE }}
           HIPDA_USER: ${{ secrets.HIPDA_USER }}
           HIPDA_PASS: ${{ secrets.HIPDA_PASS }}
-          RSS_FID: '2'
-          RSS_BOARD_NAME: Discovery
           RSS_PUBLIC_BASE: ${{ steps.site.outputs.base }}
           RSS_SHARECODE: ''
         run: python build_rss.py

@@ -34,6 +34,7 @@ from bs4 import BeautifulSoup
 
 HERE = Path(__file__).resolve().parent
 CONFIG = HERE / "config.json"
+BOARDS_FILE = HERE / "boards.json"
 STATE = HERE / "state.json"
 OUT = HERE / "output"
 ARCHIVE = OUT / "archive"
@@ -50,11 +51,39 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 
 # ---------- 配置 / 会话 ----------
 
+def board_url(base, b):
+    fid = str(b["fid"])
+    url = f"{base}/forumdisplay.php?fid={fid}"
+    if b.get("typeid"):
+        url += f"&filter=type&typeid={b['typeid']}"
+    return url
+
+
+def board_filename(b):
+    return (f"type-{b['typeid']}.xml" if b.get("typeid")
+            else f"board-{b['fid']}.xml")
+
+
+def board_state_key(b):
+    return f"{b['fid']}:{b.get('typeid', 'all')}"
+
+
 def load_config():
     # 云端环境没有 config.json：凭证由 HIPDA_* 环境变量提供。
     cfg = json.loads(CONFIG.read_text("utf-8")) if CONFIG.exists() else {}
     cfg.setdefault("base", os.environ.get("RSS_BASE", "https://www.4d4y.com/forum"))
-    # 兼容旧版单板块配置 / 云端单板块环境变量
+    # boards.json（无凭证）定义多个订阅源：全量 + 每个分类独立 feed
+    if "boards" not in cfg and BOARDS_FILE.exists():
+        bc = json.loads(BOARDS_FILE.read_text("utf-8"))
+        fid = int(bc.get("fid", 2))
+        cfg["boards"] = [{"fid": fid, "name": bc.get("name", "全部"),
+                          "max_items": bc.get("max_items", 30)}]
+        cfg["boards"] += [
+            {"fid": fid, "name": t["name"], "typeid": int(t["typeid"]),
+             "max_items": int(t.get("max_items", bc.get("max_items", 30)))}
+            for t in bc.get("types", [])
+        ]
+    # 兼容旧版单板块配置 / 环境变量
     if "boards" not in cfg:
         cfg["boards"] = [{
             "fid": int(os.environ.get("RSS_FID", cfg.get("fid", 2))),
@@ -210,8 +239,8 @@ def build_index(cfg, boards, total, today):
     main_url = html.escape(PUBLIC_BASE + "feed.xml" + q, quote=True)
     rows, discovery = [], []
     for b in boards:
-        fid, name = str(b["fid"]), b["name"]
-        url = html.escape(PUBLIC_BASE + f"board-{fid}.xml" + q, quote=True)
+        name = b["name"]
+        url = html.escape(PUBLIC_BASE + board_filename(b) + q, quote=True)
         rows.append(f"<li><b>{html.escape(name)}</b>：<code>{url}</code>　<a href=\"{url}\">打开</a></li>")
         discovery.append(
             f'<link rel="alternate" type="application/rss+xml" '
@@ -269,12 +298,18 @@ def main():
             state = json.loads(STATE.read_text("utf-8"))
         except Exception:
             state = {}
+    # 旧版 state 用纯 fid 作 key，迁移到「fid:all」，避免全量源重复发老帖
+    for k in list(state):
+        if str(k).isdigit() and f"{k}:all" not in state:
+            state[f"{k}:all"] = state[k]
 
-    all_items = []
+    all_items, seen_guid = [], set()
     for b in boards:
         fid, name = str(b["fid"]), b["name"]
-        print(f"[板块 {name}] 抓取中...")
-        url = f"{base}/forumdisplay.php?fid={fid}"
+        key = board_state_key(b)
+        url = board_url(base, b)
+        limit = int(b.get("max_items", max_items))
+        print(f"[{name}] 抓取中...")
         try:
             r = s.get(url, timeout=30)
             if "Just a moment" in r.text or r.status_code != 200:
@@ -285,8 +320,8 @@ def main():
         except Exception as e:
             print(f"  跳过：{e}")
             continue
-        seen = set(state.get(fid, []))
-        new = [t for t in threads if t[0] not in seen][:max_items]
+        seen = set(state.get(key, []))
+        new = [t for t in threads if t[0] not in seen][:limit]
         print(f"  {len(threads)} 帖，其中新帖 {len(new)}")
 
         items = []
@@ -304,16 +339,20 @@ def main():
             items.append({
                 "tid": tid, "title": title, "link": link, "body": body or title,
                 "date": datetime.now(timezone.utc),
-                "guid": f"4d4y-{fid}-{tid}",
+                "guid": f"4d4y-{key}-{tid}",
                 "cats": [name, today],
             })
-        state[fid] = sorted(seen | {t[0] for t in new})
+        state[key] = sorted(seen | {t[0] for t in new})
         if items:
+            filename = board_filename(b)
             n = build_feed(
-                f"4D4Y · {name}", url, f"{name} 板块当天新帖（纯文字）",
-                items, OUT / f"board-{fid}.xml")
-            print(f"  生成 board-{fid}.xml（{n} 条）")
-        all_items.extend(items)
+                f"4D4Y · {name}", url, f"{name} 当天新帖（纯文字）",
+                items, OUT / filename)
+            print(f"  生成 {filename}（{n} 条）")
+        for it in items:
+            if it["guid"] not in seen_guid:
+                seen_guid.add(it["guid"])
+                all_items.append(it)
 
     all_items.sort(key=lambda x: x["date"], reverse=True)
     build_feed(

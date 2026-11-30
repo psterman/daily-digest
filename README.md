@@ -11,10 +11,14 @@ RSS 是静态文件。每天定时跑一次脚本 → 生成新的 feed → 上�
 
 | 地址 | 内容 |
 |---|---|
-| `feed.xml` | 全部板块当天新帖汇总（每条带板块+日期 category） |
-| `board-<fid>.xml` | 单个板块独立订阅，如 `board-2.xml` = Discovery |
+| `feed.xml` | 全部订阅源当天新帖汇总（去重，每条带分类+日期 category） |
+| `board-<fid>.xml` | 单个板块全量订阅，如 `board-2.xml` = 板块 2 全部主题分类 |
+| `type-<typeid>.xml` | 单个主题分类订阅，如 `type-56.xml` = Discovery |
 | `archive/feed-YYYY-MM-DD.xml` | 按天归档快照 |
-| `index.html` | 订阅说明页（GitHub Pages 首页） |
+| `index.html` | 订阅说明页，列出所有可选地址（GitHub Pages 首页） |
+
+用户按需订阅：想看全部就订 `feed.xml`，只想看某个分类就订对应的 `type-<typeid>.xml`。
+分类清单和编号在 `boards.json`，改完重新跑一次即可增减订阅源，不需要动凭证。
 
 ## 已验证
 
