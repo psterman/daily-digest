@@ -244,10 +244,10 @@ def build_index(cfg, boards, total, today):
         rows.append(f"<li><b>{html.escape(name)}</b>：<code>{url}</code>　<a href=\"{url}\">打开</a></li>")
         discovery.append(
             f'<link rel="alternate" type="application/rss+xml" '
-            f'title="4D4Y · {html.escape(name, quote=True)}" href="{url}">')
+            f'title="每日精选 · {html.escape(name, quote=True)}" href="{url}">')
     discovery.insert(
         0, f'<link rel="alternate" type="application/rss+xml" '
-           f'title="4D4Y 每日新帖（全部板块）" href="{main_url}">')
+           f'title="每日精选 · 全部汇总" href="{main_url}">')
     links = "\n".join(discovery)
     rows_html = "\n".join(rows)
     share_hint = (f"（必须带 <code>?sharecode={PUBLIC_SHARECODE}</code>；只填域名会被拒绝）"
@@ -255,12 +255,12 @@ def build_index(cfg, boards, total, today):
     archive_hint = "（同样需要带分享码）" if PUBLIC_SHARECODE else ""
     doc = f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>4D4Y 每日新帖 RSS</title>
+<title>每日精选 RSS</title>
 {links}
 <style>body{{font-family:system-ui;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.7;color:#222}}
 a{{color:#185fa5}} code{{background:#f2f2f2;padding:2px 6px;border-radius:4px;word-break:break-all}}</style></head>
 <body>
-<h1>4D4Y 每日新帖 · RSS 订阅</h1>
+<h1>每日精选 · RSS 订阅</h1>
 <p>每天自动更新（{today} 生成，共 {total} 条）。纯文字，为阅读器优化。无需登录、无需装插件。</p>
 <h2>订阅地址</h2>
 <ul>
@@ -346,7 +346,7 @@ def main():
         if items:
             filename = board_filename(b)
             n = build_feed(
-                f"4D4Y · {name}", url, f"{name} 当天新帖（纯文字）",
+                f"每日精选 · {name}", url, f"{name} 当天新帖（纯文字）",
                 items, OUT / filename)
             print(f"  生成 {filename}（{n} 条）")
         for it in items:
@@ -356,11 +356,11 @@ def main():
 
     all_items.sort(key=lambda x: x["date"], reverse=True)
     build_feed(
-        "4D4Y · 每日新帖（全部板块）", base + "/",
+        "每日精选 · 全部汇总", base + "/",
         "所有订阅板块当天新帖汇总，按板块分类",
         all_items, OUT / "feed.xml")
     build_feed(
-        f"4D4Y · {today} 归档", base + "/",
+        f"每日精选 · {today} 归档", base + "/",
         f"{today} 当天新帖快照",
         all_items, ARCHIVE / f"feed-{today}.xml")
     build_index(cfg, boards, len(all_items), today)
