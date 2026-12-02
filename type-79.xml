@@ -3,718 +3,271 @@
 <title>每日精选 · 晒物劝败</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=79</link>
 <description>晒物劝败 当天新帖（纯文字）</description>
-<lastBuildDate>Tue, 01 Dec 2026 13:19:45 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 19:23:17 +0000</lastBuildDate>
 <language>zh-CN</language>
 <item>
-<title>最近森海HD6xx系列耳机好价</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3478881</link>
-<guid isPermaLink='false'>4d4y-2:79-3478881</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:14 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
+<title>10g EPON 光猫 用上了Ponwrt，美滋滋了</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3478947</link>
+<guid isPermaLink='false'>4d4y-2:79-3478947</guid>
+<pubDate>Wed, 02 Dec 2026 19:23:02 +0000</pubDate>
+<category>晒物劝败</category><category>2026-12-02</category>
 <description><![CDATA[
-近期天猫国际森海HD650好价 ，黑五期间 ，我1650左右到手了。
-人声神器
-下载
-(1.76 MB)
-2026-12-1 19:48
+本帖最后由 一米一米 于 2026-12-2 12:42 编辑
+换过光猫的难度都不大。  主要是openwrt的网络设备的设置比较繁琐
+桥接的参考这里 ：
+恩山
+我高价买的1G ram的改好散热的 XG-040G-MD
+目前唯一的问题是 软路由下的PC 不能直接通过唯一的wan口管理 光猫了。 丢给AI给我了的解决方案，我还没有时间折腾
+华为的光猫可以BS见了
+忘记说了，湖北电信EPON   300M 异地宽带
 ]]></description>
 </item>
 <item>
-<title>闲鱼捡垃圾之kinesis剪线机械键盘修复+改装优联键盘</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3250612</link>
-<guid isPermaLink='false'>4d4y-2:79-3250612</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:15 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
+<title>搞了个云电脑机顶盒</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3436776</link>
+<guid isPermaLink='false'>4d4y-2:79-3436776</guid>
+<pubDate>Wed, 02 Dec 2026 19:23:03 +0000</pubDate>
+<category>晒物劝败</category><category>2026-12-02</category>
 <description><![CDATA[
-本帖最后由 zoneice 于 2024-1-21 15:18 编辑
-闲鱼捡垃圾之kinesis机械键盘
-kinesis最出名的是人体工学键盘kinesis advantage系列，但是两个问题，一个是贵，一个是大
-kinesis advantage 360 Pro：
-https://zhuanlan.zhihu.com/p/617641912
-下载
-(1015.06 KB)
-2024-1-15 15:28
-（图转发自知乎）
-kinesis advantage2：
-https://www.zhihu.com/question/59649301
-下载
-(16.51 KB)
-2024-1-15 15:29
-（图转发自知乎）
-【官方双语】能掰成两半的游戏键盘！？Kinesis Freestyle Edge评测 #linus谈科技_哔哩哔哩_bilibili
-闲鱼上比较便宜的kinesis有一些剪线键盘，有分体键盘系列，如kb700（kinesis freestyle）、 kb800（kinesis freestyle2）、kb900（kinesis freestyle pro）、kb950（kinesis freestyle edge），其中kb900和kb950是cherry轴的机械键盘，可以用来改装或者换轴，kb700和kb800不是现行的机械轴，没啥可玩性
-另外一类是是数字机械键盘， low-force usb keypad with hub
-重点介绍kb900（kinesis freestyle pro）和kinesis low-force usb keypad with hub
-kb900是一个分体键盘，闲鱼剪线键盘大概120左右能拿到一套，pcb是好的话只需要接下线就行，坏的也没事，飞线改优联。
-其实更希望是坏的，直接割了原有走线飞线优联就行了，想咋安排按键都行。测试发现pcb是好的，直接接线吧，usb端口比较简单，按它原有的线序找根键盘线过来调一下线序插上就行，或者和我一样改成键线分离的，两个键盘之间的连线就麻烦一点，原来键盘的连接线看着不粗，但是这个线是20芯的，如果原来键盘留的线太短那基本很难操作。我是按对应颜色焊接好连线用pdd上1.68买的1米长买的最细的热缩管比牙签细一半的那种保护加绝缘了一下。焊好连接线就可以用了，分体键盘手感还挺别致的，手可以按自己的想法随意摆放。
-还有就是，这个键盘还有配置软件，研究发现，全键都可以自定义，这点太牛了，基本达到了via的基础，比如我习惯用分裂空格，左侧空格，右侧删除，这下可以完美的实现，而且，这个改键不需要软件后台运行，也就是改键是写入键盘中的，而且通过fn键还有锁定层切换功能，跪拜中。。。
-下载
-(767.7 KB)
-2024-1-15 15:19
-下载
-(2.5 MB)
-2024-1-15 13:17
-下载
-(3.22 MB)
-2024-1-15 13:17
-下载
-(3.05 MB)
-2024-1-15 13:17
-下载
-(859.04 KB)
-2024-1-15 15:19
-下载
-(212.95 KB)
-2024-1-15 13:23
-下载
-(205.21 KB)
-2024-1-15 13:32
-01.18更新：拿实木踢脚线手切了个掌托，非常舒适
-下载
-(473.76 KB)
-2024-1-18 13:58
-键盘设置
-下载
-(325.45 KB)
-2024-1-15 17:22
-下载
-(318.44 KB)
-2024-1-15 17:22
-下面是kinesis low-force usb keypad with hub 数字机械键盘
-下载
-(178.29 KB)
-2024-1-15 15:38
-这个也是剪线的，闲鱼最低40包邮可以拿到，其实长的差不多的还有goldtouch等等一些国外的洋垃圾
-下载
-(395.27 KB)
-2024-1-15 15:38
-比较喜欢kinesis的一点是他的键位，0和+和确认键都是常见的大键，比较好配键帽，相比之前我发帖的用阿米洛试轴器键盘改的数字键盘友好太多，那个24键键盘实在是不好配键帽
-https://www.4d4y.com/forum/viewthread.php?tid=3203354
-阿米洛试轴器键盘
-下载
-(3.34 MB)
-2024-1-15 15:34
-下载
-(2.88 MB)
-2024-1-15 15:34
-kinesis数字机械键盘按出厂时间能分两类，大概08年以前的用料比较好，轴感觉是焦茶，pcb做工很可以，而且我拿到的两个08年前的都是好的，接一下usb或者改一下键线分离就可以用，两个usb hub都是好的，虽然插不了啥大设备，用个普通U盘还是可以的。需要注意的是二极管是在樱桃轴里面的，拆轴下来稍微麻烦点，为了以后拆换轴方便我把二极管从轴里拆出来，剪短后焊到了pcb的后面
-下载
-(2.92 MB)
-2024-1-15 13:16
-下载
-(2.43 MB)
-2024-1-15 13:16
-下载
-(1.85 MB)
-2024-1-15 13:16
-下载
-(3.15 MB)
-2024-1-15 13:16
-下载
-(2.93 MB)
-2024-1-15 13:16
-下载
-(2.68 MB)
-2024-1-15 13:16
-下载
-(3.26 MB)
-2024-1-15 13:16
-下载
-(2.98 MB)
-2024-1-15 13:16
-下载
-(286.81 KB)
-2024-1-16 06:44
-下载
-(3.81 MB)
-2024-1-15 13:16
-10年以后的pcb明显做工简陋，而且拿到的3个全是坏的，当然坏的也是有好处的，直接拆轴割线飞优联，两个年份的外壳基本没有区别，可能下面有个小圆标上能看出来，但是也不好说，是不是完好也不好说，全凭运气。小键盘飞线好优联后作为60佩列的辅助是再好不过。角度不可调的问题也好解决，一根2.5/4平方的单铜线就能搞定，随意调整角度。
-下载
-(4.3 MB)
-2024-1-15 15:44
-下载
-(3.53 MB)
-2024-1-15 13:16
-下载
-(3.04 MB)
-2024-1-15 13:16
-下载
-(4.29 MB)
-2024-1-15 13:16
-下载
-(2.41 MB)
-2024-1-16 06:40
-下载
-(2.78 MB)
-2024-1-15 13:16
-下载
-(4.74 MB)
-2024-1-15 13:17
-下载
-(2.47 MB)
-2024-1-16 06:44
-下载
-(3.49 MB)
-2024-1-15 13:17
-下载
-(3.69 MB)
-2024-1-15 13:17
-下载
-(2.6 MB)
-2024-1-15 14:07
-ps：关于优联主控的选择，我是喜欢用k270，无他，便宜好用，12块一个，50块包邮5个，虽然不支持flow，没有多设备切换，不支持蓝牙，但是真的稳，而且键位比较全且正常，还有好多快捷按键，尤其是有计算器的快捷键，这点对于改数字机械键盘尤为重要，可以在数字键盘上一键呼出计算器，我是设置在了左上角，下面是esc，右上角是删除键，超级方便（下面第二个图是焊接用的背面反向键位图，真实键位要左右反过来）。如果需要flow的话可以用K375s主控比较贵一些，而且飞线可能比较困难了，那个是用fpc软排线链接。
-焊接其实没有任何难度，提前把背面的键位图打印出来，先飞主控，再把同矩阵的一个一个键脚连起来就行
-下载
-(263.47 KB)
-2024-1-15 14:05
-下载
-(138.8 KB)
-2024-1-15 14:05
-ps2：飞线优联主控对于数字键盘/87键/84键/98键/104键都不是太多大问题，对于60%的键盘麻烦就大了，60 %配列没有F区导致好多按键是带有两个按键功能的，开始是想画pcb解决的，但是pcb原理图和基础的pcb好画，布线实在是太麻烦，这么小的空间24条线还要绕轴，嘉立创的自动布线解决不了。于是想出了简单的笨方法，把涉及层的按键单独画了一个小板，这样虽然还是飞线，但是部分按键是可以一键两用的，和poker是一样的
-板子好画，但是3157芯片太小，真的和大米粒差不多，还有6个脚，用大刀头焊接真是废了一番功夫，焊完了下定决心再也不焊，也是因为这点后来才买了热风枪
-从焊好pcb到现在快半年也没有真正焊到键盘上，只是测试都没问题，飞线实在是太麻烦，而且我还是想用分裂空格，这个对定位板和pcb都有一定要求，手上没有合适的，拿现有的键盘手工切感觉不容易切割那么完美就先搁置一边了
-下载
-(60.88 KB)
-2024-1-15 15:02
-下载
-(104.68 KB)
-2024-1-15 14:59
-下载
-(202.33 KB)
-2024-1-15 15:02
-下载
-(6.8 MB)
-2024-1-15 14:26
-下载
-(3.39 MB)
-2024-1-15 14:25
-下载
-(659.54 KB)
-2024-1-15 14:32
-ps3：飞线优联直接飞轴脚方便一些，但是换轴不易，在原键盘没有热插拔轴座的情况下还是有解决的方法的，就是先焊内爪簧，再把优联飞到内爪簧外壳上，技术上没难度，只是内爪簧外面是封底的铜鸡眼，里面爪簧材质是铍铜，加热有毒，焊接一方面要用风扇通风，另外一方面焊接时间一定要短
-下载
-(48.04 KB)
-2024-1-15 22:01
-下载
-(47.9 KB)
-2024-1-15 22:01
-ps4：飞线优联机械键盘的优缺点
-优点在于优联主控，省电，稳定，如果同时用着罗技优联的鼠标就更方便，一个6通道适配器就能搞定。而且优联键盘唤醒休眠的电脑很快，秒醒，优联连接也是秒连接，不嫌麻烦不用时关了，用的时候再开也绝不耽误事。耗电方面更是值得称赞，我小键盘里用的都是一片2032纽扣电池，已经用了4个月以上，没有任何电量忧虑。
-缺点也不少，首先也在于优联主控，由于k270，k375s都是薄膜键盘，没有6键无冲和全键无冲，就算焊上二极管也没有用，这点对游戏玩家不太友好，办公没有影响。
-其次在于价格，哪怕都是手工作业，这些组合起来也不比买个魔蛋2.4G或者蓝牙键盘便宜，我之前换过轴的魔蛋蓝牙数字机械键盘才卖了40的。剪线键盘40，优联主控10，我用的是G黄p机械轴1*21也算20，碰上便宜的可能0.5一粒一共10，开关、电池和电池仓轴下垫加pcb下面隔音垫10-15如果加夹心棉要再加几块，焊接辅料和飞线的线材就都不算钱，差不多80-90的基础成本，当然本着能省尽省的前提，不换轴还用樱桃茶轴能省一点，轴下垫还是别省，能稍微改良一点茶轴敲钢板的声音，我改小键盘是一直没用夹心棉，具体差别还真没有实际对比过。但是能够明确的一点，由于结实厚重的钢板（我还喷了下自喷漆）不会出现软弹的感觉和木鱼声的。
-最后时间上，拆轴0.5小时，切割处理pcb0.5小时，焊接1小时，最后打孔安装电池开关0.5小时，差不多3个小时才能搞定，耗费半天时间，就当娱乐下还是可以的。实际上我有三个键盘是重新喷了下钢板，这个需要凉一晚上，所以得分成两个半天来改装，头天拆轴切pcb，喷定位板，第二天焊轴飞线。
-]]></description>
-</item>
-<item>
-<title>电工来玩个拆机45W充电宝主板</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3470952</link>
-<guid isPermaLink='false'>4d4y-2:79-3470952</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:16 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-本帖最后由 面包哥 于 2026-10-10 20:02 编辑
-下载
-(298.82 KB)
-2026-10-10 18:56
-充电宝45w的不多见。
-多多和淘宝上，现在有个8.8的拆机板，装二节21700。
-可以打印外壳自己组一个。
-进阶：组可换电池的45W充电宝：这样带上二节3c电池能上飞机
-]]></description>
-</item>
-<item>
-<title>有关注旧能源家用MPV 的可以关注一下现代库斯途</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3470665</link>
-<guid isPermaLink='false'>4d4y-2:79-3470665</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:17 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-现在价格大概是 12 万多到 15 万多，顶配也就差不多奥德赛丐版的价格，韩国车配置可比日系良心多了。唯一的缺点就是纯油而不是混动，但现代发动机和 8AT 也是皮实耐造。
+本帖最后由 272572256 于 2026-8-26 15:26 编辑
+非常nice，流畅小巧，rk3528+2+32g配置，卖家刷好安卓9加当贝，就是价格相比以前涨了不少，这个110
+[attach]6073297[/attach]
+[attach]6073298[/attach]
+[attach]6073299[/attach]
+[attach]6073300[/attach]
 论坛助手
 ]]></description>
 </item>
 <item>
-<title>本坛 邵佳一 你给我出来！</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3469790</link>
-<guid isPermaLink='false'>4d4y-2:79-3469790</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:18 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
+<title>自己换厨房水龙头方便用上的工具</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3462311</link>
+<guid isPermaLink='false'>4d4y-2:79-3462311</guid>
+<pubDate>Wed, 02 Dec 2026 19:23:04 +0000</pubDate>
+<category>晒物劝败</category><category>2026-12-02</category>
 <description><![CDATA[
-邵佳一 带队近两场8球惨败且1球未进
-踢巴勒斯坦一个战乱中的国家，估计还不如一个县大，居然 0:5！
-你赶紧下课吧。
-叫 邵佳二 上来！
+下载
+(130.98 KB)
+2026-8-15 13:06
+wd40专攻拧不下来的
+套筒样水龙头拧位置不方便的。
+收工
+下载
+(95.26 KB)
+2026-8-15 13:07
 ]]></description>
 </item>
 <item>
-<title>买的显示器增高架到了，很满意，顺便给xhalf升个固件</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3469971</link>
-<guid isPermaLink='false'>4d4y-2:79-3469971</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:19 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
+<title>看到一个好玩的，学而思编程掌机</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3457102</link>
+<guid isPermaLink='false'>4d4y-2:79-3457102</guid>
+<pubDate>Wed, 02 Dec 2026 19:23:05 +0000</pubDate>
+<category>晒物劝败</category><category>2026-12-02</category>
 <description><![CDATA[
+我在想，这玩意可以让孩子玩 ai 编程，然后编程的成果在这个机器上去跑，这样如果搞出个什么小游戏孩子肯定有成就感。
+我是小白，所以来问问有没有懂的大佬
 下载
-(916.51 KB)
-2026-10-4 10:34
-买的是桌上森林z30pro 60厘米内置了灯带的版本，配我的电脑桌大小刚刚好，顺便给吃灰了大半年的富士xhalf升级了固体然后继续吃灰。
-有人奇怪为啥我不用显示器支架，在本来就拥挤的桌面多放一个增高架也显得不是很清爽，看看我电脑桌的侧面就知道了：因为桌子的后半部分是置物空间。所以我的电脑桌是不像其他的在网上晒桌搭的帖主和桌子那样是一个平面的，好处是可以归置一些乱七八糟的常用的小东西，但坏处就是显示器大了就放不进去了，同时也用不了显示器支架了。虽然说现在的经济能力也可以换一个电动升降电脑桌，但毕竟这桌子也没坏不是么？先用着吧，毕竟我不是重度的电脑工作者或用户，只是在休息的时候刷刷论坛之类还是习惯用电脑而已。
-我的电脑桌侧面
-下载
-(647.06 KB)
-2026-10-4 10:42
-iOS fly ~
-]]></description>
-</item>
-<item>
-<title>给老婆买了90pro</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3469561</link>
-<guid isPermaLink='false'>4d4y-2:79-3469561</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:20 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-原来的60确实发热严重，续航尿崩。这下应该能好好过个国庆了
-下载
-(755.81 KB)
-2026-10-1 12:40
-下载
-(713.36 KB)
-2026-10-1 12:40
-iOS fly ~
-]]></description>
-</item>
-<item>
-<title>宁静的夏天之vivo X Fold6蓝洞1T版</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3455367</link>
-<guid isPermaLink='false'>4d4y-2:79-3455367</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:22 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-那个摄影师套装版要稍晚，传闻大盒子需要修正。那就分开搞吧。
-下载
-(473.66 KB)
-2026-6-29 17:13
-下载
-(255.68 KB)
-2026-6-29 17:13
-下载
-(284.61 KB)
-2026-6-29 17:13
-]]></description>
-</item>
-<item>
-<title>德亚1508的iloudmm到货</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3435385</link>
-<guid isPermaLink='false'>4d4y-2:79-3435385</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:23 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-当时1100不到买的  转手卖了  买了mtm
-]]></description>
-</item>
-<item>
-<title>近期选择按摩椅-最后选择了奥佳华7589plus</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3396249</link>
-<guid isPermaLink='false'>4d4y-2:79-3396249</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:24 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-上次去了腾势的4s店保养，在他们那按摩椅坐了蛮久的，按着按着还睡着了，，，越发觉得按摩椅是好东西。
-然后研究了一番，貌似奥佳华 7508pro+什么挺热门，4800左右。
-但是心里没有底，然后就去实体店想试试，结果实体店并没有这款，试了几款，貌似性价比来讲  7598plus挺好，不过真贵  26000之类，实体店有款1万左右的好像也不舒服，结果就很担心7508买回来不舒服。。。。所以种草了7598plus
-也去隔壁试了荣泰的，很很贵，力度比安佳华的大，但是外观有点土。。。
-咸鱼一搜 7598plus好像有18000左右的，虽然很贵   但是    这个是试过的，今天终于下单了
-健康最重要，等待我到货后评测。
-]]></description>
-</item>
-<item>
-<title>湖南移动全民百G礼包网龄版活动相当优惠，有8元保号套餐的赶紧上</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3467782</link>
-<guid isPermaLink='false'>4d4y-2:79-3467782</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:25 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-过去6个月的平均消费加10元档，可以加90G全国流量和1000分钟通话，500条短信。加15元档，可以加200G全国流量和2000分钟通话，1000条短信。
-本质就是保底消费6个月平均话费+升档额度，例如我是8元套餐，过去6个月的平均消费是15元/月，我参加了15元档活动，那么以后每个月的最低消费就是30元，不足30元按30元扣费，超过30元按实际扣费。
-下载
-(372.83 KB)
-2026-9-20 08:06
-下载
-(456.99 KB)
-2026-9-20 08:06
-下载
-(453.13 KB)
-2026-9-20 08:06
-iOS fly ~
-]]></description>
-</item>
-<item>
-<title>相见恨晚的剃须刀</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3464428</link>
-<guid isPermaLink='false'>4d4y-2:79-3464428</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:26 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-下载
-(2.15 MB)
-2026-8-29 14:14
-下载
-(2.21 MB)
-2026-8-29 14:15
-下载
-(2.22 MB)
-2026-8-29 14:15
-之前用了好多年的博朗弄丢了，前几天在D版看到网友发帖，就顺手下单了，唯品会新人券，加上签到给的几块钱，64顺丰送到手。
-装入电池手感正好，确实好用，复古又小巧
-]]></description>
-</item>
-<item>
-<title>有些东西，在诞生的那一刻起就注定会有一席之地</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3467741</link>
-<guid isPermaLink='false'>4d4y-2:79-3467741</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:27 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-比如：白色的锤子
-下载
-(4.38 MB)
-2026-9-19 21:21
-下载
-(4.53 MB)
-2026-9-19 21:21
-下载
-(5.22 MB)
-2026-9-19 21:21
-]]></description>
-</item>
-<item>
-<title>冰块自由~~~~</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3467175</link>
-<guid isPermaLink='false'>4d4y-2:79-3467175</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:28 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-我平时喜欢喝冰镇的饮料，但经常忘记事先在冰箱里冰冰块。
-我弟买的冰箱带制冰功能，但他说比较麻烦，不怎么用。
-今年暑假我终于入了一款惠康制冰机，和空气炸锅差不多大小，
-6~7分钟左右出第一批冰块，冰壁比较薄，第二批就正常了。
-用了一阵子，效果比较好，推荐败家~~~
-]]></description>
-</item>
-<item>
-<title>刚刚看了韩路的小米新车视频，感觉有些地方还是挺 low 的</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3465942</link>
-<guid isPermaLink='false'>4d4y-2:79-3465942</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:29 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-本帖最后由 pink.floyd 于 2026-9-8 22:53 编辑
-首先，我先赞一个，毕竟是车确实花了很多心思把床做平，也确实做平了，这应该给很多厂商新的启示。后排座椅设计完全向纯平大床妥协，没有传统的座椅包裹性支撑之类的设计了。
-我感觉 low 的位置，就是最后一排的板子，放平可以填平后备箱，不同角度伸起来可以释放行李箱和作为床的靠背。但这个结构形式实在一言难尽，就是在后面装了左右两个支撑架，上面撑杆，光左右支架就占了宝贵的行李空间，还特别突兀，就像自己加装 diy 的一模一样，没有完成度可言！
-升顶帐篷有超声波雷达，需要人远离车辆才可以操作。这是安全设计，收回过程也有设计，篷布会往中间收缩，不会在边缘夹住，但大风天气如何保证篷布收缩到位，这个我打个问号。
-后排靠枕电动放倒设计不错，把成床的过程变优雅了，不用一个个去拔靠枕，还需要有地方收纳。
-升顶后可以升高车顶空间，整个人在车内完全直立还有富余，这个感觉很棒，实用意义个人感觉超过车顶帐篷本身。
-有一个三折垫子，用来铺在升顶上面填补下陷部分，但这个垫子看样子要放在后备箱里面，有点尴尬，而且会被行李污染。
-至于有些配件，比如桌板之类，都是独立配件，平时不知道收纳在哪里，我感觉也是完成度不高（可能是我还不知道），最好是飞机上那种可以完全折叠收纳起来的桌板。
-总的来讲，这个给床车旅行带来新的选择，既然有人给你弄好了，，还 diy 个屁啊，同时也给牛马午休带来新的选择。
+(1.87 MB)
+2026-7-10 22:50
 论坛助手
 ]]></description>
 </item>
 <item>
-<title>打算尝鲜雷鸟io眼镜，解决老爸听力障碍问题</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3464471</link>
-<guid isPermaLink='false'>4d4y-2:79-3464471</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:30 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
+<title>能无线充电 连2个设备的 耳夹式耳机</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3461057</link>
+<guid isPermaLink='false'>4d4y-2:79-3461057</guid>
+<pubDate>Wed, 02 Dec 2026 19:23:06 +0000</pubDate>
+<category>晒物劝败</category><category>2026-12-02</category>
 <description><![CDATA[
-本帖最后由 iamez 于 2026-8-29 19:51 编辑
-无意间看到这款新的眼镜到处在宣传，B站多个up主，蒋其明代言，甚至连小宇宙播客半拿铁都接到了推广
-最大优点是轻便，因为没有摄像头没有耳机，只有一块绿色波导屏，你没听错，这是一款智能眼镜，除了镜腿转角有个旋钮，其他根本看不出是个智能眼镜
-然后一堆功能，录音，智能转写，实时翻译，ai引擎智能分辨并回答等等。。。。。。
-然后其中一个功能吸引了我的注意：实时字幕，就是面对别人说话的时候，眼镜片里的波导屏可以实时显示字幕。 这个功能对听力障碍的人可太有用了，我老早就希望有一个设备可以实现在耳背老人眼前显示字幕这一功能，你们肯定会说手机不就行吗？错了，我用过多款手机app，包括讯飞的半专业软件，这种听音显示文字先不说要在手机上一通操作（老人一嫌麻烦另外一个也不一定能搞定如何操作），就效果而言并不理想，识别的声音非常乱，你自己说话别人说话的声音混在一起，甚至周边的杂音都会转成文字，很难分辨
-而雷鸟这款眼镜配备了多个麦克风和一个骨传导麦克风，可以设置定向分辨是面对面的人还是多个人的声音，然后实时显示在老人佩戴的眼镜上，如果效果理想，那的确是耳背老人的福音了。
-已经下单，我上周四犹豫了一下，当时显示8.31日发货，我觉得有点慢，但今天已经到9.12日了，这么火爆吗？
-国补后不到2000，反正支持7天无理由，不行就退了
-下载
-(569.07 KB)
-2026-8-29 19:50
+除了feeeclip还有谁
+论坛助手
 ]]></description>
 </item>
 <item>
-<title>抖音刷到一个智商税的 ai 短剧，有点意思</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3466283</link>
-<guid isPermaLink='false'>4d4y-2:79-3466283</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:31 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
+<title>老美创新能力可以。疫情期间的水杯狂潮，卷出了一个牛逼水杯owala</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3458626</link>
+<guid isPermaLink='false'>4d4y-2:79-3458626</guid>
+<pubDate>Wed, 02 Dec 2026 19:23:07 +0000</pubDate>
+<category>晒物劝败</category><category>2026-12-02</category>
 <description><![CDATA[
-各种智商税都编成段子了。
+老美的保温杯在后疫情期间爆火，没想到卖水杯那么赚钱，厂商开始卷（估计都是中国制造），从最经典的白女stanley，yeti，到户外人喜欢的hydro flask，再到后起之秀owala。 一个家庭里没有买3、4个水杯都算清流。
+个人用了很多，感觉最强的还是owala。 这个品牌是后起之秀，形状圆润，而且品牌配色偏女性和幼儿，所以一直没有购入。 恰巧几个月前拿到一只，用完爱不释手。 它主要同时支持5个功能，而且解决方案非常优雅。
+1. 支持洗碗机。虽然平时只喝水，偶尔也要清洗一下塑料杯盖。
+2. 质量好，保温性能佳
+3. 吸管杯，但这个设计又能直接喝。 关键是，有了这个洞口，我可以直接往里面灌水，不用拧瓶盖。 牛逼。
+4. 有保护盖。 hydroflask也有很优秀的折叠吸管设计，但是吸管暴露在外面，不卫生。
+5. 有提手。 提手设计是hydroflask的招牌，但在owala这里变成了杯盖锁和提手二合一的设计。 牛逼
 下载
-(338.91 KB)
-2026-9-10 23:06
+(43.3 KB)
+2026-7-20 09:44
 ]]></description>
 </item>
 <item>
-<title>个人开发的Apple Watch游戏正式上线了，赠送五个兑换码</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3464979</link>
-<guid isPermaLink='false'>4d4y-2:79-3464979</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:32 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
+<title>口袋误触</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3460681</link>
+<guid isPermaLink='false'>4d4y-2:79-3460681</guid>
+<pubDate>Wed, 02 Dec 2026 19:23:08 +0000</pubDate>
+<category>晒物劝败</category><category>2026-12-02</category>
 <description><![CDATA[
-本帖最后由 FQX 于 2026-9-2 17:13 编辑
-之前TF测试的App （
-https://www.4d4y.com/forum/viewthread.php?tid=3458931
-）
-终于上线了。
-商店正式链接
-https://apps.apple.com/us/app/sa ... puzzle/id6789789713
-游戏免费下载，前三关免费，内购解锁其余关卡。
-下载
-(147.13 KB)
-2026-9-2 15:12
-下载
-(156.93 KB)
-2026-9-2 15:12
-下载
-(24.77 KB)
-2026-9-2 15:12
-赠送五个兑换码
-：
-AKNX93MA4YTH
-W3A3NXWWKJP6
-NPJLXK77EW4E
-K7AWX7P3NYAL
-MLJF6Y73YRHE
-IAP内购的兑换码：
-ATR6AMHEYHYXAH47MA,
-https://apps.apple.com/redeem?ct ... =ATR6AMHEYHYXAH47MA
-TMF8JJ3HRPM7MN7PMN,
-https://apps.apple.com/redeem?ct ... =TMF8JJ3HRPM7MN7PMN
-JXFXTNKK8METTKY4HW,
-https://apps.apple.com/redeem?ct ... =JXFXTNKK8METTKY4HW
-AP7LA6E6KJ4A6Y6Y73,
-https://apps.apple.com/redeem?ct ... =AP7LA6E6KJ4A6Y6Y73
-JAPPXFR8MEK7A8ANJ3,
-https://apps.apple.com/redeem?ct ... =JAPPXFR8MEK7A8ANJ3
+本帖最后由 Wizard_mini 于 2026-8-4 01:39 编辑
+如题，，，，
 ]]></description>
 </item>
 <item>
-<title>想买PS5 Pro的可以去狗东碰碰运气</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3465777</link>
-<guid isPermaLink='false'>4d4y-2:79-3465777</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:33 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
+<title>入了个莱芬的手持风扇</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3460600</link>
+<guid isPermaLink='false'>4d4y-2:79-3460600</guid>
+<pubDate>Wed, 02 Dec 2026 19:23:09 +0000</pubDate>
+<category>晒物劝败</category><category>2026-12-02</category>
 <description><![CDATA[
-索尼旗舰店 （不带自营标的）
-下个 无货预定 有可能会偶尔放货自动帮你下单，然后支付就行了
-还可以用京东的免息分期+银行分期满减
+挺不错的，风量很大，平时一档风就够了，能吹十几个小时。噪声略大，特别是在狂暴模式下，不过和这么大的风量比，就不是缺点了。
 下载
-(153.67 KB)
-2026-9-7 21:34
+(625.42 KB)
+2026-8-3 11:16
 下载
-(127.18 KB)
-2026-9-7 21:34
-]]></description>
-</item>
-<item>
-<title>荣耀旗舰系统和OPPO旗舰系统谁更好用</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3464932</link>
-<guid isPermaLink='false'>4d4y-2:79-3464932</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:34 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-单论系统，目前oppo是第一。
-刚从蓝厂换到oppo。
-]]></description>
-</item>
-<item>
-<title>无责任推荐一款高性价比edc便携包</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3362498</link>
-<guid isPermaLink='false'>4d4y-2:79-3362498</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:35 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-本帖最后由 lsl891126 于 2025-3-8 22:55 编辑
-一直手机双持，上班放公文包里毫无压力，但是眼看着广东的夏天要来了，一款简单轻便edc包就成了刚需。虽然家里有其他单肩包，但是感觉都不太便携。无意间发现一款符合预期，遂入手，到手后发现超出预期，对它的设计 功能 做工 用料 重量等很满意，拉链也是丝滑，于是又入手另外一个颜色，目前在途。今天外出用了一下，很满意。非利息相关，也请忽略品牌，那玩意可以撕下来换成其他。不过，缺点也很明显，那就是防护性差，不过，想想3x元的价格，不能苛求太多。
-下载
-(691.13 KB)
-2025-3-8 22:01
-下载
-(504.59 KB)
-2025-3-8 22:00
-下载
-(695.92 KB)
-2025-3-8 22:00
-下载
-(878.4 KB)
-2025-3-8 22:00
-下载
-(760.87 KB)
-2025-3-8 22:00
-下载
-(449.91 KB)
-2025-3-8 22:00
-下载
-(636.22 KB)
-2025-3-8 22:00
-下载
-(543.58 KB)
-2025-3-8 22:01
-]]></description>
-</item>
-<item>
-<title>【耳机】飞利浦shp9500</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=2640316</link>
-<guid isPermaLink='false'>4d4y-2:79-2640316</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:36 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-本帖最后由 tearsgone 于 2019-12-13 17:54 编辑
-刚收了一个飞利浦shp9500，加上APC镀金音频线，加起来300不到，低成本发烧一下。连笔记本电脑，音乐来源是Musish（网页版apple music）
-听了一张久石让的《Works Ⅱ》，已感动落泪，音场广，细节清晰，这声音值回票价了。
-]]></description>
-</item>
-<item>
-<title>一辈子拉黑魔声</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3464746</link>
-<guid isPermaLink='false'>4d4y-2:79-3464746</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:37 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-先是买了一个耳挂式蓝牙耳机（AC320），一年多低频使用，结果充不进去电了。以为电池问题，自己换了个电池，还是充不进去，只能吃灰。
-然后听BS版推荐，又买了个头戴的蓝牙耳机（库存打折捡个便宜货）。刚到手耳罩就有点破皮，赶紧买了付套子罩起来。最近用的比较多，一天1-2小时。结果，特么居然头粱的塑料开裂了！3D打印修复了一下，但最后还是彻底断了。拆开耳罩套子一看，即便保护起来小心用，里面耳机皮全都彻底撕裂，海绵都露出来了。直接扔垃圾桶。
-从来没见过质量如此之差的品牌。同样是贴牌，山水的质量靠谱多了。
-Re:Source
-]]></description>
-</item>
-<item>
-<title>座面cnc有了解吗</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3464677</link>
-<guid isPermaLink='false'>4d4y-2:79-3464677</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:38 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-看到推送makera z1感觉有点意思，大家说说看法
-Re:Source
-]]></description>
-</item>
-<item>
-<title>前几天买的手机小键盘到了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3464139</link>
-<guid isPermaLink='false'>4d4y-2:79-3464139</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:39 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-怎么说呢 差强人意吧
-五笔在使用键盘时不好调，是我不会调。
-下载
-(466.71 KB)
-2026-8-27 17:45
-下载
-(534.67 KB)
-2026-8-27 17:45
-下载
-(245.38 KB)
-2026-8-27 17:45
-下载
-(381.13 KB)
-2026-8-27 17:45
-下载
-(608.09 KB)
-2026-8-27 17:45
-下载
-(653.28 KB)
-2026-8-27 17:45
-下载
-(396.82 KB)
-2026-8-27 17:45
-下载
-(637.18 KB)
-2026-8-27 17:45
-手感像palm 650
-]]></description>
-</item>
-<item>
-<title>无语，一年内，第二次手机sim卡损坏了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3463808</link>
-<guid isPermaLink='false'>4d4y-2:79-3463808</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:40 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-突然主力手机显示无信号，重启手机后依旧，大概率卡又挂了。
-]]></description>
-</item>
-<item>
-<title>BOE的彩色墨水屏产品线还挺全</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3463929</link>
-<guid isPermaLink='false'>4d4y-2:79-3463929</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:41 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-下载
-(403.89 KB)
-2026-8-26 11:51
-下载
-(464.35 KB)
-2026-8-26 11:51
-下载
-(362.13 KB)
-2026-8-26 11:51
-下载
-(355.55 KB)
-2026-8-26 11:51
-下载
-(390.82 KB)
-2026-8-26 11:51
-下载
-(818.26 KB)
-2026-8-26 11:51
-下载
-(364.28 KB)
-2026-8-26 11:51
-下载
-(370.02 KB)
-2026-8-26 11:51
-下载
-(468.94 KB)
-2026-8-26 11:51
-下载
-(326.59 KB)
-2026-8-26 11:51
-下载
-(411.83 KB)
-2026-8-26 11:51
+(1.07 MB)
+2026-8-3 11:16
 iOS fly ~
 ]]></description>
 </item>
 <item>
-<title>Pura X View 都有开箱视频了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3463273</link>
-<guid isPermaLink='false'>4d4y-2:79-3463273</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:43 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
+<title>简单评测-彩色墨水屏电子画框</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3459518</link>
+<guid isPermaLink='false'>4d4y-2:79-3459518</guid>
+<pubDate>Wed, 02 Dec 2026 19:23:11 +0000</pubDate>
+<category>晒物劝败</category><category>2026-12-02</category>
 <description><![CDATA[
-https://www.bilibili.com/video/BV1xt8w6oEa5/
-这位李大锤同学是不是D版老人啊？
-]]></description>
-</item>
-<item>
-<title>有没有熟悉了解一加手机的帮我出出主意</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3463238</link>
-<guid isPermaLink='false'>4d4y-2:79-3463238</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:44 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-一加13t
-]]></description>
-</item>
-<item>
-<title>心动一个Win11袖珍平板电脑，感觉拆了卖都能回本</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3463162</link>
-<guid isPermaLink='false'>4d4y-2:79-3463162</guid>
-<pubDate>Tue, 01 Dec 2026 13:19:45 +0000</pubDate>
-<category>晒物劝败</category><category>2026-12-01</category>
-<description><![CDATA[
-链接发一下，
+刚入手一个画框，用的京东方7.09寸的屏，E6显示屏。1200*1600，esp32s3主控。
+真实世界照片和动漫壁纸显示都还不错，特别是动漫，效果很可以。还可以图片轮播，切换频率有很多个选择，最短一分钟，最长七天。
+照片里看起来显示比较明亮，实际肉眼看稍微要暗一些，但对于我这种要求不高的人来说已经完全达到预期了。
+下载
+(887.19 KB)
+2026-7-26 17:40
+下载
+(854.19 KB)
+2026-7-26 17:41
+下载
+(954.76 KB)
+2026-7-26 17:41
+下载
+(936.68 KB)
+2026-7-26 17:41
+下载
+(873.69 KB)
+2026-7-26 17:41
+下载
+(907.03 KB)
+2026-7-26 17:41
+下载
+(869.43 KB)
+2026-7-26 17:41
+下载
+(976.15 KB)
+2026-7-26 17:41
+下载
+(962.35 KB)
+2026-7-26 17:41
+下载
+(987.13 KB)
+2026-7-26 17:41
+下载
+(906.64 KB)
+2026-7-26 17:41
+下载
+(876.9 KB)
+2026-7-26 17:41
 iOS fly ~
+]]></description>
+</item>
+<item>
+<title>长鑫长鑫</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3458495</link>
+<guid isPermaLink='false'>4d4y-2:79-3458495</guid>
+<pubDate>Wed, 02 Dec 2026 19:23:12 +0000</pubDate>
+<category>晒物劝败</category><category>2026-12-02</category>
+<description><![CDATA[
+会不会复制中石油
+出道即顶峰
+我看百有99
+论坛助手
+]]></description>
+</item>
+<item>
+<title>求分享大疆的第三方配件</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3458911</link>
+<guid isPermaLink='false'>4d4y-2:79-3458911</guid>
+<pubDate>Wed, 02 Dec 2026 19:23:13 +0000</pubDate>
+<category>晒物劝败</category><category>2026-12-02</category>
+<description><![CDATA[
+之前看过一个兄弟在帖子里面分享了一个第三方品牌的大疆的配件，说性价比非常高，但是一直没有找到，求知道的兄弟们分享一下，谢谢。
+]]></description>
+</item>
+<item>
+<title>终于还是熬不住，买了一块存储专用硬盘</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3458510</link>
+<guid isPermaLink='false'>4d4y-2:79-3458510</guid>
+<pubDate>Wed, 02 Dec 2026 19:23:14 +0000</pubDate>
+<category>晒物劝败</category><category>2026-12-02</category>
+<description><![CDATA[
+家里的照片需要备份，还是需要冷备份。
+这种是叠瓦盘，不好大量读写，适合一次信息写入，长期保存，只能用在飞牛或乌班图之类系统，我打算搞个飞牛平时就关机睡觉了。
+话说这种银盘看起来用料真扎实，顶盖也是一块很厚的铝，重达 680g，但看起来并不新有点氧化，上家说自己挂飞牛看电影用的，通电不到 4000 小时，我感觉挺奇怪，不知道这种硬盘是不是大规模重写数据的翻新旧硬盘。
+下载
+(1.8 MB)
+2026-7-19 16:29
+下载
+(1.35 MB)
+2026-7-19 16:30
+下载
+(2.17 MB)
+2026-7-19 16:30
+下载
+(1.59 MB)
+2026-7-19 16:30
+下载
+(1.5 MB)
+2026-7-19 16:30
+下载
+(1.36 MB)
+2026-7-19 16:30
+论坛助手
+]]></description>
+</item>
+<item>
+<title>好物复购：人生第四把HHKB</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3457957</link>
+<guid isPermaLink='false'>4d4y-2:79-3457957</guid>
+<pubDate>Wed, 02 Dec 2026 19:23:16 +0000</pubDate>
+<category>晒物劝败</category><category>2026-12-02</category>
+<description><![CDATA[
+最近HHKB出30周年版本，但是那个红色键帽不是很喜欢，而且字体统一变成了居中小字，更是不喜欢。
+研究了下键盘近况，看网友说以后都会变成小字体，于是赶紧买一把备用（实际上是想换掉家里这把黑的，看不见字符很不爽）
+新键盘25年出厂，手感巨好，真正的麻将声，不会抖动。键帽有很多毛刺，算是正品的象征（换国内厂商就要被骂了，哈哈）。
+同型号的20年黑色hybrid type-s自惭形秽，空格键已经松散得不行，其他按键也有点松散。胶碗老化，压力值也是也有点上升了。 服役多年，也不知道要不要留。
+再看看收的二手16年pro2 type-s，平时扔办公室打工，除了没有麻将音和胶碗有点老化，一切完美，适合终生收藏。塑料老化变黄也是一种美。
+下载
+(433.08 KB)
+2026-7-16 08:19
+下载
+(659.01 KB)
+2026-7-16 08:19
+]]></description>
+</item>
+<item>
+<title>你们信我，神作！《超异能族》</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3215034</link>
+<guid isPermaLink='false'>4d4y-2:79-3215034</guid>
+<pubDate>Wed, 02 Dec 2026 19:23:17 +0000</pubDate>
+<category>晒物劝败</category><category>2026-12-02</category>
+<description><![CDATA[
+本帖最后由 赵小帅 于 2023-9-23 04:43 编辑
+下载
+(160.58 KB)
+2023-9-23 03:35
+太好看了，群像炸裂，慢热。
+最牛逼的果然还是大腕儿
+不多说你们去看吧：
+magnet:?xt=urn:btih:565E18993249656D940B36CCA65B9D5CC75B3D9C
+留留下一只安红
 ]]></description>
 </item>
 </channel></rss>
