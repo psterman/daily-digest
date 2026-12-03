@@ -3,555 +3,586 @@
 <title>每日精选 · 全部</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2</link>
 <description>全部 当天新帖（纯文字）</description>
-<lastBuildDate>Wed, 02 Dec 2026 19:20:20 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 22:57:51 +0000</lastBuildDate>
 <language>zh-CN</language>
 <item>
-<title>今年字节跳动很重要的硬件今天发布了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479030</link>
-<guid isPermaLink='false'>4d4y-2:all-3479030</guid>
-<pubDate>Wed, 02 Dec 2026 19:19:56 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>[HiPDA·OH]NG风格纯血鸿蒙论坛客户端 重要进展！新增可绕开侧载的官方安装渠道！</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3471359</link>
+<guid isPermaLink='false'>4d4y-2:all-3471359</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:23 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-本帖最后由 老兵-猫族 于 2026-12-2 21:18 编辑
-8.71 复制打开抖音，看看【PICO-XR的作品】PICO Space Pro｜开启全新空间体验 P...
-https://v.douyin.com/J7Ac2bnSVYY/
-02/09 BTl:/ :0pm
-[email protected]
-1.00 复制打开抖音，看看【老张是大佬的作品】未来头显设备！ 我还用PICO Space Pro...
-https://v.douyin.com/b7ze1a55kV0/
-10/11
-[email protected]
-:9pm qEU:/
-1.53 复制打开抖音，看看【王瑨Artist的作品】字节跳动硬刚苹果！PICO Space Pro首发...
-https://v.douyin.com/vfUwh2QiinU/
-12/07
-[email protected]
-:8pm gOx:/
+本帖最后由 lxyover 于 2026-12-3 23:02 编辑
+之前上架海外市场的申请已失败，现在找到了另一个曲线救国方案。
+AppTest 是华为官方提供的应用测试分发平台，可以理解为应用市场的测试版专区。普通用户无需注册开发者账号，无需开启开发者模式，就能下载测试版APP。所以意思是，我把OH搞成测试的状态，大家就可以摆脱侧载了。
+安装方法：
+https://appgallery.huawei.com/apptest/9T9OwXn9KAi
+使用原生鸿蒙手机浏览器打开上述链接，按照提示接受邀请并安装即可。如果提示安装 AppTest 客户端，按提示安装，然后再次通过链接打开AppTest，就能下载安装了。
+几点说明：
+目前提交测试的是较早的 1.0.0.4 版本，本人已测试安装、启动及论坛登录正常, 版本老没关系，我会很快推送一波更新。
+如果之前安装过侧载版需要先卸载。卸载会丢失本地设置、登录状态和阅读记录，但不影响论坛服务器上的数据，重新登录就行了。
+这个测试通道有个90天期限，我申请的第一轮开放至2027年3月2日，届时未安装的用户将无法再下载本次测试版本。已经安装的用户不受这个截止日期直接影响，可以从自己的安装日期起继续使用90天。超过90天后，该测试版本将无法启动。
+但是别急， 我可以在90天测试期内发布新版本。新版本审核（应该很容易）通过并开放测试后，大家可以直接通过 AppTest 更新。计划通过持续发布新版本保持正常使用，升级后90天期限是否重新计算还有待实测。不过官方文档字面的意思是会重新计算的。也就是说，理论上只要我及时更新，已安装的APP就能一直用下去。万一不行，大不了再开一次测试，大家点一下新链接重新装，也比侧载简单多了.
+当然，传统侧载版本我也会正常更新。
+无论安装成功还是遇到问题，都欢迎在本帖反馈。
+11月2日更新beta6.1
+平板和折叠屏内屏增加左侧列表、右侧正文的双栏布局。
+拖动分隔线可调整左右栏宽，并记住比例。
+窄窗口自动使用单栏；回复、编辑和查看大图时使用全宽。
+调整双栏下的返回、抽屉关闭和页码弹窗。
+10月30日更新beta6
+改善平板横竖屏下的页面、抽屉和弹窗显示。
+优化回复和帖子编辑界面，修复旋转屏幕后按钮可能被键盘遮挡的问题。
+修复部分灰底正文被截断、换行丢失的问题。
+“关于”增加检查更新、下载进度和失败重试。
+10月20日更新beta5
+修复从用户详情页搜索帖子时，结果混入其他作者主题的问题。
+修复信息提醒更新后，仍跳到旧回复位置的问题。
+从提醒进入已关注主题时，在目标楼层增加“取消关注此主题”按钮。
+10月14日更新beta4
+帖子列表增加楼主头像。
+按论坛设置显示主题标题的高亮颜色。
+缩小小尾巴字号，隐藏重复的网址。
+新增默认表情、酷猴和呆呆男，可用于发帖、回复、编辑和私信。
+10月13日更新beta3
+新增“关于”页面，可查看安装版本和联系方式。
+新增“小尾巴”，可在设置中开启，并修改文字和链接。
+修复部分情况下自己的回帖没有“编辑”选项的问题。
+扩大帖子编辑框，键盘打开时也能看到发送按钮。
+之前已经有鸿蒙客户端了，我也装了，但仍然还是习惯NG的操作方式，可能真的是老登了，一点点变化都不适应。于是用GPT搓了一个尽量对齐NG的客户端，连名字都模仿NG，叫做 HiPDA·OH。OH是openharmony的意思。
+仍然只能侧载，我会试试能不能上架华为HK市场，大陆市场肯定是不行的，论坛没在大陆备案。
+侧载教程——额，本来有坛友写了一个贴，但不知为啥他被ban了，所以帖子也看不到了。我随手搜了一个大家凑合看
+https://www.bilibili.com/video/BV1SnoaB7ELF/
+对了项目地址是
+https://github.com/sis5595/hipda-oh/
+或者直接下载附件hap。
+有更新肯定是GitHub最快，我也会手动同步到这个帖子。
+vibe coding新手，请大家多批评。
+hipda-oh-1.0.0-beta.6.1-unsigned.hap
+(1.51 MB)
+下载次数: 108
+2026-11-2 23:57
 ]]></description>
 </item>
 <item>
-<title>2026全新发布HiPDA Android客户端：液态毛玻璃 / 折叠屏三栏,更现代，体验更好的</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3478723</link>
-<guid isPermaLink='false'>4d4y-2:all-3478723</guid>
-<pubDate>Wed, 02 Dec 2026 19:19:56 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>比特币大跳水，当前价格5.43万美元，超13万人爆仓</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479160</link>
+<guid isPermaLink='false'>4d4y-2:all-3479160</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:24 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-本帖最后由 mailwmj 于 2026-12-3 00:08 编辑
-让 AI写了一个全新的 HiPDA 安卓客户端。全原生无 WebView 套壳，正式包体积只有
-4.4MB
-，主打
-120Hz 实时液态毛玻璃
-与
-折叠屏 / 平板自适应三栏
-。
+第一财经：
+比特币今日暴跌，一度下跌超过5%，跌破5.61万美元。根据CoinGlass的爆仓数据，最近24小时，超13万人被爆仓。
+市值第二大的加密货币以太坊下跌超过5%，其他市值较小的代币也普遍走低。
+此次市场走弱，正值美联储预计将于下周加息之际，同时机构投资者的需求也表现疲软。此外，市场对下一代密码学技术存在安全漏洞的担忧，本周也进一步加剧了抛售情绪。消息面上，12月3日，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI与Oracle八家科技巨头，联合美国政府发布紧急声明。声明指出，最新一代前沿超级智能模型已具备解决极度复杂且此前未解数学难题的能力，将导致目前部分在用加密技术的安全性受到动摇。
+人工智能公司Anthropic进一步加剧了市场对未来密码学安全性的担忧。该公司披露，其Claude人工智能模型发现，支撑后量子密码学标准的一些数学基础存在潜在漏洞。
+Anthropic表示，这些发现并不会构成迫在眉睫的安全威胁。但周三，美国国家安全局（NSA）敦促美国国家安全系统的运营方，加快向后量子密码学技术的过渡。
+加密货币投资公司DACM执行董事长Richard Galvin在谈及比特币突然下跌时表示：“这次下跌是由美国国家安全局发布的消息引发的。美国国家安全局似乎担心，相关领域已经出现某种技术突破，或者类似的进展，可能对现有密码学体系构成威胁。”
+来源 | 中国基金报
 下载
-(237.03 KB)
-2026-11-30 17:35
-1. 120Hz 实时液态毛玻璃与透镜拖拽交互
-不是简单叠一层半透明色块，而是基于 AGSL 着色器（Kyant Backdrop）做的实时光学毛玻璃，只用在悬浮控制层，不抢正文视线：
--
-实时折射与透色
-：顶栏、窄屏底部导航胶囊、帖子一体式底栏会随底下滚动的图文实时高斯模糊与色彩增强，Android 13+ 额外带边缘光学折射。
--
-跟手交互细节
-：窄屏按住底部导航胶囊左右滑动，选中块会鼓起折射透镜跟手滑过去切页；点帖子底栏的楼层号，原地直接展开跳页条，支持一键回顶楼、直达最新回复、滑块跳页，跳完按返回还能退回原楼层。
--
-满帧与老系统降级
-：同屏严格限制最多 3 块实时玻璃独立采样，120Hz 刷长帖不掉帧；Android 12 自动切纯模糊，Android 11 及以下或开启系统省电 / 降低透明度时自动退回高对比度纯色底栏。
-下载
-(206.39 KB)
-2026-11-30 17:35
-2. 折叠屏与平板原生自适应三栏
-展开大折叠内屏刷 D 版和 BS 版，不用再忍受拉得老宽的单栏了。界面不写死特定机型，完全按当前窗口宽度与姿态实时排布：
--
-大折叠展开（紧凑三栏）
-：左 64dp 图标轨 + 中栏列表 + 右栏正文，中右分隔线支持自由拖拽调比例，详情右上角也可一键切全屏阅读；
--
-平板横屏 / 桌面多窗（完整三栏）
-：左侧栏常驻展开，关注版块与未读提醒一眼看全；
--
-直板机 / 折叠屏外屏（单栏）
-：列表区直接左右滑就能切换关注版块，切版块时顶栏稳定不跳动；
--
-开合无损续读 + 右栏独立快回
-：内外屏切换或旋转屏幕不重刷页面，楼层位置和未发草稿完整保留；三栏下点回复，毛玻璃面板只从右栏底部升起，写字时左中两栏照常上下翻看原帖。
-下载
-(266.5 KB)
-2026-11-30 17:35
-3. 全套现代 Android 技术栈，纯原生 4.4MB
-从网络解析到 UI 渲染全部采用当前现代 Android 主流方案构建，没有历史代码包袱：
--
-声明式 UI 与流畅度
-：Jetpack Compose + Material 3 Adaptive + Navigation 3 + Hilt，全应用统一物理弹簧动效，内置 Baseline Profile 编译加速，冷启动与列表滑动非常干脆；
--
-原生正文与看图
-：独立纯 JVM 解析模块（Jsoup），Compose 原生渲染富文本、三套经典论坛表情（酷猴、大眼睛等）、投票、附件与楼层引用；大图查看接入 Telephoto，支持缩略图位置过渡、超长图顶对齐与下拉跟手关闭；
--
-网络、多账号与过盾
-：OkHttp 5 + Cronet、Room + DataStore 持久化、Google Tink 加密存储多账号（支持一键切号）；
-内置无感衔接的 Cloudflare 验证通道
-，遇到盾点一下就能接着刷，同时支持后台短消息与帖子提醒轮询。
-4. 动态取色、OLED 纯黑与深色字色校准
-- 支持 Android 12+ 跟随壁纸动态取色、20 套内置主题色、浅色 / 深色，以及专为 OLED 屏幕准备的
-纯黑背景
-；
-- 针对老帖子里常见的纯黑、深蓝等极端自定义字色做了自动对比度提亮校准，切深色模式也不会隐身；5 档字号与 3 档行距支持边调边看实时预览。
-下载
-(216.29 KB)
-2026-11-30 17:35
-6.0 更新记录
-检查更新：启动时自动检查 GitHub 上的新版本（每天最多一次），也可在「设置 → 关于 → 检查更新」手动检查；点「更新」后下载并校验，再交给系统安装。从 0.5.x 升级到本版仍需手动下载一次。
-帖子列表新增「头像」布局（设置 → 外观与阅读 → 列表布局），头像在左，标题与作者对齐，读起来更整齐。
-新增「列表斑马格」开关，关闭后改用分隔线区分帖子。
-三栏的中间列表可以自由拖动宽度，最窄 160dp，宽度会记住。
-底部导航或侧栏里再点一次「论坛」回到顶部，双击回到顶部并刷新。
-配色更柔和：降低主题色饱和度，护眼背景下强调色与纸面协调；分段按钮与主题色圆点换了新样式。
-搜索页更紧凑：搜索框与筛选项变小，字号不再随阅读字号放大。
-X 选中的帖子改为整行高亮，不再是浮起的圆角块。
-X 修复 Buy & Sell 选择分类时重复请求的问题。
-设置新增「护眼背景」：标准 / 纯白 / 暖纸 / 淡绿，浅色模式下生效。
-字号扩到 10 档，最大 30sp。
-帖子列表奇偶行交替底色，帖子之间更好区分。
-窄屏可在设置里把版块切换改为侧边栏，从顶栏左侧菜单打开。
-显示版主高亮的帖子标题（颜色和加粗）。
-短消息里点对方头像，直接查看 TA 的帖子。
-X 收到短消息或帖子回复后，底部导航及时显示未读标记；只有提醒未读时直接打开「提醒」。
-hipda-next-v0.6.3.apk
-(4.5 MB)
-下载次数: 13
-2026-12-3 00:07
--
-GitHub 开源与更新
-：
-https://github.com/mailwmj/hipda-next
-（Releases 页同步更新：
-https://github.com/mailwmj/hipda-next/releases
-）
-顺便向维护
-HiPDA·NG
-的 GreenSkinMonster 与原作者 jejer 致谢，不少论坛协议细节受益于前人的开源积累；毛玻璃渲染基于 Kyant0 的 AndroidLiquidGlass。欢迎大家装上试试，遇到 Bug 或有功能建议直接在帖子里反馈，持续更新维护中。
+(104.35 KB)
+2026-12-3 17:45
+iPhone 16 PM
+https://mp.weixin.qq.com/s/CrH7yO4nhFpKFoKRk7_mfA
 ]]></description>
 </item>
 <item>
-<title>无意间发现微信输入法能识别方言了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479037</link>
-<guid isPermaLink='false'>4d4y-2:all-3479037</guid>
-<pubDate>Wed, 02 Dec 2026 19:19:57 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>自从算完买辆a0级车送娃不合算之后，我想买辆电三蹦子</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479170</link>
+<guid isPermaLink='false'>4d4y-2:all-3479170</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:25 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-昨天回老家说回方言，用微信语音输入给人发消息嘴没切换过来，发现居然识别挺准，普通话精准替代，当时很忙没深究，刚刚想起来又测试了一下，只要不是特别土的表达，它的识别率都相当可以，可能第一遍识别有点问题，然后会自动纠正。
-我说的方言是湘中偏北某个乡镇的方言，不是热门方言。
+爱玛a380。这破车感觉7000-10000二手的。
+虽然还不如奔腾小马有性价比。
+我在研究研究，中年大叔骑这个送娃，一点面子也不要了。
+我是骑行党之耻，已经有一辆小牛nxt，现在还在继续堕落
 ]]></description>
 </item>
 <item>
-<title>2个月没登录github 登录要什么passkey怎么搞</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3477866</link>
-<guid isPermaLink='false'>4d4y-2:all-3477866</guid>
-<pubDate>Wed, 02 Dec 2026 19:19:58 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>酷态科10SE触发教程</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479082</link>
+<guid isPermaLink='false'>4d4y-2:all-3479082</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:26 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-账号被封了么？Two-factor authentication
-Authenticate using your passkey.
+【【一镜到底】酷态科10号标准版（SE）实锤卡协议/充电异常-哔哩哔哩】
+https://b23.tv/VPvamtE
+说是稳定触发，因为我的很早都没改名叫SE的时候买的，而且我也没带
+你们可以试一下，评论区也有说不能触发的
+能触发的退货退款
 ]]></description>
 </item>
 <item>
-<title>太伤自尊了，最近一个多月，出去见到好几个老朋友，一见面就说我胖了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479026</link>
-<guid isPermaLink='false'>4d4y-2:all-3479026</guid>
-<pubDate>Wed, 02 Dec 2026 19:19:59 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>也发个贴，记录一下这次减肥（40斤了）</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3447142</link>
+<guid isPermaLink='false'>4d4y-2:all-3447142</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:27 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-现在都不敢吃三顿饭了，晚上饿了也不敢乱吃零食了，也比前两年重了快十斤了
+本帖最后由 真正义 于 2026-12-3 08:05 编辑
+身高186厘米，
+13年毕业的时候130斤，结果毕业半年就胖到了180斤，
+后来17年找对象，减肥到160斤，
+找到对象又开始胖，基本维持在180斤左右，
+到了20年胖到200斤，腰间盘突出，卧床，
+不减肥不行了，
+到了21年减到170斤，
+22年工作忙了应酬多了又胖到200斤，一直维持，
+到了去年事情少了，零食多了，慢慢又胖起来，最高峰上个月223.5斤了。
+体检血压也高了，这么下去不行，还是得减肥。
+于是乎开始有意识的戒掉所有零食，所有饮料，减少每餐的饭量，不怎么运动，怕伤到腰和膝盖
+今天早上称了一下，213.8斤了，继续加油
+开个帖子激励一下自己，不每天更新，大概半个月汇报一次吧
+————10.13更新————
+更新一下，之前卡在213，很久才降到208，又反弹到213，就卡住了。
+结果九月中旬到了西藏，这才三周，一路降到203了，看看本月能不能200以下
+————11.4更新————
+最近连续半个月的夜班，每天晚八点到早八点，回来开会到九点，基本是早饭就不吃了，开完会就睡觉，睡到下午四五点钟，午饭也吃不上了，晚饭也懒得动弹，就夜里十点有个盒饭宵夜，加上偶尔白天有事连轴转，体重卡在198几天之后又开始下降，终于今天193了，比最重的时候轻了30斤了，比刚来西藏轻了20斤了
+————12.3更新————
+上山两个半月了，最近几天刚换了白班，减的慢了，终于突破183了
+下载
+(290.9 KB)
+2026-5-11 09:28
+下载
+(268.22 KB)
+2026-5-11 09:28
+下载
+(250.57 KB)
+2026-10-13 21:40
+下载
+(243.92 KB)
+2026-11-4 08:33
+下载
+(250.69 KB)
+2026-12-3 08:05
+]]></description>
+</item>
+<item>
+<title>慎买京东京造的电子类产品</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479192</link>
+<guid isPermaLink='false'>4d4y-2:all-3479192</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:28 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
+<description><![CDATA[
+买了个京东京造电助力自行车，参数看得很好，电池少有的3C认证。结果才3个多月就电机异响很厉害，连续联系了几次客服，答复说异响在正常范围内。
+搜索了一下，京东京造电子电器类出问题的不少，而且总找各种理由推诿。可能是因为没啥线下网点，维修不方便？我这个估计是太重了，不想让我寄回去修。
+]]></description>
+</item>
+<item>
+<title>生产力:wechat-cli的作者做了个微信流iOS/apk</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479187</link>
+<guid isPermaLink='false'>4d4y-2:all-3479187</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:29 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
+<description><![CDATA[
+本帖最后由 jjss521 于 2026-12-3 22:09 编辑
+可以直接在手机上把聊天记录给任一AI分析和保存。
+好用。
+下载
+(653.34 KB)
+2026-12-3 21:56
+下载
+(462.51 KB)
+2026-12-3 21:56
+]]></description>
+</item>
+<item>
+<title>推荐个开源听书软件，随身听书</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3474978</link>
+<guid isPermaLink='false'>4d4y-2:all-3474978</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:30 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
+<description><![CDATA[
+https://github.com/whykang/ssts--Android
+界面清爽无广告，安装包小巧
+有apk和ipa
+]]></description>
+</item>
+<item>
+<title>这种薄薄的键盘你们是怎么忍的</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479073</link>
+<guid isPermaLink='false'>4d4y-2:all-3479073</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:31 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
+<description><![CDATA[
+如题，看着简约一体化，但是按键小，薄，行程短，用着很不舒服，你们是怎么忍的，
+下载
+(863.93 KB)
+2026-12-3 09:00
 iOS fly ~
 ]]></description>
 </item>
 <item>
-<title>台湾的招鬼仪式</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479025</link>
-<guid isPermaLink='false'>4d4y-2:all-3479025</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:00 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>Parkchen每日读报时间分享PDF</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3199499</link>
+<guid isPermaLink='false'>4d4y-2:all-3199499</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:32 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
+本帖最后由 parkchen 于 2026-12-1 06:47 编辑
+05月09日：
+2026-05-09Parkchen每日读报时间.pdf
 下载
-(128.12 KB)
-2026-12-2 20:00
-下载
-(135.37 KB)
-2026-12-2 20:00
-下载
-(138.78 KB)
-2026-12-2 20:00
-下载
-(106.4 KB)
-2026-12-2 20:01
-高雄鳳山紅毛港保安堂是全台唯一供奉二戰日本「蓬38號哨戒艇」145名官兵的廟宇，主神「海府大元帥」為艦長高田又男。起源於1946年漁民撈獲頭骨起祀，後確認身分。2018年起多次舉辦海上招魂與慰靈祭，現場使用寫有姓名職稱的旭日旗。近年也在旗津等海岸舉行類似儀式，並有日本遺族與靖國神社神職參與。
+(175.04 KB)
+2026-12-1 06:47
+Parkchen每日读报时间
+202611
+合辑pdf(有效时间30天)。
+]]></description>
+</item>
+<item>
+<title>华为智能手表有推荐吗？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479177</link>
+<guid isPermaLink='false'>4d4y-2:all-3479177</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:33 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
+<description><![CDATA[
+最近把华子转正一段时间，Apple watch 就先闲置了
+准备配个手表，男士佩戴好看的
+我其实就看个信息，还有睡眠监测
+睡眠似乎没办法苹果那么好，有就行吧
 iOS fly ~
 ]]></description>
 </item>
 <item>
-<title>论坛D版精华帖合集（38卷每卷不超100MB·墨水屏友好·文末蓝奏直取）</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479054</link>
-<guid isPermaLink='false'>4d4y-2:all-3479054</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:00 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>亲测可用：处方药戒烟</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479121</link>
+<guid isPermaLink='false'>4d4y-2:all-3479121</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:34 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-本帖最后由 asup 于 2026-12-3 00:20 编辑
-收集该论坛多年沉淀精华帖，剔除水帖，整理成电子书，方便离线随时翻看，不用反复刷新、翻页查找。内容仅作个人学习查阅使用。时间：2026年12月2日
-简单说下情况：
-1、范围：主板块全部精华帖，共 920 个主题，楼层合计十几万层，图片 2.1 万张，全部原图保留（含行内小头像）。
-2、作者信息：原来站点上那一长串（用户组、UID、帖子、积分、阅读权限、注册时间、在线时间等）太占篇幅，只保留了「等级 · 积分 · 精华 · 最后登录 · 来自」这几项，其他版式、引用、签名、楼层结构一律没动。
-3、体积：整本合起来 3.1GB，一本太重墨水屏基本打不开，所以按体积切成了 38 卷，单卷 19–96MB，都在 100MB 以内。
-4、排版：白底黑字、纯 CSS 直线条，无阴影无图片装饰，墨水屏上翻页干净；目录按帖子标题生成，个别图片墙老帖太长，按楼层拆成上下段（标题标 1/2、2/2）。
-5、校验：EPUB 结构、目录、图片链接都过了一遍，无断链、无丢图。
-老帖图片多，个别外站图床失效，原帖就加载不出来，不是打包问题。
-[Discovery精华], 下载链接:
-https://wwr.lanzoui.com/b01i628vtc
-提取码 : aiwg
-Discovery精华全集.epub 3.11GB
-https://www.alipan.com/s/wTQ4rMGSbMt
-提取码: 6a8y
-点击链接保存，或者复制本段内容，打开「阿里云盘」APP
+退休前体检，医生强烈要求戒烟，说现在有戒烟门诊，好吧。去医院呼吸内科配药，3盒酒石酸伐尼克兰片一个疗程，50%成功率。
+把乱七八糟事处理好，带着药和零食去新的地方开始戒烟（按以往戒烟经验一定要离开吸烟环境）。到现在已经3星期没抽烟了，想抽烟了就拿零食往嘴巴里塞，甜的咸的辣的。戒烟后身体是感觉好很多。36年烟龄。
+总结下：个人意志力还是第一位，药物副作用是人容易发怒，另外多准备零食。
 ]]></description>
 </item>
 <item>
-<title>AI需求那么大，大家不推荐个VPS自建吗？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479002</link>
-<guid isPermaLink='false'>4d4y-2:all-3479002</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:01 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>【问题解决了】Thinkpad  X230电脑的电池坏了，导致CPU降频了。这个还有救吗？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479108</link>
+<guid isPermaLink='false'>4d4y-2:all-3479108</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:35 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-本帖最后由 zzloong 于 2026-12-2 17:10 编辑
-貌似今年推荐的比较少
-有稳定，干净好用的VPS吗？
-各种难受，开始研究自建了
-我的本意是封的顶不住，搭个TZ，稳定IP
-是我表达的不清楚
-感谢各位大佬
+本帖最后由 epwig 于 2026-12-3 12:19 编辑
+下载
+(44.53 KB)
+2026-12-3 11:11
+最近发现Thinkpad  X230电脑比较卡顿，一通检测才发现是电池寿终正寝了，拔掉电源线靠电池只能坚持一分钟就断电关机了，现在因为电池电量不足
+，CPU 因此被锁在最低频率了。
+这电脑残值不高了，也没有带电脑外出使用的需求。有什么办法可以在不换新电池的情况下通过设置或调整某些系统或BIOS参数去解决CPU被锁频的问题吗？
+这电脑
+平时是长期插着电源线供电使用，
+孩子用来看网课看视频。
 ]]></description>
 </item>
 <item>
-<title>后天入职体检，对血压一项有啥介入的药物吗</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3478551</link>
-<guid isPermaLink='false'>4d4y-2:all-3478551</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:02 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>用 kindle 看微信阅读的看一看，开始封号了</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479195</link>
+<guid isPermaLink='false'>4d4y-2:all-3479195</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:36 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-怕超过舒张压超过140，那样就会被刷下了。
-平常不吃降压药，戴过24小时监测，上午时段有时会超过140。
+RT.好多人喜提三天
+下载
+(273.81 KB)
+2026-12-3 23:25
 ]]></description>
 </item>
 <item>
-<title>同志们，岁数大了可别勉强自己喝酒</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479053</link>
-<guid isPermaLink='false'>4d4y-2:all-3479053</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:03 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>下周冷空气要来了，广州气温骤降</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479186</link>
+<guid isPermaLink='false'>4d4y-2:all-3479186</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:37 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-今天为了孩子的事请人吃饭，喝高了。难受极了，睡也睡不着
-以前自己喝一瓶白酒的量，今天三人才喝两瓶合六两多点就晕菜了。
+从今天的30度降到下周四的16-20度，这应该算入秋了吧？
+下载
+(85.99 KB)
+2026-12-3 21:51
 ]]></description>
 </item>
 <item>
-<title>冲动是魔鬼，买了拓竹H3C+S1 建模扫枪...</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479055</link>
-<guid isPermaLink='false'>4d4y-2:all-3479055</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:04 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>十八街大麻花</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479190</link>
+<guid isPermaLink='false'>4d4y-2:all-3479190</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:37 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-之前买的X1C还没玩明白，看到一些视频，说H3C 和 P3C 的 多头打印，当时就爽的不行，又看到 S1的 3D扫描枪，立刻开始考虑买 H3C还是P3C，毕竟还是差好几千呢。
-咨询了高手，最后得出的结论就是买H3C，1不买房，2不买车，买个玩具算什么！高手说有道理！买买买！
-下单，赶紧飞回家，晚上给老婆打电话说买了台打印机，问为啥买，说要给她打礼物。
 下载
-(1.27 MB)
-2026-12-2 23:59
-问之前的打印机呢，我说挂闲鱼卖了~
-今天S1到货，开封后后悔了，申请退货了。。。 S1冲动了，对我来说没卵用，玩具多了玩不过来，何况S1 扫枪是半专业工具。。。
-下载
-(59.71 KB)
-2026-12-2 23:57
-下载
-(69.81 KB)
-2026-12-2 23:57
-下载
-(32.38 KB)
-2026-12-2 23:59
-下载
-(830.2 KB)
-2026-12-2 23:59
-装机，打印，发现耗材买的不对，PVA JD和淘宝都没货了，咸鱼下单买买买。
-]]></description>
-</item>
-<item>
-<title>中国的社交媒体: 六个不同的世界</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479056</link>
-<guid isPermaLink='false'>4d4y-2:all-3479056</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:05 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
-<description><![CDATA[
-中国的社交媒体不是一个生态系统。
-“中国的社交媒体不是一个生态系统。它是六个不同的世界，它们不说同一种语言。如果你是一个创作者，正在琢磨自己属于哪里，你选择平台比你创作的内容更重要。
-抖音是 TikTok。7.14 亿 DAU，每天 116 分钟。全国最大的注意力池，但也是最饱和的——算法只奖励前三秒。它适合表演者，不适合散文家。如果你能让拇指在滑动中停下，你就能赢。如果你不能，你会悄无声息地沉没。
-小红书 是 Instagram + Pinterest。4 亿 MAU，约 72% 女性，超过 66% 来自一线和二线城市。它是一个伪装成照片日记的搜索和推荐引擎。50% 的流量流向粉丝不到 1000 的账户，品牌对纳米级创作者的付费比其他地方更高。对从零起步最宽容的平台——你不需要百万粉丝，只需要一千个信任你品味的人。
-Bilibili 是 YouTube。1.24 亿 DAU，每天 121 分钟，平均年龄 26 岁。人们来这里是为了学习或深入了解，而不是消磨时间。一个 20 分钟的视频散文能赚得比 15 秒的短片更多。这就是信誉积累的地方。
-微博 是 X（我不赞同）。2.54 亿 DAU。它的价值不在于日常互动——而在于拥有一个时刻。热门话题、产品发布、公开声明。不是你建立受众的地方。而是你向已有的受众宣布的地方。
-Kuaishou 是街坊邻居。4.13 亿 DAU，深入低线城市。文化建立在信任和社区基础上，而不是精致。如果你内容感觉像朋友聊天，而不是品牌表演，这就是你的地方。
-微信公众号 是 WhatsApp + Facebook 动态——私密的、关系导向的、高信任。6.6 亿 DAU，广告负载低于 3%。用户偏向年长且富裕：30–60 岁的女性驱动超过 50% 的 300 元以上商品 GMV。它不是发现引擎。它是关系引擎。如果你已经在微信上有社区，这就是你悄无声息地变现它的地方。
-下载
-(328.94 KB)
-2026-12-3 00:33
+(230.65 KB)
+2026-12-3 22:07
 iOS fly ~
 ]]></description>
 </item>
 <item>
-<title>珠海航展海军开放日中签了，犹豫要不要去</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479057</link>
-<guid isPermaLink='false'>4d4y-2:all-3479057</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:05 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>刚看央视社会与法，有点超出想象</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479173</link>
+<guid isPermaLink='false'>4d4y-2:all-3479173</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:38 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-离珠海一千多公里呢…那天晚上喝多了看地板有人预约，我随手点了下，没想到真中了…
+说一个女的，莫名其妙发现自己成为一个借款案件的被执行人，也就是老赖，银行卡被封了。她很懵逼，就去找了法院调取了资料包括借条之类的，然后她又自费去做了笔迹鉴定，确认是签名是伪造的，这时电视台的主持人的画外音说"尽管确认这个核心证据是伪造的，但是还是无法推翻法院的判决"。。这是什么道理。。
+对于这个女的而言，真的是无妄之灾啊。还好检察院深明大义，这个女的走了一个什么检察监督的渠道，检察官帮忙查出来了，是她的一个闺蜜冒用她的名义搞的。
+但是这法院基本就是啥都不核实啊。。
+Re:Source
+]]></description>
+</item>
+<item>
+<title>今年汽车市场真的是性价比为王</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479075</link>
+<guid isPermaLink='false'>4d4y-2:all-3479075</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:39 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
+<description><![CDATA[
+本帖最后由 bigbeetle 于 2026-12-3 09:10 编辑
+新势力里面卖得好的是零跑和小鹏，它们的销量一直在稳步提升：
 下载
-(141.24 KB)
-2026-12-3 02:03
+(934.73 KB)
+2026-12-3 09:05
+下载
+(351.5 KB)
+2026-12-3 09:05
+众所周知，这两家都被打上性价比的标签，尤其是零跑。
+而其他几家主打20万甚至30万以上的品牌就很不稳定，销量走势图波折得多，而且到了下半年，普遍呈下降的趋势：
+Re:Source
+下载
+(409.47 KB)
+2026-12-3 09:08
+下载
+(494.08 KB)
+2026-12-3 09:08
+下载
+(601.11 KB)
+2026-12-3 09:08
+下载
+(569.44 KB)
+2026-12-3 09:08
+下载
+(602.02 KB)
+2026-12-3 09:08
+]]></description>
+</item>
+<item>
+<title>那威去世了啊？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479182</link>
+<guid isPermaLink='false'>4d4y-2:all-3479182</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:40 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
+<description><![CDATA[
+这么年轻。想当年玩五子棋还是被他启蒙的。
+下载
+(76.52 KB)
+2026-12-3 21:36
+]]></description>
+</item>
+<item>
+<title>钱现在真难赚啊</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479077</link>
+<guid isPermaLink='false'>4d4y-2:all-3479077</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:41 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
+<description><![CDATA[
+通缩时代，消费很爽，但是赚钱很难。前几天在拼多多上买了 3 盒奥司他韦胶囊，9.5 元。最高的时候一盒好像是 100 多，70 多我还买过。
+这个是 75 毫克乘 5 粒每盒。生产日期是 24 年 7 月，有效期是 3 年。
+]]></description>
+</item>
+<item>
+<title>关于RO 问题 ，我问了下卖RO 的 他说发如下</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479132</link>
+<guid isPermaLink='false'>4d4y-2:all-3479132</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:42 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
+<description><![CDATA[
+我说白泽 进水 180 出水 才 35左右  他说正常，他说进水 60 出水10内
+如果进水180左右 出水35很正常
+真的这样吗？ 有没有同志们实际测一下家里的进出水对比啊  还有RO 时间长短
+]]></description>
+</item>
+<item>
+<title>口粮茶有推荐吗？绿茶更健康吧？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479070</link>
+<guid isPermaLink='false'>4d4y-2:all-3479070</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:43 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
+<description><![CDATA[
+如题。网上能买到的口粮茶推荐？绿茶保留了最多的茶多酚，应该是最好的选择吧？
+]]></description>
+</item>
+<item>
+<title>AI爆发的当下和完全体AI掌管的未来，来谈谈孩子教育规划问题</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3232847</link>
+<guid isPermaLink='false'>4d4y-2:all-3232847</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:44 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
+<description><![CDATA[
+本帖最后由 metalkj 于 2026-12-4 06:29 编辑
+这个帖子是很好玩，随着ai突飞猛进的进化，人们的看法各种各样汇聚在一条时间流里，这样看下来，很有意思
+26年高考季 大家已经开始面临ai竞争未来的选择问题，今天增加一个专业方向，农渔行业，排除掉个人天赋影响，从行业来看，计算机相关的首先会被AI替代 流水线必然被AI机器人替代，剩下的我看好的是服务行业给人提供高级情绪价值的岗位，比如表演艺术家、音乐家、演奏家、画家、诗人等等，而传统行业，农渔业可能前景会比工业更好一些，未来生产力过剩，人类会更多追求形而上的东西，比如各种前缀的农副产品。
+人工种植果蔬和人工手写代码
+明显没人会为后者支付溢价
+当下应该没有人还在为程序员的留存发声了吧？
+——————————————————————————————2026的分割线——————————————————————————————————————————
+时隔一年，大家的想法变了吗？我更坚定我的看法，未来的人类岗位都是要为其他人类提供情绪价值的，纯功能性的都会被替代，直面计算机的码农首当其冲
+而像足球 篮球 网球 歌星 这种表演性质加竞赛性质的领域可能会更加耀眼
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+AI的影响深远，恐怕现在看到对生活的影响还是九牛一毛
+我们这代可能只能看到开头了，但是孩子这代是能看到AI全盛时期景象的
+那么现在对孩子的规划也就是知识教育有什么需要做出改变的呢？
+我先来，现在遍地的少儿编程应该就是49年入国军了，相对于变成逻辑才是更重要的
+随着脑机接口的活跃，可能获得性的知识都会变得不那么重要，而思维能力更重要一些吧
+而除了知识性的教育以外，技能型/艺术性/创造性的本领可能会更重要一些
+比如烹饪、雕塑、绘画、乐器演奏这些
+机器人+AI将替代更多工作岗位，如果核聚变能投入商用，人类真的可以趟平了
+未来更大的动力就是探索外太空了
+——————————————————————————————————————————————————
+有人可能对创造性有什么误解 AI确实可以烹饪绘画雕塑 但是这类作品是有精神附加值的  也就是奢侈品属性
+你能告诉我 真品LV和赝品LV在质量上有什么区别吗 为什么真品就要比赝品贵百倍呢？ 这就是附加值的表现
+再举个例子 现在预制菜盛行以后小炒将从少见到消失再到成为奢侈消费转变  AI可以小炒 但是人现炒的 和大厨 现炒 名厨现炒的  绝对不会被AI替代
+价格上   预制菜<AI机器人小炒<厨师现炒<大厨现炒<名厨现炒
+而艺术品，品鉴的是创作者要传达的感情、情绪与思想，人是不会取品鉴机器要传达什么东西的，因为AI目前还没这方面的东西，人只会品鉴人的造物
+程序员之所以可能被淘汰正是因为程序员的纯工具属性，没有附加值，程序员就是为了实现人与机器互动完成特定目的。只要能够完成这个特定目的就是可以替代的。
+两个app 一个是机器写的 一个是码农码的  但是运行结果完全一样 也都没bug  运行效能完全一致 甚至机器的更好  你会为码农码的多付费吗？就算你理解你愿意，普通人能有你这个认知和对码农的惺惺相惜吗？
+++++++++++++++++++++++++++++++++++++++
+https://www.msn.cn/zh-cn/news/ot
+... L?ocid=BingNewsSerp
+百度推出替代码农的ai了
+https://cloud.baidu.com/product/AMIS/miaoda.html
+当然 百度的东西也就那样，但是这代表的确实是一个方向
+]]></description>
+</item>
+<item>
+<title>港台当年美女多是因为移民城市吧</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479063</link>
+<guid isPermaLink='false'>4d4y-2:all-3479063</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:45 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
+<description><![CDATA[
+下载
+(878.01 KB)
+2026-12-3 07:58
+下载
+(638.64 KB)
+2026-12-3 07:58
+下载
+(766.39 KB)
+2026-12-3 07:58
+下载
+(623.92 KB)
+2026-12-3 07:58
+下载
+(720.13 KB)
+2026-12-3 07:58
+下载
+(728.26 KB)
+2026-12-3 07:58
+下载
+(892.43 KB)
+2026-12-3 07:58
+下载
+(950.69 KB)
+2026-12-3 07:58
+下载
+(974.89 KB)
+2026-12-3 07:58
+下载
+(944.85 KB)
+2026-12-3 07:59
+下载
+(788.86 KB)
+2026-12-3 07:59
+下载
+(703.22 KB)
+2026-12-3 07:59
+下载
+(748.19 KB)
+2026-12-3 07:59
+【神仙打架年代一眼望去全是俊男靓女，隔着屏幕都能感受到满满生命力与活力-哔哩哔哩】
+https://b23.tv/mdky6l2
+]]></description>
+</item>
+<item>
+<title>IOS推荐个刚上架的影视app</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3478998</link>
+<guid isPermaLink='false'>4d4y-2:all-3478998</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:46 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
+<description><![CDATA[
+小红书，看到的，好像刚上架。下载之后 记得更新一下，然后晃动手机 就可以看隐藏菜单了。
+https://apps.apple.com/cn/app/id6822581611
+下载
+(97.63 KB)
+2026-12-2 16:24
+下载
+(385.98 KB)
+2026-12-2 16:24
 Dis iOS
 ]]></description>
 </item>
 <item>
-<title>用Rust重写的Windows资源管理器</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3478871</link>
-<guid isPermaLink='false'>4d4y-2:all-3478871</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:06 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>天塌了，外卖众包也要交税</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479081</link>
+<guid isPermaLink='false'>4d4y-2:all-3479081</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:47 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-https://github.com/Lemxy/WinRust
-任务管理器也能替换掉。
-下载
-(74.8 KB)
-2026-12-1 18:37
-下载
-(173.23 KB)
-2026-12-1 18:37
+看到闲鱼要交税，这算啥，外卖小哥跑外卖也要交税，众包做个兼职送外卖也要交税。
 ]]></description>
 </item>
 <item>
-<title>可以直接把贾跃亭的上市公司，直接控股买下来吗？？？？？？？？？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479043</link>
-<guid isPermaLink='false'>4d4y-2:all-3479043</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:07 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
-<description><![CDATA[
-就这么一点儿市值了，
-直接买下来100%，也没几个钱
-下载
-(277.78 KB)
-2026-12-2 22:15
-iOS fly ~
-]]></description>
-</item>
-<item>
-<title>jio的挂了.......一个</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479038</link>
-<guid isPermaLink='false'>4d4y-2:all-3479038</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:08 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
-<description><![CDATA[
-9块多买了俩，轮流cao，愉快耍了2个多月
-结果今天晚上用gemini网页，死慢十分钟还没结果，开始还没发觉
-结果用了几个来回，突然右上提示你的pro已过期，可在此购买......
-切另一个还是pro的问同样问题5秒就出了.......
-]]></description>
-</item>
-<item>
-<title>阿里许晓斌：目前阿里巴巴部分团队的AI生成代码占比已超过90%</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479033</link>
-<guid isPermaLink='false'>4d4y-2:all-3479033</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:09 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>美国不兴考公呀</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479166</link>
+<guid isPermaLink='false'>4d4y-2:all-3479166</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:48 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
 下载
-(407.22 KB)
-2026-12-2 20:46
-https://m.sohu.com/a/1109439750_114760
-https://tech.ifeng.com/c/8yX1rGRVJqK
+(173.85 KB)
+2026-12-3 19:03
+经典问题都没人会
 ]]></description>
 </item>
 <item>
-<title>喜讯，珠海航展，看军舰中签了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479006</link>
-<guid isPermaLink='false'>4d4y-2:all-3479006</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:09 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>广佛中山的朋友请D个清积碳的地方</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3478761</link>
+<guid isPermaLink='false'>4d4y-2:all-3478761</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:49 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-就看看明天中午能否抢到航展票了，请教各位有何攻略，如果没票可以在外围看看飞机表演吗？
-]]></description>
-</item>
-<item>
-<title>得亏AI，才知道Arr这么一套系统</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479036</link>
-<guid isPermaLink='false'>4d4y-2:all-3479036</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:10 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
-<description><![CDATA[
-AI 填平了信息差，才知道有
-Prowlarr，Sonarr，Radarr 等 Arr系统，也在AI指导下搭建了起来，以前就算知道要搭建起来也费时费力， 多个 PT 站可以一起搜索了，管理方便多了，那么知道了车牌，公开的索引站点哪些比较好？
-]]></description>
-</item>
-<item>
-<title>LTX，基本都是好看的经典的才破解，省的筛选了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3476372</link>
-<guid isPermaLink='false'>4d4y-2:all-3476372</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:11 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
-<description><![CDATA[
-昨天偶然遇到LTX跑的合集，基本都是好看的经典的才破解，省的筛选了，并且原片源画质高的话，破解效果真的不错，没比流出的差太多，硬盘又不够用了
-不提供好孩子看不见，自己找吧
-]]></description>
-</item>
-<item>
-<title>鬼族的方块机，预热了一年了，能赶在27年前上架么</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3478996</link>
-<guid isPermaLink='false'>4d4y-2:all-3478996</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:12 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
-<description><![CDATA[
-魅族回应新机入网：为 AI 端侧产品“AI 小方块”，尚在系统测试阶段
-2026/12/2 15:48:32 来源：IT之家 作者：汪淼 责编：汪淼
-https://www.ithome.com/1/035/712.htm
+本帖最后由 兴云 于 2026-12-3 16:43 编辑
+2014年买的马自达昂克赛拉1.5，这个月亮了发动机故障灯，去4s检测读码是p0171代码，缺缸，喷油量不足，让我洗喷油嘴，其他还要洗了才待检测。我之前查过进气没漏气，节气门刚洗过，火花塞也换新了，大概率是这喷油嘴的问题。但4s洗一个就要600块吃不消，想找外面洗，再把其他积碳也清一下。
+最近在广州，佛山，中山来回跑，这几个地方都可以去，有没有版友推荐家技术好、价格公道的？
 下载
-(497.4 KB)
-2026-12-2 16:10
+(528.41 KB)
+2026-11-30 21:38
+————————————————
+更新：这几天问了一圈，洗喷油嘴价格大概在50-100元每个，拆装费在2-300元。相差还不少。
+闲鱼上一个商家说马自达的洗喷油嘴能根治的概率很低，后面都会复发，80%最后都得全部换新的才行。
+全换新的原装的大概500左右一个，换一套下来得2千多，感觉不值得换。
+现在想着还是花几百清洗一下先，看能顶多久。
 ]]></description>
 </item>
 <item>
-<title>红果的好日子要到头了？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479032</link>
-<guid isPermaLink='false'>4d4y-2:all-3479032</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:13 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>明明是同一首歌，为什么粤语版却比国语更好听？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479091</link>
+<guid isPermaLink='false'>4d4y-2:all-3479091</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:50 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-【#微短剧落实凡播必审全量人审#】#大幅降低微短剧霸总重生等内容# 12月1日，国家广播电视总局召开微短剧专项治理推进会。会议部署八个方面重点治理举措，切实解决微短剧领域存在的流量至上、过度娱乐化、内容低俗化同质化、格调不高等问题，不断提高微短剧的文化内涵、艺术品质、社会价值。
-一是坚决纠治有害低俗内容。坚决清除各类有害微短剧，整治拜金炫富、不良婚恋、渲染暴力、封建糟粕等低俗内容，强化榜单、推荐流、剧场页治理，严厉打击低俗片名和宣推素材等。
-二是坚决纠治同质化问题。大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比，不得扎堆推荐套路雷同作品，严控同质化题材在榜数量，推荐算法不得优先推送、加权加热，搜索算法不得刻意优先展示，不得在导航页和分类中设置同质化关键词。
-三是加强未成年人保护。坚持儿童类微短剧提级审核，治理“校霸”等有害低俗内容，以更高标准加强涉未成年人内容管理，建立健全“未成年人模式”。
-四是防范成瘾沉迷。年底前全量取消“看剧送现金”功能，优化平台内容推荐算法，加大休息提醒频次，并将研究采取进一步举措。
-五是强化UGC上传微短剧管理。个人上传微短剧必须通过专门入口，并全量纳入审核管理。
-六是落实“凡播必审”“全量人审”。坚持政府审查和平台审核相结合的分类分层审核制度，修订完善微短剧内容审核标准，提升平台审核人员专业能力。新上线微短剧要符合治理要求，同时要对存量内容整治到位。
-七是开展平台播出合规核查工作。对微短剧播出主体，全面核查播出资质、制度建设和落实情况，坚决治理无资质播出和超范围经营问题。
-八是加大处罚力度。专项治理期间，对违规行为采取通报批评、暂停节目更新等处罚措施。（人民日报记者刘阳）
-https://weibo.com/2803301701/5371467659477368
-据说红果12月份要下架15万部，每天只能新上传500部。
-论坛助手
+【明明是同一首歌，为什么粤语版却比国语更好听？到底差在哪了？5-哔哩哔哩】
+https://b23.tv/bvXvwrW
+粤语填词有讲究，九声六调，填词声调升降要求与乐谱音调升降匹配，所以就好听。一些非粤语词人填粤语词违反这个规则，就不好听
 ]]></description>
 </item>
 <item>
-<title>flzt流量消耗的飞快。。。</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3478229</link>
-<guid isPermaLink='false'>4d4y-2:all-3478229</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:14 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
+<title>一个奇怪的事，我的谷歌账号已经事日本地址了，还是用不了google one的AI Pro</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3472257</link>
+<guid isPermaLink='false'>4d4y-2:all-3472257</guid>
+<pubDate>Thu, 03 Dec 2026 22:57:51 +0000</pubDate>
+<category>全部</category><category>2026-12-03</category>
 <description><![CDATA[
-哎，没法用了
-]]></description>
-</item>
-<item>
-<title>matepad mini几时出2代啊，又下单一个</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479018</link>
-<guid isPermaLink='false'>4d4y-2:all-3479018</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:14 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
-<description><![CDATA[
-第五台了，第一台替代的是我的ipadpro11第二代替代的是我的mini5
-每三台是体验了非柔光
-后面就是隔阵子把玩几天。
-居然在转转上买了三台，比小黄鱼还多。
-]]></description>
-</item>
-<item>
-<title>低价固态硬盘求解惑。</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479034</link>
-<guid isPermaLink='false'>4d4y-2:all-3479034</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:15 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
-<description><![CDATA[
-下载
-(314.2 KB)
-2026-12-2 20:53
-感觉一定有坑，但是有成交，有评价。有请海鲜市场专家评价一下。
-iOS fly ~
-]]></description>
-</item>
-<item>
-<title>海南省长沈晓明送别海南医疗队的现场讲话，我个人感觉非常有水平</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=2666064</link>
-<guid isPermaLink='false'>4d4y-2:all-2666064</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:16 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
-<description><![CDATA[
-本帖最后由 相扑 于 2020-1-28 19:59 编辑
-下载
-(175.98 KB)
-2020-1-28 19:25
-https://mp.weixin.qq.com/s/lECrbc4cgYSVKayWitVVhA
-“在我的职业生涯当中，我已经记不起我有多少次，在机场送医疗队员，我在上海当医院院长的时候，我在当医科大学校长的时候，我在当上海市副市长的时候，有送去国外的，有送去国内的，有送去抗埃博拉的，有送去帮助救援地震海啸的，有送去汶川的。
-但是，这一次有一点特别，不仅仅是因为我的身份变了，而是因为这一次大家去完成任务的时间点不一样，大家要去完成的任务不一样。今天是大年初三，应该是万家团圆的日子，但是不仅仅是你们的家庭需要你们，不仅仅是海南需要你们，全国人民需要你们！因此，作为一名曾经的医务工作者，我认为，确实有这样的义务，要舍小家为大家。而事实上，我们舍小家为大家，并不是从今天开始的，我们一直都是如此。
-第二个不一样，是这次的任务，我们这样的任务是根据国家的安排，去协助湖北当地的医疗机构救助病人，但是现在疫情还在上升期，我不像送以前的队员一样，送去汶川，我知道他们大概一个月能回来；送到印尼去救助海啸的，我知道他们两个礼拜能回来，这次我很难预计你们要在武汉呆多少时间，但是我相信，你们一定能够不负使命，光荣地完成任务！”
-“今天我代表省委省政府，代表省委书记刘赐贵同志，在机场送大家，非常简单地嘱托大家三句话。”
-第一句话，希望大家继续发扬救死扶伤的光荣传统，永远把病人放在医生、医护人员心目当中最重要的位置。我相信，你们一定能够做到！
-第二句话，是希望大家要记住，大家代表的是海南，代表的是海南人民，去了以后，刚才卫健委的同志说了，要成立指挥部、成立党组织，大家要相互帮助、相互协助，尤其是根据我的经验，大家去了以后，你们可能会被分散在不同的岗位，甚至是不同的医院，大家要相互关心。
-第三句话，希望大家要有自我保护的意识，因为我们面对的是传染病。医生是不能生病的，医生生病，比一个普通的病人生病，带来的危害要大得多。因此累了不要扛，累了的时候特别容易感染，累了就要说。你们如果感染了，可能会感染到更多的人，所以为了更多的人，你们自己也不能感染。我今天一看，所有的人当中，估计都是我学生辈儿的人。这个，是领导对你们的嘱托，也是老师对你们的嘱托，我就讲这些，我期待着你们早日凯旋！谢谢大家！
-]]></description>
-</item>
-<item>
-<title>Google 的会员现在都是什么渠道，Pro 就行</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3477560</link>
-<guid isPermaLink='false'>4d4y-2:all-3477560</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:17 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
-<description><![CDATA[
-Google 的会员现在都是什么渠道
-Re:Source
-]]></description>
-</item>
-<item>
-<title>联通用户关闭 i p6 后，终于可以大白天访问 d 版了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3478966</link>
-<guid isPermaLink='false'>4d4y-2:all-3478966</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:18 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
-<description><![CDATA[
-平时要呢 **，要么等只能早上
-Re:Source
-]]></description>
-</item>
-<item>
-<title>一次违章，实线变道，车险保费居然涨了300</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3478975</link>
-<guid isPermaLink='false'>4d4y-2:all-3478975</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:19 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
-<description><![CDATA[
-下载
-(242.46 KB)
-2026-12-2 14:28
-]]></description>
-</item>
-<item>
-<title>想在家里搞个小主机跑hermes agent，请大神们推荐</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3476951</link>
-<guid isPermaLink='false'>4d4y-2:all-3476951</guid>
-<pubDate>Wed, 02 Dec 2026 19:20:20 +0000</pubDate>
-<category>全部</category><category>2026-12-02</category>
-<description><![CDATA[
-本帖最后由 猫了个咪的 于 2026-11-28 09:49 编辑
-京东魔方 5095+8+256 1045如何
-还是买个N100工控机，听说这个散热不太行？
-49楼更新一下：
-选择了坛友推荐的 网心云oes一代，4G内存 8G emmc存储，刷好armbian，小黄鱼价格185
-emmc存储容量偏小，写入寿命受限，于是下单128G SSD硬盘，小红狗价格102
-1.插入硬盘后，查看oes ip地址，然后命令workbuddy用SSH登录oes，账号root密码1234 要求workbuddy将emmc根分区系统迁移到硬盘，emmc只保留boot启动分区，解决emmc存储容量偏小，写入寿命受限问题
-2.继续要求workbuddy利用pc代理在oes上安装mihomo代理，装好后贴订阅地址要求workbuddy配置好某个节点并设置开机启动，oes即可畅游网络。
-3.继续要求workbuddy从官网安装hermes agent，设定hermes model，开机启动，连接微信bot或者discord（这个最好）
-4.end
+条款页面显示的国家区域是日本，已经日本很久了。但是还是不让我买gemini pro，逼我去咸鱼搞了个5块钱的pro给另一个帐号用。
+显示在日本的主账号，连5块钱的咸鱼都不能用，直接说国家不支持。
 ]]></description>
 </item>
 </channel></rss>
