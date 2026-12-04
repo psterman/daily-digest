@@ -12,3 +12,10 @@ output/
 .DS_Store
 .idea/
 .vscode/
+
+# RSS 抓取状态（本地运行产物，不入库）
+state.json
+
+# 本地回滚用的备份文件，不入库
+*.bak
+*.bak-v*

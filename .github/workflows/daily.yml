@@ -1,29 +1,43 @@
-name: 每天生成每日精选 RSS
+name: 生成 4D4Y 精选 RSS
 
-# 每天 UTC 00:00（北京时间 08:00）自动跑；也可在 Actions 页面手动触发
+# 触发方式有两种，一起用：
+#   1) schedule：每 10 分钟兜底。GitHub 的 cron 在高峰期经常延迟 10–30 分钟，
+#      甚至直接丢一次，所以它只能当保险，不能当主力。
+#   2) workflow_dispatch：给外部定时器用。在 cron-job.org / UptimeRobot 上
+#      每 5 分钟 POST 一次 GitHub API 触发本 workflow，才是稳定的 5 分钟节奏。
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '*/10 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# 防止两个 run 同时改 state 打架；排队而不是中断，避免半途中断写坏 state
+concurrency:
+  group: rss-build
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    # 增量轮次通常 1–2 分钟；给个硬上限防止卡死把队列堵住
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      # state.json 记录已抓过的帖子 ID。缓存必须跨 run 保留，
-      # 否则每次都会把同样的帖子当成"新帖"重复发布。
-      - name: 恢复抓取状态
+      # 缓存只是加速；真正的状态以 state.json 为准。
+      # restore-keys 同时兼容 v3 缓存，避免升级后首轮丢缓重抓两百多条正文。
+      - name: 恢复抓取状态（加速用，可选）
         uses: actions/cache@v4
         with:
           path: state.json
-          key: rss-state-v2-${{ github.run_id }}
+          key: rss-state-v4-${{ github.run_id }}
           restore-keys: |
-            rss-state-v2-
+            rss-state-v4-
+            rss-state-v3-
 
       - name: 装 Python
         uses: actions/setup-python@v5
@@ -44,6 +58,8 @@ jobs:
             echo "base=https://${OWNER}.github.io/${REPO}/" >> "$GITHUB_OUTPUT"
           fi
 
+      # --mode=auto：距上次全量满 30 分钟才翻全部列表页，其余轮次只抓主源第 1 页，
+      # feed 内容由 state 里窗口内的帖子重建，完整性不受影响。
       - name: 生成 RSS
         env:
           HIPDA_COOKIE: ${{ secrets.HIPDA_COOKIE }}
@@ -51,12 +67,16 @@ jobs:
           HIPDA_PASS: ${{ secrets.HIPDA_PASS }}
           RSS_PUBLIC_BASE: ${{ steps.site.outputs.base }}
           RSS_SHARECODE: ''
-        run: python build_rss.py
+        run: python build_rss.py --mode=auto
 
+      # state.json 里存着帖子正文与标题，本仓库是公开仓库，
+      # 因此不回写仓库、只存 Actions 缓存（缓存内容不经 git 公开）。
+      # 内容没有变化时本地不重写文件，Pages 侧无 diff 会自动跳过提交。
       - name: 发布到 GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./output
           publish_branch: gh-pages
-          keep_files: false
+          # true：不再整体清空，历史归档文件即使本次没生成也能保留
+          keep_files: true
