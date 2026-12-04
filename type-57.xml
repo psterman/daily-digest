@@ -1,18 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>
 <title>每日精选 · 投资</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=57</link>
-<description>投资 当天新帖（纯文字）</description>
-<lastBuildDate>Fri, 04 Dec 2026 12:11:08 +0000</lastBuildDate>
+<description>投资 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
+<lastBuildDate>Fri, 04 Dec 2026 04:34:00 +0000</lastBuildDate>
 <language>zh-CN</language>
+<generator>rss_mvp v4</generator>
+<ttl>15</ttl>
+<atom:link href="https://psterman.github.io/daily-digest/type-57.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>今天清仓了</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3479252</link>
-<guid isPermaLink='false'>4d4y-2:57-3479252</guid>
-<pubDate>Fri, 04 Dec 2026 12:11:08 +0000</pubDate>
-<category>投资</category><category>2026-12-04</category>
-<description><![CDATA[
-10年亏一半，不玩了，算是为国家做贡献吧。
-]]></description>
+<guid isPermaLink="false">4d4y-tid-3479252</guid>
+<pubDate>Fri, 04 Dec 2026 04:34:00 +0000</pubDate>
+<dc:creator>eddy_hzc</dc:creator>
+<category>全部</category><category>投资</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479252</comments>
+<description><![CDATA[<p>10年亏一半，不玩了，算是为国家做贡献吧。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479252">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>

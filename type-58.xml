@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>
+<title>每日精选 · 职场</title>
+<link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=58</link>
+<description>职场 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
+<language>zh-CN</language>
+<generator>rss_mvp v4</generator>
+<ttl>15</ttl>
+<atom:link href="https://psterman.github.io/daily-digest/type-58.xml" rel="self" type="application/rss+xml"/>
+</channel></rss>

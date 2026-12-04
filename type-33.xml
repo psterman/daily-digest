@@ -1,266 +1,201 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>
 <title>每日精选 · 汽车</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=33</link>
-<description>汽车 当天新帖（纯文字）</description>
-<lastBuildDate>Fri, 04 Dec 2026 12:10:53 +0000</lastBuildDate>
+<description>汽车 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
+<lastBuildDate>Fri, 04 Dec 2026 09:53:00 +0000</lastBuildDate>
 <language>zh-CN</language>
+<generator>rss_mvp v4</generator>
+<ttl>15</ttl>
+<atom:link href="https://psterman.github.io/daily-digest/type-33.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>FSD 今晚落地</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3479291</link>
-<guid isPermaLink='false'>4d4y-2:33-3479291</guid>
-<pubDate>Fri, 04 Dec 2026 12:10:51 +0000</pubDate>
-<category>汽车</category><category>2026-12-04</category>
-<description><![CDATA[
-64000 你会买吗？
-我买不起，希望 EAP 免费。
-iPhone 3gs ~
-]]></description>
-</item>
-<item>
-<title>同界不同命。智界销量为什么一直起不来？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479205</link>
-<guid isPermaLink='false'>4d4y-2:33-3479205</guid>
-<pubDate>Fri, 04 Dec 2026 12:10:52 +0000</pubDate>
-<category>汽车</category><category>2026-12-04</category>
-<description><![CDATA[
-今年智界品牌发布了v9和rx两款全新车型，前者还火了几个月，但是rx好像一直卖不了几辆。
-下载
-(90.26 KB)
-2026-12-4 08:17
-在五界里面，感觉智界的发展是最波折的。s7几乎没有存在感了，r7火过一下但无法持久，v9发布后热卖了几个月，但现在也不行了。至于rx，车看上去不错，但是谁都看得出来，定价过高，注定难以大卖。
-Re:Source
-]]></description>
+<guid isPermaLink="false">4d4y-tid-3479291</guid>
+<pubDate>Fri, 04 Dec 2026 09:53:00 +0000</pubDate>
+<dc:creator>chenpei</dc:creator>
+<category>全部</category><category>汽车</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479291</comments>
+<description><![CDATA[<p>64000 你会买吗？<br/>
+我买不起，希望 EAP 免费。<br/>
+iPhone 3gs ~</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479291">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>宝来停产停售、国产25年</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3479225</link>
-<guid isPermaLink='false'>4d4y-2:33-3479225</guid>
-<pubDate>Fri, 04 Dec 2026 12:10:53 +0000</pubDate>
-<category>汽车</category><category>2026-12-04</category>
-<description><![CDATA[
-https://baijiahao.baidu.com/s?id=1883567387981458646
-曾贡献一汽大众逾四分之一销量的宝来，近年来销量降幅持续高于所在细分市场
-文｜《财经》特约撰稿人 宋立伟 赵成
-在一汽
--
-大众大众品牌（下称
-“
-一汽大众
-”
-）开启第二轮电动攻势之际，曾与速腾并称
-“
-家轿双雄
-”
-的宝来退出了其产品序列。知情人士告诉《财经》，
-目前，
-宝来已经停产停售，多数经销商门店已无这款车的库存。至此，这款国产
-25
-年、累计销量超过
-370
-万辆的一代明星车型退出中国市场。
-对于宝来停产停售的原因及后续产品
-如何
-规划
-，《财经》向一汽大众问询，截至发稿，其
-相关负责人未回应。
-从产销情况来看
-。
-2026
-年
-1
-月至
-10
-月，宝来累计产量为
-22907
-辆，同比下降
-超六成
-，全部集中在前四个月。自
-5
-月起，宝来产量一直为零。
-销量方面
-，
-2026
-年前十个月，宝来累计批售
-26637
-辆，同比下降
-58.9%
-。
-9
-月，宝来单月批售量归零，终端零售尚有
-1167
-辆。
-10
-月，其零售销量仅为
-447
-辆。
-六年前，宝来
-单车
-销量就占到一汽大众总销量的四分之一以上。
-2001
-年，源自大众汽车第四代捷达的宝来以
-“
-驾驶者之车
-”
-的定位进入中国市场。历经多次换代，宝来逐渐成为一汽大众面向家庭用车市场的主力车型。
-据乘联分会统计，
-2019
-年至
-2021
-年，宝来连续三年零售销量超过速腾。
-2020
-年，宝来年零售销量达到
-34.47
-万辆，仅次于轩逸、朗逸和卡罗拉，位列中国轿车零售销量排行榜第四位。这一年，一汽大众终端销量为
-128.04
-万辆，宝来的销量贡献率约为
-27%
-。
-彼时，拥有大众、奥迪和捷达三个品牌的一汽
--
-大众，以
-211.03
-万辆的零售销量位居中国乘用车厂商销量排行榜首位。仅宝来和速腾两款车型就贡献了这家车企近三分之一的零售销量。
-2022
-年，宝来被速腾反超，年零售销量降至
-21.27
-万辆，在中国轿车零售销量排行榜上的位次也降至第十位。同年，比亚迪秦的零售销量达到
-34.19
-万辆，接近宝来两年前的销量峰值。
-也是
-这一年，比亚迪取代一汽
--
-大众，成为中国乘用车零售销量最高的厂商。
-此后数年，宝来的销量降幅持续高于所在细分市场。
-据
-中国汽车工业协会（下称
-“
-中汽协
-”）
-统计，
-2023
-年，
-A
-级燃油乘用车市场的年销量仍有近
-970
-万辆，较上年微增
-0.1%
-，宝来的批售销量已减少近三成，降至
-14.99
-万辆。
-次年，宝来批售销量跌破
-10
-万辆，同比下降
-41.8%
-，降幅约为同期
-A
-级燃油乘用车市场的三倍。至
-2025
-年，宝来年批售销量仅为
-7.78
-万辆，较
-2023
-年减少近一半。同期，
-A
-级燃油乘用车市场的销量降幅为
-18.6%
-。
-从市场容量来看，
-2022
-年，中国
-A
-级乘用车销量为
-1207.4
-万辆，
-2025
-年为
-1207.5
-万辆，两年的销量规模几乎相同。其间，
-A
-级燃油乘用车年销量由
-968.8
-万辆降至
-788.9
-万辆，减少
-179.9
-万辆；
-A
-级新能源乘用车年销量由
-238.6
-万辆增至
-418.6
-万辆，增加
-180
-万辆。新能源车的销量增量几乎与燃油车的销量减量完全相抵。
-车企
-的新品投放也在向新能源车倾斜
-。据乘联分会统计，
-2023
-年，中国
-A
-级乘用车市场上市的新能源新品达到
-35
-款，汽油车新品仅有
-16
-款。乘联分会在当年的市场分析中指出，燃油车迭代速度较慢，新能源新品快速滚动推出，进一步推动了新能源替代燃油车的趋势。
-2026
-年前十个月，
-A
-级燃油乘用车累计销量为
-503.2
-万辆，同比下降
-22.7%
-；同期，
-A
-级新能源乘用车销量同比增长
-3.3%
-，在
-A
-级乘用车市场的销量占比已超过四成。宝来同期的销量降幅较所在燃油车细分市场高出
-36.2
-个百分点。
-不只宝来，
-一汽大众其他燃油车型的销量也在收缩。
-根据第三方数据统计，
-2026
-年
-1
-月至
-10
-月，一汽大众累计批售
-44.69
-万辆，同比下降
-39.6%
-，较上年同期减少约
-29
-万辆。除近期上市的
-ID. AURA T6
-外，其余在售车型销量全线下滑。
-目前，一汽大众超过八成的销量来自迈腾、速腾和探岳三款车型。
-2026
-年前十个月，三款车型较上年同期合计减少约
-17
-万辆，占一汽大众同期销量减量的近六成。
-10
-月，迈腾单月批售销量已不足万辆，同比下降
-46.6%
-；速腾销量同比下降近六成。三款主力车型中，销量降幅相对较小的探岳，当月销量也同比下降近三成。
-一汽大众其余多款燃油车型的月销量已降至三位数。
-其中，
-高尔夫、
-CC
-和探歌
-10
-月销量均不足千辆，揽巡和揽境两款中大型
-SUV
-的批售销量合计仅为
-356
-辆。据《财经》了解，目前北京市场的一汽大众经销商在不计企业补贴的情况下仍处于亏损状态，即便是迈腾、速腾、探岳这三款支撑一汽大众销量的主力车型，单车销售亏损也在
-1
-万元左右。
-在传统燃油车型销量全线下滑的背景下，作为一汽大众第二轮电动攻势的首款车型，
-ID. AURA T6
-承担着开拓新能源市场、弥补燃油车销量减量的双重任务。能否尽快形成规模销量，降低一汽大众对少数燃油车型的依赖，是这款车上市后面临的首要考验。
-]]></description>
+<guid isPermaLink="false">4d4y-tid-3479225</guid>
+<pubDate>Fri, 04 Dec 2026 02:34:00 +0000</pubDate>
+<dc:creator>52ping</dc:creator>
+<category>全部</category><category>汽车</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479225</comments>
+<description><![CDATA[<p>https://baijiahao.baidu.com/s?id=1883567387981458646<br/>
+曾贡献一汽大众逾四分之一销量的宝来，近年来销量降幅持续高于所在细分市场<br/>
+文｜《财经》特约撰稿人 宋立伟 赵成<br/>
+在一汽<br/>
+-<br/>
+大众大众品牌（下称<br/>
+“<br/>
+一汽大众<br/>
+”<br/>
+）开启第二轮电动攻势之际，曾与速腾并称<br/>
+“<br/>
+家轿双雄<br/>
+”<br/>
+的宝来退出了其产品序列。知情人士告诉《财经》，<br/>
+目前，<br/>
+宝来已经停产停售，多数经销商门店已无这款车的库存。至此，这款国产<br/>
+25<br/>
+年、累计销量超过<br/>
+370<br/>
+万辆的一代明星车型退出中国市场。<br/>
+对于宝来停产停售的原因及后续产品<br/>
+如何<br/>
+规划<br/>
+，《财经》向一汽大众问询，截至发稿，其<br/>
+相关负责人未回应。<br/>
+从产销情况来看<br/>
+。<br/>
+2026<br/>
+年<br/>
+1<br/>
+月至<br/>
+10<br/>
+月，宝来累计产量为<br/>
+22907<br/>
+辆，同比下降<br/>
+超六成<br/>
+，全部集中在前四个月。自<br/>
+5<br/>
+月起，宝来产量一直为零。<br/>
+销量方面<br/>
+，<br/>
+2026<br/>
+年前十个月，宝来累计批售<br/>
+26637<br/>
+辆，同比下降<br/>
+58.9%<br/>
+。<br/>
+9<br/>
+月，宝来单月批售量归零，终端零售尚有<br/>
+1167<br/>
+辆。<br/>
+10<br/>
+月，其零售销量仅为<br/>
+447<br/>
+辆。<br/>
+六年前，宝来<br/>
+单车<br/>
+销量就占到一汽大众总销量的四分之一以上。<br/>
+2001<br/>
+年，源自大众汽车第四代捷达的宝来以<br/>
+“<br/>
+驾驶者之车<br/>
+”<br/>
+的定位进入中国市场。历经多次换代，宝来逐渐成为一汽大众面向家庭用车市场的主力车型。<br/>
+据乘联分会统计，<br/>
+2019<br/>
+年至<br/>
+2021<br/>
+年，宝来连续三年零售销量超过速腾。<br/>
+2020<br/>
+年，宝来年零售销量达到<br/>
+34.47<br/>
+万辆，仅次于轩逸、朗逸和卡罗拉，位列中国轿车零售销量排行榜第四位。这一年，一汽大众终端销量为<br/>
+128.04<br/>
+万辆，宝来的销量贡献率约为<br/>
+27%<br/>
+。<br/>
+彼时，拥有大众、奥迪和捷达三个品牌的一汽<br/>
+-<br/>
+大众，以<br/>
+211.03<br/>
+万辆的零售销量位居中国乘用车厂商销量排行榜首位。仅宝来和速腾两款车型就贡献了这家车企近三分之一的零售销量。<br/>
+2022<br/>
+年，宝来被速腾反超，年零售销量降至<br/>
+21.27<br/>
+万辆，在中国轿车零售销量排行榜上的位次也降至第十位。同年，比亚迪秦的零售销量达到<br/>
+34.19<br/>
+万辆，接近宝来两年前的销量峰值。<br/>
+也是<br/>
+这一年，比亚迪取代一汽<br/>
+-<br/>
+大众，成为中国乘用车零售销量最高的厂商。<br/>
+此后数年，宝来的销量降幅持续高于所在细分市场。<br/>
+据<br/>
+中国汽车工业协会（下称<br/>
+“<br/>
+中汽协<br/>
+”）<br/>
+统计，<br/>
+2023<br/>
+年，<br/>
+A<br/>
+级燃油乘用车市场的年销量仍有近<br/>
+970<br/>
+万辆，较上年微增<br/>
+0.1%<br/>
+，宝来的批售销量已减少近三成，降至<br/>
+14.99<br/>
+万辆。<br/>
+次年，宝来批售销量跌破<br/>
+10<br/>
+万辆，同比下降<br/>
+41.8%<br/>
+，降幅约为同期<br/>
+A<br/>
+级燃油乘用车市场的三倍。至<br/>
+2025<br/>
+年，宝来年批售销量仅为<br/>
+7.78<br/>
+万辆，较<br/>
+2023<br/>
+年减少近一半。同期，<br/>
+A<br/>
+级燃油乘用车市场的销量降幅为<br/>
+18.6%<br/>
+。<br/>
+从市场容量来看，…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479225">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>同界不同命。智界销量为什么一直起不来？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479205</link>
+<guid isPermaLink="false">4d4y-tid-3479205</guid>
+<pubDate>Fri, 04 Dec 2026 00:23:00 +0000</pubDate>
+<dc:creator>bigbeetle</dc:creator>
+<category>全部</category><category>汽车</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479205</comments>
+<description><![CDATA[<p>今年智界品牌发布了v9和rx两款全新车型，前者还火了几个月，但是rx好像一直卖不了几辆。<br/>
+下载<br/>
+(90.26 KB)<br/>
+2026-12-4 08:17<br/>
+在五界里面，感觉智界的发展是最波折的。s7几乎没有存在感了，r7火过一下但无法持久，v9发布后热卖了几个月，但现在也不行了。至于rx，车看上去不错，但是谁都看得出来，定价过高，注定难以大卖。<br/>
+Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479205">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>问界2026款m6 车灯颜值真不错</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479099</link>
+<guid isPermaLink="false">4d4y-tid-3479099</guid>
+<pubDate>Thu, 03 Dec 2026 02:46:00 +0000</pubDate>
+<dc:creator>cd2050</dc:creator>
+<category>汽车</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479099</comments>
+<description><![CDATA[<p>昨晚下班等红灯的时候路边看到，钻石大灯，星云尾灯，一丝惊艳，很漂亮的眼妆的感觉<br/>
+终于不是m9那种颗粒红双喜的土感，这车外观适合小姐姐，宣发好像也是奔着这个去的<br/>
+下载<br/>
+(1.31 MB)<br/>
+2026-12-3 10:45<br/>
+下载<br/>
+(397.15 KB)<br/>
+2026-12-3 10:45</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479099">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>鲨鱼上市了，没有关注吗？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479071</link>
+<guid isPermaLink="false">4d4y-tid-3479071</guid>
+<pubDate>Thu, 03 Dec 2026 00:48:00 +0000</pubDate>
+<dc:creator>52ping</dc:creator>
+<category>汽车</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479071</comments>
+<description><![CDATA[<p>21.68万元。DMO平台、前后双叉臂、有2.5T拖挂资质、带外放电、NEDC100公里续航、前后双电机加一起320KW、零百5.7秒、归方程豹品牌、国内皮卡市场又热闹起来了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479071">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>

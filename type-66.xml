@@ -1,18 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>
 <title>每日精选 · 版喃</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=66</link>
-<description>版喃 当天新帖（纯文字）</description>
-<lastBuildDate>Fri, 04 Dec 2026 12:11:10 +0000</lastBuildDate>
+<description>版喃 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
+<lastBuildDate>Fri, 04 Dec 2026 13:54:00 +0000</lastBuildDate>
 <language>zh-CN</language>
+<generator>rss_mvp v4</generator>
+<ttl>15</ttl>
+<atom:link href="https://psterman.github.io/daily-digest/type-66.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>iPhone 17 pm 换成 iPhone air，太爽了</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479313</link>
+<guid isPermaLink="false">4d4y-tid-3479313</guid>
+<pubDate>Fri, 04 Dec 2026 13:54:00 +0000</pubDate>
+<dc:creator>dreamslzy</dc:creator>
+<category>全部</category><category>版喃</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479313</comments>
+<description><![CDATA[<p>17pm 用了快一年，亲妹的 16pm 刚好充电口出了点状况，所以我的 17pm 给了她，把老婆的备用机 air 拿过来暂时用着。<br/>
+只能说，air 的 手感和质感，太爽了。后面看看当主力机，电力表现怎样。<br/>
+下载<br/>
+(773.14 KB)<br/>
+2026-12-4 21:54</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479313">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>不懂就问：如果都在光线充足的环境下用手机，是不是不用关注是不是高频 PWM 调光</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3479240</link>
-<guid isPermaLink='false'>4d4y-2:66-3479240</guid>
-<pubDate>Fri, 04 Dec 2026 12:11:10 +0000</pubDate>
-<category>版喃</category><category>2026-12-04</category>
-<description><![CDATA[
-换句话说，如果都是在光线充足的条件下用手机，还是觉得眼睛不舒服，是不是应该不是手机 PWM 调光的问题，而是其他原因
-]]></description>
+<guid isPermaLink="false">4d4y-tid-3479240</guid>
+<pubDate>Fri, 04 Dec 2026 03:29:00 +0000</pubDate>
+<dc:creator>DREAMED</dc:creator>
+<category>全部</category><category>版喃</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479240</comments>
+<description><![CDATA[<p>换句话说，如果都是在光线充足的条件下用手机，还是觉得眼睛不舒服，是不是应该不是手机 PWM 调光的问题，而是其他原因</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479240">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>美国枪杀亲夫新闻两则</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479122</link>
+<guid isPermaLink="false">4d4y-tid-3479122</guid>
+<pubDate>Thu, 03 Dec 2026 04:32:00 +0000</pubDate>
+<dc:creator>guxu</dc:creator>
+<category>版喃</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479122</comments>
+<description><![CDATA[<p>一是这一对，男的显然是一位爱枪牛仔猛男。<br/>
+下载<br/>
+(250.83 KB)<br/>
+2026-12-3 12:16<br/>
+案发后女人说是俩人争吵后男人打她，快被打死了，她没办法才还击。但后来警方说该女之前就经常家暴丈夫，还曾经一把把男人扔出窗外<br/>
+第二起是老公不注意枪支安全，从不把枪收好。老婆因此和他吵过很多次，最后一次女人拿起男人乱放的枪说：你这样很危险的！谁都可以拿，打了人怎么办？！说着就扣动了扳机</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479122">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
