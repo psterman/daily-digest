@@ -3,11 +3,316 @@
 <title>每日精选 · 2026-12-06</title>
 <link>https://www.4d4y.com/forum/</link>
 <description>2026-12-06 全部新帖快照</description>
-<lastBuildDate>Sun, 06 Dec 2026 10:55:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 15:33:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>1440</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/archive/feed-2026-12-06.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>许愿了一个Windows EPUB 阅读器：Rust + egui，不套 WebView</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479623</link>
+<guid isPermaLink="false">4d4y-tid-3479623</guid>
+<pubDate>Sun, 06 Dec 2026 15:33:00 +0000</pubDate>
+<dc:creator>asup</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479623</comments>
+<description><![CDATA[<p>前两天发现竟然找不到打开3Gb epub文件的程序，并且能很好地显示样式。折腾了几天（给AI许愿），写了个 Windows 上的 EPUB 阅读器，纯 Rust + egui 自己画字排版，兼顾打开运行性能与样式，不内嵌浏览器内核，开源 MIT。<br/>
+仓库和下载地址：<br/>
+https://github.com/asuplive/EPUBRust<br/>
+Release 里是单文件 exe，8.5MB 左右，免安装，双击就能读。<br/>
+简单说下做了什么：<br/>
+1、解析：EPUB2/EPUB3，nav.xhtml 与 toc.ncx 都支持（多级目录），按 spine 顺序渲染；封面、书名、作者、语言都取到。<br/>
+2、渲染：egui 自绘分页，没有 WebView。标题层级、段落、引用、有序无序列表（含嵌套序号）、表格、代码块、分隔线、图片等比缩放都在；粗体、斜体、下划线、删除线、上下标、小字这些行内样式也支持；链接可点，外链交系统浏览器，内链跳锚点。<br/>
+3、样式：内置一个迷你 CSS 引擎，四种模式——原书样式 / 标准书籍样式 / 标准 HTML 样式 / 自定义 CSS。书内 CSS（manifest + 章节 style + 元素 style=&quot;&quot;）、@media、@font-face 都能认，层叠继承按规范走；样式面板可以实时调字号系数、段间距、首行缩进、对齐，书内 CSS 和内嵌字体可以单独开关。<br/>
+4、排版：单栏 / 双栏同屏，双栏是左右两列一屏、按页翻动（一次前进两栏）；列间距和页边距可调；窗口可用宽度小于 620px 自动降成单栏。<br/>
+5、主题：浅色、深色、护眼绿、羊皮纸、夜间纯黑，正文/背景/标题/引用/选中色成套定义，切换即时生效并且记住。<br/>
+6、性能：文本用 LayoutJob 一次性排版再按列高切片，只有被切断的尾巴在下一页重排；只在换章、改窗口尺寸、改字号行距、换主题、改样式时才重排，滚轮和重绘不触发重新解析。资源按需从 zip 里读，不整本预解压。<br/>
+7、阅读体验：目录侧栏点击跳转；页码（双栏显示&quot;第 X-Y / N 页&quot;）+ 章节序号 + 全书百分比；跨启动记忆阅读位置和窗口尺寸；最近打开 20 条；拖 epub 到窗口直接打开；命令行参数打开；滚轮和键盘都能翻页；3 秒无操作自动隐藏工具栏。<br/>
+8、中文字体：从 C:\Windows\Fonts 加载雅黑/黑体/宋体，正文、粗体、标题分别装配字体族，中英混排同一基线；字体缺失自动回退并提示，不会崩。<br/>
+9、健壮性：损坏或非 EPUB 文件给中文提示并停在欢迎页；解析和 IO 全链路用 Result，不用 unwrap 处理外部输入。<br/>
+构建环境：Windows 10/11，edition 2024、MSRV 1.85，cargo 1.100 验证过；必须切到 stable-x86_64-pc-windows-gnu 工具链（…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479623">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>对我来说，阔直屏就是最完美的手机形态</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479622</link>
+<guid isPermaLink="false">4d4y-tid-3479622</guid>
+<pubDate>Sun, 06 Dec 2026 15:19:00 +0000</pubDate>
+<dc:creator>taylor_chen</dc:creator>
+<category>全部</category><category>版喃</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479622</comments>
+<description><![CDATA[<p>不像之前的手机那么长，宽点也可以握的住，看起来就像小一号平板，再配上niagara launcher，非常满意。不过我的机器是酷派那款，性能确实不行，看在价钱的份上可以忍，等明年各家的新阔屏机出来再换。<br/>
+下载<br/>
+(609.71 KB)<br/>
+2026-12-6 23:19</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479622">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>该死的WorkBuddy，积分是拿来这么用的吗？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479621</link>
+<guid isPermaLink="false">4d4y-tid-3479621</guid>
+<pubDate>Sun, 06 Dec 2026 15:16:00 +0000</pubDate>
+<dc:creator>暗暗一笑</dc:creator>
+<category>全部</category><category>版喃</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479621</comments>
+<description><![CDATA[<p>今天年底垃圾汇总材料生产中，已经整理好材料，懒得自己一项项做进迎检文档里，偷懒让这货来搞，条条框框很明确的。基本没有难度，指令中顺嘴提了一句部分涉及人员隐私的文件要做适当脱敏处理，然后愉快地玩耍去了，过两小时回来一看，几百积分没了，还在没完没了的反复搞脱敏，立马叫丫的别搞了隐私，先把正事做完。接下来三下五除二文档做好了，打开一看，姥姥的丫把所有纸质签到表扫描件人名给一个个涂黑，有些联系人名单也涂黑，成绩单上人名它留个姓，改为张某一，黄某二，就差没把领导小组成员也涂黑了。气得我脑袋冒烟它个王八蛋。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479621">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>Meta的账户体系是不是太乱了，屎山一样</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479620</link>
+<guid isPermaLink="false">4d4y-tid-3479620</guid>
+<pubDate>Sun, 06 Dec 2026 14:56:00 +0000</pubDate>
+<dc:creator>lcjin</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479620</comments>
+<description><![CDATA[<p>最近注册facebook 弄ins绑定，被绕晕了。个人主页 公共主页，Facebook账户，谷歌邮箱，ins账户的从属关系被完全绕晕了。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479620">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>笔记本充电头，</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479619</link>
+<guid isPermaLink="false">4d4y-tid-3479619</guid>
+<pubDate>Sun, 06 Dec 2026 14:49:00 +0000</pubDate>
+<dc:creator>woaijinjin</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479619</comments>
+<description><![CDATA[<p>不知道，现在有那些靠谱的，65W的</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479619">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>火云邪神是真练家子啊</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479617</link>
+<guid isPermaLink="false">4d4y-tid-3479617</guid>
+<pubDate>Sun, 06 Dec 2026 14:32:00 +0000</pubDate>
+<dc:creator>timedia</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479617</comments>
+<description><![CDATA[<p>下载<br/>
+(1.5 MB)<br/>
+2026-12-6 22:32<br/>
+星爷电影里的龙套一个赛一个顶<br/>
+哇</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479617">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>PC端在线影视点播工具推荐</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479614</link>
+<guid isPermaLink="false">4d4y-tid-3479614</guid>
+<pubDate>Sun, 06 Dec 2026 14:22:00 +0000</pubDate>
+<dc:creator>tearsgone</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479614</comments>
+<description><![CDATA[<p>来源：<br/>
+https://github.com/jixiejishu/md5<br/>
+AinanPlayer（原名 CatPawPlayer，md5 源）<br/>
+PC 版猫爪源播放器<br/>
+项目：<br/>
+https://github.com/Ainanya21/AinanPlayer<br/>
+频道：<br/>
+https://t.me/AinanPlayer<br/>
+群组：<br/>
+https://t.me/AinanPlayerChat<br/>
+md5 接口<br/>
+2.1 唐三/王小二放牛娃（⭐ 五选一）<br/>
+⭐ Miraplay 专用（实为通用接口，首选）：<br/>
+https://9280.kstore.vip/cat/index.js.md5<br/>
+http://wexfnw:<br/>
+[email protected]<br/>
+/index.js.md5<br/>
+http://wexfnw:<br/>
+[email protected]<br/>
+/index.js.md5<br/>
+http://wexfnw:<br/>
+[email protected]<br/>
+/index.js.md5<br/>
+备用：<br/>
+https://gh-proxy.org/https://raw ... /niuer/index.js.md5</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479614">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>小米的那个智能眼镜</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479613</link>
+<guid isPermaLink="false">4d4y-tid-3479613</guid>
+<pubDate>Sun, 06 Dec 2026 14:13:00 +0000</pubDate>
+<dc:creator>dltjnu</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479613</comments>
+<description><![CDATA[<p>支持配近视镜吗？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479613">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>有大神做了类wine的工作，可以在android或者chrome浏览器上跑ios的app</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479612</link>
+<guid isPermaLink="false">4d4y-tid-3479612</guid>
+<pubDate>Sun, 06 Dec 2026 13:55:00 +0000</pubDate>
+<dc:creator>joylotus</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479612</comments>
+<description><![CDATA[<p>网址如下<br/>
+https://silike.app/</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479612">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>SE3还能升级到iOS18吗</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479610</link>
+<guid isPermaLink="false">4d4y-tid-3479610</guid>
+<pubDate>Sun, 06 Dec 2026 13:44:00 +0000</pubDate>
+<dc:creator>jackwufan</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479610</comments>
+<description><![CDATA[<p>上周在论坛里收了个SE3，系统17.5.1，可是我手表S10 系统11.5，官方要求SE3最低要系统18才能配对，目前SE3推送是iOS27.2.1，看升到27的人说续航大减，所以想只升级到18，是否还有渠道啊</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479610">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>京东这种店靠谱吗，价差很大</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479608</link>
+<guid isPermaLink="false">4d4y-tid-3479608</guid>
+<pubDate>Sun, 06 Dec 2026 13:14:00 +0000</pubDate>
+<dc:creator>yyd_52</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479608</comments>
+<description><![CDATA[<p>有的300多一瓶有的100多<br/>
+下载<br/>
+(263.44 KB)<br/>
+2026-12-6 21:14<br/>
+Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479608">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>有个微信公众号，叫根号下的螺丝，卖一堆书</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479606</link>
+<guid isPermaLink="false">4d4y-tid-3479606</guid>
+<pubDate>Sun, 06 Dec 2026 13:06:00 +0000</pubDate>
+<dc:creator>tauercky</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479606</comments>
+<description><![CDATA[<p>看贴图似乎很精美，是骗人的吗？还是说有正规出版社</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479606">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>三星Xcover7pro 三防机被我刷的堪用了，玄学</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479605</link>
+<guid isPermaLink="false">4d4y-tid-3479605</guid>
+<pubDate>Sun, 06 Dec 2026 12:39:00 +0000</pubDate>
+<dc:creator>yourpanic</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479605</comments>
+<description><![CDATA[<p>我这个美版，小程序查询是tm运营商版<br/>
+然后刷机的固件是tm版，装上抖音很卡顿<br/>
+然后我发现同样的att运营商的固件，比tm要体积小几mb<br/>
+于是刷了，居然流畅的很<br/>
+玄学了<br/>
+堪用<br/>
+下载<br/>
+(575.35 KB)<br/>
+2026-12-6 20:42<br/>
+Tm的有个固件，大核一直满速，我怀疑三星没给tm做包的发工资</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479605">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>绘睡的水暖毯咋这么贵</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479604</link>
+<guid isPermaLink="false">4d4y-tid-3479604</guid>
+<pubDate>Sun, 06 Dec 2026 12:38:00 +0000</pubDate>
+<dc:creator>zhanghe</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479604</comments>
+<description><![CDATA[<p>在京东搜索水暖毯，大概两三百块钱。有人推荐绘睡，一看六七百，这个牌子特别好吗？<br/>
+Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479604">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>今天帝都的雪真给力啊</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479603</link>
+<guid isPermaLink="false">4d4y-tid-3479603</guid>
+<pubDate>Sun, 06 Dec 2026 12:35:00 +0000</pubDate>
+<dc:creator>zhao414</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479603</comments>
+<description><![CDATA[<p>下载<br/>
+(8 MB)<br/>
+2026-12-6 20:38<br/>
+还在下，还没有停的意思。<br/>
+下载<br/>
+(1.42 MB)<br/>
+2026-12-6 20:35<br/>
+下载<br/>
+(1.43 MB)<br/>
+2026-12-6 20:35</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479603">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>大饼应该反弹了吧</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479602</link>
+<guid isPermaLink="false">4d4y-tid-3479602</guid>
+<pubDate>Sun, 06 Dec 2026 12:33:00 +0000</pubDate>
+<dc:creator>iikii</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479602</comments>
+<description><![CDATA[<p>下载<br/>
+(92.41 KB)<br/>
+2026-12-6 20:32<br/>
+看马一龙反复横跳</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479602">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>近期买了d版推荐的龙牙、昂垦裤子</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479600</link>
+<guid isPermaLink="false">4d4y-tid-3479600</guid>
+<pubDate>Sun, 06 Dec 2026 12:14:00 +0000</pubDate>
+<dc:creator>lisinxyc</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479600</comments>
+<description><![CDATA[<p>夏天买了龙牙暗行的很薄的裤子，透气性很好，但是不耐磨穿了2个月就起球，反馈给客服很爽快就让我退回，可以换成其他的裤子。补差价换了先锋10号秋冬季裤子，版型很不错透气又保暖。<br/>
+又买了昂垦的秋冬裤子，版型差很多，穿了2次就开线，反馈给客服，答复补偿5元让我找裁缝去补线……<br/>
+龙牙还是可以购入的，虽然价格贵一点，但是服务和版型都没毛病。<br/>
+至于昂垦，再不会买了<br/>
+下载<br/>
+(903.09 KB)<br/>
+2026-12-6 20:13</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479600">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>今天居然打雷下雷阵雨</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479598</link>
+<guid isPermaLink="false">4d4y-tid-3479598</guid>
+<pubDate>Sun, 06 Dec 2026 12:07:00 +0000</pubDate>
+<dc:creator>电我</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479598</comments>
+<description><![CDATA[<p>这是冬季了啊，没遇到过这种天气</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479598">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>咸鱼卖东西越来越难了。。。</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479599</link>
+<guid isPermaLink="false">4d4y-tid-3479599</guid>
+<pubDate>Sun, 06 Dec 2026 12:07:00 +0000</pubDate>
+<dc:creator>1165501668</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479599</comments>
+<description><![CDATA[<p>收手续费不说，最近网上还说要收税。。。<br/>
+下载<br/>
+(685.48 KB)<br/>
+2026-12-6 20:07</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479599">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>柳州的一些观察</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479596</link>
+<guid isPermaLink="false">4d4y-tid-3479596</guid>
+<pubDate>Sun, 06 Dec 2026 11:40:00 +0000</pubDate>
+<dc:creator>yxmr</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479596</comments>
+<description><![CDATA[<p>1、市政建设差不多是包邮区镇上水平<br/>
+2、物价感人，打车7公里20分钟只要11块，一碗老友粉二两粉加牛肉粉肠啥的只要9块，吃的我美滋滋甚至不好意思又在店里拿了瓶饮料，头疗推拿啥的基本算下来一分钟一块钱多点<br/>
+3、气候现在这个季节很舒服，白天二十几度不算太热，晚上甚至有点海风的感觉，溜街非常惬意，柳江边上走走更是天花板级的体验，比重庆两江的亲水体验还强<br/>
+4、没事去柳南万达旁边一个挺大的小区溜达一圈，小区周边的底商夜市很热闹，但一圈逛下来也不少关门的<br/>
+可能是自己年纪大了心态变了，逛着总有点落寞的感觉，可能最大的问题是街边实体店看上去真的太惨了。。。刚工作时出差到一个城市找当地人爱去的馆子都是人山人海红红火火，现在很少见到这种人气了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479596">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>pdd赶大集物品推荐之手电筒</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479595</link>
+<guid isPermaLink="false">4d4y-tid-3479595</guid>
+<pubDate>Sun, 06 Dec 2026 11:33:00 +0000</pubDate>
+<dc:creator>ttteee</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479595</comments>
+<description><![CDATA[<p>手电筒，大号的，就又粗又硬那种，20多里面长，全金属外壳，不是小小细细的<br/>
+30几块钱，typec充电口，带电量显示，还是很值的<br/>
+下载<br/>
+(403.41 KB)<br/>
+2026-12-6 19:35<br/>
+下载<br/>
+(401.47 KB)<br/>
+2026-12-6 19:36<br/>
+下载<br/>
+(440.33 KB)<br/>
+2026-12-6 19:36</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479595">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>让workbuddy清理程序把豆包卸载了</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3479593</link>
