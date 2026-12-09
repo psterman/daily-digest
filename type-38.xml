@@ -3,11 +3,111 @@
 <title>每日精选 · 大杂烩</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=38</link>
 <description>大杂烩 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Tue, 08 Dec 2026 15:27:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 05:07:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-38.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>SES 4.2寸双色墨水屏价签改造</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480002</link>
+<guid isPermaLink="false">4d4y-tid-3480002</guid>
+<pubDate>Wed, 09 Dec 2026 05:07:00 +0000</pubDate>
+<dc:creator>寒冰炫</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480002</comments>
+<description><![CDATA[<p>好几年前买了10个SES的4.2的价签，这个价签基本全新，且墨水屏基本没有老化，无残影和发虚，只是那几年一直没折腾，就放到柜子里好几年，前段时间忽然想起了有这么个东西，网上也看到了有人折腾这个，已经折腾得很完美了，把东付价签上的da14585蓝牙芯片和这个价签上的座子部分结合起来，改了一个可以显示日历图片的墨水屏小玩具，去立创开源广场把电路板复制过来，有些地方稍微改改，更适用于我的板子，等了好几天嘉立创白嫖的板子到手就开干，到手就改了3个，刷固件用jlink即可。<br/>
+当初9.9一个买的，10个才包邮，所以买了10个。<br/>
+东付这个算下来一个8块钱，和这个4.2寸的比性价比就没这么高了。<br/>
+黑色板子上东付价签的板子，使用它的da14585，绿色的是4.2价签的板子，使用了它的座子。<br/>
+下载<br/>
+(4.36 MB)<br/>
+2026-12-9 12:54<br/>
+电路板3d效果图<br/>
+下载<br/>
+(418.61 KB)<br/>
+2026-12-9 13:12<br/>
+嘉立创的板子到了，从上面两个板子把对应的零件搬过来，自己需要准备的就是一个按钮和一个1k电阻。<br/>
+下载<br/>
+(4.4 MB)<br/>
+2026-12-9 12:54<br/>
+这个三色的led也是原来的板子上的。<br/>
+下载<br/>
+(4.07 MB)<br/>
+2026-12-9 12:54<br/>
+接上墨水屏。<br/>
+下载<br/>
+(4.16 MB)<br/>
+2026-12-9 12:54<br/>
+刷好对应的固件，上电连上蓝牙设置一下，即可显示对应的内容，有两种模式，一种是日历墨水，另一种是图片模式。<br/>
+下载<br/>
+(4.06 MB)<br/>
+2026-12-9 12:54<br/>
+通过一个价签助手来设置，上传图片。<br/>
+下载<br/>
+(846.38 KB)<br/>
+2026-12-9 12:54<br/>
+这是显示图片的效果。<br/>
+下载<br/>
+(4.31 MB)<br/>
+2026-12-9 12:54<br/>
+电池和外壳都是使用原来价签的，没有改动，3个2450电池，下一步可以折腾改成锂电的。<br/>
+下载<br/>
+(4.23 MB)<br/>
+2026-12-9 12:54<br/>
+前后共改了3个，剩下的慢慢改。<br/>
+下载<br/>
+(4.11 MB)<br/>
+2026-12-9 12:54<br/>
+下一步还可以改成5号电池的方式来供电，因为这个价签没有座子，所以没法很好的立起来，改成这个电池盒可以刚刚好。<br/>
+下载<br/>
+(3.52 MB)<br/>
+2026-12-9 12:54<br/>
+发完收工。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480002">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>请教一下市直事业单位的收入</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479981</link>
+<guid isPermaLink="false">4d4y-tid-3479981</guid>
+<pubDate>Wed, 09 Dec 2026 03:27:00 +0000</pubDate>
+<dc:creator>ke9035</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479981</comments>
+<description><![CDATA[<p>侄女老家是河北的，明年毕业，学的马哲专业，想报考石家庄市直事业单位。<br/>
+想先了解一下相关待遇和未来的发展。<br/>
+问了AI，不知道情况是否真实？将来评上副教授，待遇又怎么样<br/>
+下载<br/>
+(263.25 KB)<br/>
+2026-12-9 11:28</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479981">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>为什么宏观上GDP增长了，一些微观主体的体感却偏冷？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479952</link>
+<guid isPermaLink="false">4d4y-tid-3479952</guid>
+<pubDate>Wed, 09 Dec 2026 00:42:00 +0000</pubDate>
+<dc:creator>悠闲自发热</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479952</comments>
+<description><![CDATA[<p>https://mp.weixin.qq.com/s/fyY0Fozu4yn2FUU9YiVYaw<br/>
+我们不能就宏观谈宏观，而是需要从微观视角分析内需不足的原因。当前一个明显现象是宏观和微观脱节，表现为宏观数据与微观体感不一致。从宏观上看，GDP增长4.5%—5%，但一些微观主体体感偏冷，经济中的积极因素无法顺畅传递到内需和微观主体。这种“温差”，不是单一因素所导致，而是多重因素叠加的结果。一方面，我们要看到宏观经济的活力韧性，另一方面，也不能忽视微观主体的真实感受。消除这种“温差”，就需要宏观政策发力与微观体感回暖的同步同频。<br/>
+针对内需不足，如果回避微观问题，只是一味加大总量政策刺激力度，效果未必理想。总量内需不足的重要原因是增长逻辑已经发生变化。改革开放前三十年增长较快，与快速工业化密切相关。快速工业化有三个重要推动因素：一是改革红利，解决动力问题；二是开放红利，解决市场和资金问题；三是人口红利，具备国际竞争中的成本优势。快速工业化过程中形成了较好的成果分享机制。工业化首先创造了大量就业岗位，并不断提高工资水平，使很多人获得收入；农村剩余劳动力向城市转移，又提高了农民收入，并与城镇化过程相伴，不断提升消费需求及优化消费结构。人口流动和城镇化推动房地产发展，房地产价格的持续上升又产生资产效应，改善家庭、企业和地方政府的资产负债表，提振了信心，进一步激发投资与消费。地方政府在这一过程中发挥助推器作用，土地财政随之形成，进一步推动投资需求，形成内需与经济增长的正向循环。<br/>
+这种格局在2008年以后开始发生变化。伴随着美国的次贷危机及外需下滑，我国的经济下行更多源于结构性因素，主要是传统增长动能逐步衰减，如改革红利、全球化红利、人口红利衰减，农村剩余劳动力转移越过刘易斯拐点后，若要进一步转移，更多需要以家庭迁徙为基础，而城市公共服务等方面尚未完全准备好。工业化面临资源、环境、生态等条件的约束，所导致的潜在增长率下降，房地产出现收缩，特别是2021年以后出现比较明显的转折点。<br/>
+增长路径变化后，原有成果分享机制也发生重大变化。工业化步伐放缓、农村剩余劳动力转移面临转折点，就业岗位减少，通过收入效应影响家庭消费；房地产逆转又通过资产效应，使家庭、企业和地方政府的资产负债表变差，预期减弱。企业投资除了考虑投资成本（利息）外，还要考虑产成品市场的供求状况及利润回报，供强需弱的市场格局、价格低迷、内卷式竞争，预期转弱下对利率不敏感，从而导致投资需求不足，在这个过程中，地方政府的功能也在发生变化。土地财政收缩、地方融资平台压缩以及地方债务压力，使不少地方出现财政困难，也削弱了地方政府促进投资和消费的能力，进一步加剧市场总体低迷。这些变化构成了当前内需不足背后的微观逻辑。<br/>
+科技领域表现亮眼，但科技板块占GDP的比重大约为18%，受益群体相对有限。大量就业人口主要分布在第二产业、第三…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479952">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>11月销量前10仅一款燃油车 卡罗拉锐放居第十</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3479949</link>
+<guid isPermaLink="false">4d4y-tid-3479949</guid>
+<pubDate>Wed, 09 Dec 2026 00:25:00 +0000</pubDate>
+<dc:creator>52ping</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479949</comments>
+<description><![CDATA[<p>燃油车这么快就完蛋了<br/>
+下载<br/>
+(360.83 KB)<br/>
+2026-12-9 08:25</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479949">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>【電車】L2 &amp; L3</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3479937</link>
@@ -401,47 +501,5 @@ GL.iNet 表示，已于 11 月 20 日 05:44 UTC 修复了云端漏洞，并于�
 <category>全部</category><category>大杂烩</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3479560</comments>
 <description><![CDATA[<p>？？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479560">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>想问一下，这样需要登入两个抖音吗？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479534</link>
-<guid isPermaLink="false">4d4y-tid-3479534</guid>
-<pubDate>Sun, 06 Dec 2026 04:41:00 +0000</pubDate>
-<dc:creator>婺源港头</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479534</comments>
-<description><![CDATA[<p>2.00 复制打开抖音，看看【朝酒晚舞的作品】# 折叠屏正确打开方式  https://v.douyin.com/1NtqzEtchxo/ :9pm jpQ:/<br/>
-[email protected]<br/>
-11/20</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479534">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>在新电脑上运行上古时代的古董：DOS、Windows 3.x、Windows 9x/ME、Windows NT</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479530</link>
-<guid isPermaLink="false">4d4y-tid-3479530</guid>
-<pubDate>Sun, 06 Dec 2026 04:17:00 +0000</pubDate>
-<dc:creator>z16166</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479530</comments>
-<description><![CDATA[<p>一个名叫Atakan Gesmeli的哥们，专门给这些老古董OS提供新硬件的支持，让这些老古董可以跑在新硬件上，访问新的外设硬件。爱干这事的不止他一人。<br/>
-这是他的repo列表：<br/>
-https://github.com/ages2001?tab=repositories<br/>
-开发者对已有 45 年历史的 DOS 和 Windows 3.1 进行了改造，使其驱动程序能够支持新系统上的现代音频、磁盘和 USB 设备——新增了对 NVMe、USB4、Thunderbolt、Intel HD Audio 和蓝光 UDF 的支持。<br/>
-https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479530">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>闲鱼飞速卖了个手机，惴惴不安</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3479509</link>
-<guid isPermaLink="false">4d4y-tid-3479509</guid>
-<pubDate>Sun, 06 Dec 2026 01:45:00 +0000</pubDate>
-<dc:creator>singlejoe</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3479509</comments>
-<description><![CDATA[<p>昨晚刚挂上就被秒了iphone17promax 全新未拆的<br/>
-贩子马上要地址和电话，让顺丰上门取货，说取完货就付款<br/>
-第二天一早顺丰来，拍照取货，给对方发取货的照片和单号<br/>
-对方让我点发货无需物流后<br/>
-马上收货了<br/>
-钱到支付宝了，但我有点后怕。。。<br/>
-不会有啥坑吧</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479509">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
