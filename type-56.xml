@@ -3,11 +3,293 @@
 <title>每日精选 · Discovery</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=56</link>
 <description>Discovery 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Tue, 15 Dec 2026 02:02:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 15:58:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-56.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>一根 U 盘就能让 RTX 3090 跑起通义千问</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480945</link>
+<guid isPermaLink="false">4d4y-tid-3480945</guid>
+<pubDate>Tue, 15 Dec 2026 15:58:00 +0000</pubDate>
+<dc:creator>kavenshi</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480945</comments>
+<description><![CDATA[<p>有人把本地 AI 推理玩到了裸机级别，不用操作系统、不用 CUDA，一根 U 盘就能让 RTX 3090 跑起通义千问！<br/>
+整个启动程序只有 704KB，使用汇编语言编写，直接通过主板 UEFI 启动。<br/>
+从 U 盘加载体积为 5.3GB 的 Qwen3.5-9B（Q4_K_M），绕过传统显卡驱动和 CUDA，直接调用 RTX 3090 进行推理。<br/>
+作者公布的测试成绩：<br/>
+・上下文长度：64K<br/>
+・生成速度：105.4 tok/s<br/>
+・无需 Windows 或 Linux<br/>
+・无需虚拟机、QEMU 或 Proxmox<br/>
+一台电脑、一张显卡、一根 U 盘，开机就能跟 AI 聊天。<br/>
+这个开源项目叫 llm.asm，目前在 GitHub 已突破 8K Star。<br/>
+更离谱的是，同一张 RTX 3090 裸机运行 Qwen4-35B-A3B，作者还测出了下面这组数据：<br/>
+→ 64K 上下文<br/>
+→ 显存占用仅 22GB<br/>
+→ 解码速度 145～150 tok/s<br/>
+→ 峰值速度 153.5 tok/s<br/>
+当然，目前这些成绩均来自作者自测，尚未得到第三方真机复现，而且项目主要针对 RTX 30 系显卡，折腾门槛并不低。<br/>
+但真正牛逼的地方，是它直接砍掉了操作系统、传统驱动、CUDA 和常规推理框架这一整套软件栈。<br/>
+插上 U 盘，开机直接进入 AI 聊天界面，这不就是一台纯粹的离线 AI 机器吗？<br/>
+MIT 协议开源，免费折腾。<br/>
+https://github.com/alesha-pro/llm.asm</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480945">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>难道是游客太多，泰国已经无力接待了？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480935</link>
+<guid isPermaLink="false">4d4y-tid-3480935</guid>
+<pubDate>Tue, 15 Dec 2026 14:20:00 +0000</pubDate>
+<dc:creator>JiaZhi</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480935</comments>
+<description><![CDATA[<p>https://mp.weixin.qq.com/s/hE99lAJ1j8zjKmANLJqgFg<br/>
+泰国政府官网15日发布公告称，泰国内阁会议已批准向外国游客征收旅游入境费。泰国政府将向通过所有渠道入境泰国的外国游客收取每人450泰铢费用。<br/>
+大约折合人民币88元。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480935">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>诸葛亮大模型</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480934</link>
+<guid isPermaLink="false">4d4y-tid-3480934</guid>
+<pubDate>Tue, 15 Dec 2026 14:18:00 +0000</pubDate>
+<dc:creator>xuechangkong</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480934</comments>
+<description><![CDATA[<p>刚刚看三国演义里讲到说徐庶、石广元诸人务于精熟，唯孔明独观其大略。之前一直想不明白怎么独观其大略就好呢。<br/>
+忽然想到这不就是模型差距嘛。<br/>
+四人是小模型，逐句精读，死记细节，适合按章办事，做到刺史郡守；<br/>
+诸葛亮是大模型，不困在细碎章句，优先抓全局脉络、因果走向。<br/>
+不是不看细节，是算力优先分配给战略推演。<br/>
+所谓观其大略，就是建立完整的世界模型。<br/>
+from 星槎</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480934">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>突然觉得东成西就太超前了吧</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480929</link>
+<guid isPermaLink="false">4d4y-tid-3480929</guid>
+<pubDate>Tue, 15 Dec 2026 13:21:00 +0000</pubDate>
+<dc:creator>roc.wang</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480929</comments>
+<description><![CDATA[<p>现在仍然觉得后无来者<br/>
+超好笑<br/>
+是什么风格呢，那个服化道</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480929">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>买一台macmini放到国外有啥利弊</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480927</link>
+<guid isPermaLink="false">4d4y-tid-3480927</guid>
+<pubDate>Tue, 15 Dec 2026 12:47:00 +0000</pubDate>
+<dc:creator>big-tiger</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480927</comments>
+<description><![CDATA[<p>现在又是**又是买国外的号<br/>
+太麻烦了<br/>
+如果有国外的好朋友<br/>
+买一台macmini配置好直接放他家<br/>
+然后再买一个uu远程国际版<br/>
+是不是就一劳永逸了<br/>
+有啥弊端吗</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480927">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>请教家庭网络白名单设置，以防止孩子浏览色情网站</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480924</link>
+<guid isPermaLink="false">4d4y-tid-3480924</guid>
+<pubDate>Tue, 15 Dec 2026 12:26:00 +0000</pubDate>
+<dc:creator>chinaemunanpa</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480924</comments>
+<description><![CDATA[<p>初三孩子经常和同学交流色情网站，一是那些网站毫无底线，各种变态的、地下的都有，另外还怕中各种病毒。原来用的黑名单，后来发现简直ban不过来。所以改用白名单，但用的红米wifi6，白名单很麻烦，要一台一台设备设置，而且苹果手机不知怎么回事还不能ban mac地址，我问ai，让我用带审查的dns，但不知这些dns是否会暴露我科学上网<br/>
+推荐的免费家庭过滤 DNS 地址Cloudflare for Families（推荐，响应快）：首选 DNS：1.1.1.3备用 DNS：1.0.0.3AdGuard DNS（家庭保护版，兼顾去广告）：首选 DNS：94.140.14.15备用 DNS：94.140.15.16CleanBrowsing（家庭过滤版）：首选 DNS：185.228.168.168备用 DNS：185.228.169.168<br/>
+另外有没有什么软件可以一劳永逸的阻止孩子看色情网站？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480924">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>大妈放货了，富哥可以冲了</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480912</link>
+<guid isPermaLink="false">4d4y-tid-3480912</guid>
+<pubDate>Tue, 15 Dec 2026 10:22:00 +0000</pubDate>
+<dc:creator>天涯无泪</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480912</comments>
+<description><![CDATA[<p>三网 CN2 GIA（Premium 线路）━━<br/>
+US  LAX.AS3.Pro.TINY<br/>
+价格$11.90/月<br/>
+配置 1 vCPU / 2GB RAM / 20GB SSD<br/>
+流量 1000GB @ 1Gbps（双向，超量后 4Mbps）<br/>
+购买：<br/>
+https://www.dmit.io/aff.php?aff=12648<br/>
+&amp;pid=253<br/>
+不含aff链接：<br/>
+https://www.dmit.io/aff.php?aff&amp;<br/>
+pid=253<br/>
+US LAX.AS3.Pro.Pocket<br/>
+价格 $17.90/月<br/>
+配置 2 vCPU / 2GB RAM / 40GB SSD<br/>
+流量  1500GB @ 4Gbps（双向，超量后 4Mbps）<br/>
+购买：<br/>
+https://www.dmit.io/aff.php?aff=12648<br/>
+&amp;pid=254<br/>
+不含aff链接<br/>
+https://www.dmit.io/aff.php?aff&amp;<br/>
+pid=254</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480912">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>中国通史，范文澜，我记得好多年前这里有很精排的版本啊，还是那个6寸精排的年代</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480898</link>
+<guid isPermaLink="false">4d4y-tid-3480898</guid>
+<pubDate>Tue, 15 Dec 2026 08:40:00 +0000</pubDate>
+<dc:creator>dap570</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480898</comments>
+<description><![CDATA[<p>各位古巨基们，有的话可否分享下，感谢～<br/>
+这本通史的视角更多是来源于人民史观，微信读书上的版本是后来改编后的 ，想看看E-ink 版 10 年前做的 6 寸是什么版本的，对照下。<br/>
+话说：6 寸 PDF的年代已经过去那么久远了，一年真的比一年快。。。<br/>
+Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480898">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>AI文大行其道，新闻都这么不讲久了吗？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480888</link>
+<guid isPermaLink="false">4d4y-tid-3480888</guid>
+<pubDate>Tue, 15 Dec 2026 07:40:00 +0000</pubDate>
+<dc:creator>dream206</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480888</comments>
+<description><![CDATA[<p>看到论坛上讨论了哈尔滨病猪肉了，想去看下新闻，搜的就这玩意……<br/>
+好歹是个新闻啊，这么不管不顾么？<br/>
+下载<br/>
+(786.32 KB)<br/>
+2026-12-15 15:39</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480888">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>兄弟们推荐个 御三家的API服务提供商吧</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480885</link>
+<guid isPermaLink="false">4d4y-tid-3480885</guid>
+<pubDate>Tue, 15 Dec 2026 07:22:00 +0000</pubDate>
+<dc:creator>恍惚</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480885</comments>
+<description><![CDATA[<p>稳定 链家因为自己翻不出去</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480885">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>请问线上修笔记本的哪家比较靠谱呀？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480883</link>
+<guid isPermaLink="false">4d4y-tid-3480883</guid>
+<pubDate>Tue, 15 Dec 2026 07:03:00 +0000</pubDate>
+<dc:creator>sincera</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480883</comments>
+<description><![CDATA[<p>谢谢，朋友有台老笔记本想维修，联想说只能换主板。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480883">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>英语口语快速进阶方法推荐：并不需要买课报班买软件</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480880</link>
+<guid isPermaLink="false">4d4y-tid-3480880</guid>
+<pubDate>Tue, 15 Dec 2026 06:53:00 +0000</pubDate>
+<dc:creator>liunian812</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480880</comments>
+<description><![CDATA[<p>行之有效并且经过验证的办法，今年尚雯婕的方法非常走红。<br/>
+其实很多年前知名的英语教练AJ Hoge就有类似的方法，但两者也有一些差别。<br/>
+索性丢给AI做了个页面，分享给大家：<br/>
+https://yy.baipro.xyz/</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480880">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>突发奇想，华为的matepadmini可以给iphone反向充电吗？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480878</link>
+<guid isPermaLink="false">4d4y-tid-3480878</guid>
+<pubDate>Tue, 15 Dec 2026 06:50:00 +0000</pubDate>
+<dc:creator>lcsoton</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480878</comments>
+<description><![CDATA[<p>我记得以前ipad是可以给iphone充电的。<br/>
+iphone经常没电，华为matepadmini续航还是极好的。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480878">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>十几年过去了，一切都没有变。</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480866</link>
+<guid isPermaLink="false">4d4y-tid-3480866</guid>
+<pubDate>Tue, 15 Dec 2026 05:29:00 +0000</pubDate>
+<dc:creator>smiler520</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480866</comments>
+<description><![CDATA[<p>2015 年股灾的时候，国家队入场从把很多跌停的股票买到涨停。当时觉得热血沸腾，现在回头看，这些操作存在争议。行政的力量，短时间可以抗拒客观规律，但是拉长时间看，市场有自己的节奏和归宿。<br/>
+Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480866">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>是名王菲 无损试听</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480860</link>
+<guid isPermaLink="false">4d4y-tid-3480860</guid>
+<pubDate>Tue, 15 Dec 2026 04:45:00 +0000</pubDate>
+<dc:creator>iOSfly~</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480860</comments>
+<description><![CDATA[<p>菲姐嗓音依旧缠绵悱恻，喜欢的还请支持下正版。<br/>
+“嘿”的一分50秒左右，设备差可能会有爆音。<br/>
+通过网盘分享的文件：<br/>
+链接:<br/>
+https://pan.baidu.com/<br/>
+s/1vpXJS2dstJiYpXEKoyVkBQ?pwd=xmds 提取码: xmds 复制这段内容后打开百度网盘手机App，操作更方便哦<br/>
+下载<br/>
+(177.8 KB)<br/>
+2026-12-15 12:44<br/>
+下载<br/>
+(85.54 KB)<br/>
+2026-12-15 12:44</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480860">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>盼盼防盗门的把手断了，想趁机换新锁，求推荐</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480858</link>
+<guid isPermaLink="false">4d4y-tid-3480858</guid>
+<pubDate>Tue, 15 Dec 2026 04:40:00 +0000</pubDate>
+<dc:creator>irbesartan</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480858</comments>
+<description><![CDATA[<p>rt，求推荐防盗门锁，不需要智能的，老人家习惯用钥匙开。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480858">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>chatgpt 6.3到底如何做视频啊？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480851</link>
+<guid isPermaLink="false">4d4y-tid-3480851</guid>
+<pubDate>Tue, 15 Dec 2026 03:54:00 +0000</pubDate>
+<dc:creator>chinaemunanpa</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480851</comments>
+<description><![CDATA[<p>看到很多搬运的展示很牛逼，但我问它，它说没有图生视频模型做不了，所以6.3到底如何做视频啊？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480851">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>一个看法，不一定对，现在win11的笔记本也可以直接“合盖就走”</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480845</link>
+<guid isPermaLink="false">4d4y-tid-3480845</guid>
+<pubDate>Tue, 15 Dec 2026 03:19:00 +0000</pubDate>
+<dc:creator>lcsoton</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480845</comments>
+<description><![CDATA[<p>一个看法，不一定对，现在win11的笔记本也可以直接“合盖就走”<br/>
+一来都是固态硬盘了，不像以前机械硬盘怕震动<br/>
+二来的话，现在系统和硬件都比较聪明，合盖直接睡眠。即使不睡眠，也很少遇到之前那些放包里很烫的情形<br/>
+三来，真的发生放包里风扇呼呼吹很烫的情形，其实就这点温度，对硬件压根没什么影响。。<br/>
+毕竟4060，cpu这些设备，工作在80度都挺正常。<br/>
+当然，这个是我个人看法，不一定对</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480845">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>小朋友总记不住“耒阳”的读音，让AI想办法，还挺好的</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3480843</link>
+<guid isPermaLink="false">4d4y-tid-3480843</guid>
+<pubDate>Tue, 15 Dec 2026 03:10:00 +0000</pubDate>
+<dc:creator>老兵-猫族</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480843</comments>
+<description><![CDATA[<p>小朋友总记不住“耒阳”的读音，让AI想办法，出了个图：<br/>
+下载<br/>
+(925.85 KB)<br/>
+2026-12-15 11:10<br/>
+1，耒水之畔，是为耒阳（图在水边）。<br/>
+2，耒是农具（神农用来翻整土地）<br/>
+3，太阳下表示“光明磊落”，读音“音同：磊”。<br/>
+4，右下角三石成磊“音同：磊”。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480843">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>苹果的赔偿</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3480833</link>
@@ -742,259 +1024,5 @@ from 星槎</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480534
 影子调查｜追踪濒死病猪宰销产业链 2026年9月，澎湃新... https://xhslink.com/o/6zqVuwDVKxu<br/>
 Copy and open rednote to view the note<br/>
 论坛助手</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480527">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>车子电池不行了选京东还是选途虎呢？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480519</link>
-<guid isPermaLink="false">4d4y-tid-3480519</guid>
-<pubDate>Sat, 12 Dec 2026 15:44:00 +0000</pubDate>
-<dc:creator>不知不觉</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480519</comments>
-<description><![CDATA[<p>价格好像差不多，哪个靠谱？都可以上门更换。上门搭电的说网上都不靠谱，找他换得550，小贵，吓唬我的吧，一般在350够了啊我看。<br/>
-下载<br/>
-(409.68 KB)<br/>
-2026-12-12 23:44</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480519">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>不知道熊天平经历了什么，很难评</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480501</link>
-<guid isPermaLink="false">4d4y-tid-3480501</guid>
-<pubDate>Sat, 12 Dec 2026 12:49:00 +0000</pubDate>
-<dc:creator>jokee</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480501</comments>
-<description><![CDATA[<p>喜欢熊天平早期的歌，《爱情多恼河》这张专精挺耐听<br/>
-后面不知道经历了什么，从外形到创作完全像换了一个人</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480501">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>骑行头盔，决赛圈选择题，另分享一个偶得经验</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480499</link>
-<guid isPermaLink="false">4d4y-tid-3480499</guid>
-<pubDate>Sat, 12 Dec 2026 12:41:00 +0000</pubDate>
-<dc:creator>leon__xiong</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480499</comments>
-<description><![CDATA[<p>四位选手：迪卡侬的3款和P2R的一款<br/>
-1.迪卡侬导购强推599降到399的RCR，优点更轻和磁吸扣，缺点是粉色，说也有男性买，还指了另外一款绿头盔说也有男性买，具体看个人。<br/>
-2. 其次推荐山地款449，说加价不多，到舒适性更好。我试了下，<br/>
-3.最后才推荐349的roadr 500。<br/>
-4.不推荐磁吸风灵镜，认为有安全隐患。<br/>
-个人试戴了下：<br/>
-白粉色头盔399戴头上，确实需要点勇气。<br/>
-山地款449确实舒服，也带磁吸扣，就是造型更大更夸张。<br/>
-349就没啥特别亮点和缺点，中性。<br/>
-P2R A20确实一次配齐，不常骑的情况下，也兼顾风镜了。<br/>
-请大家帮忙参考参考<br/>
-偶得经验：头盔大小还得试，按头围选M，线下一试得L<br/>
-下载<br/>
-(416.69 KB)<br/>
-2026-12-12 20:31<br/>
-下载<br/>
-(184.17 KB)<br/>
-2026-12-12 20:31<br/>
-论坛助手</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480499">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>淄博烧烤卷到这个程度了吗？八神pk春丽</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480496</link>
-<guid isPermaLink="false">4d4y-tid-3480496</guid>
-<pubDate>Sat, 12 Dec 2026 12:21:00 +0000</pubDate>
-<dc:creator>roc.wang</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480496</comments>
-<description><![CDATA[<p>https://v.douyin.com/2ZWCzjpw6v0/<br/>
-淄博八大局那块的烧烤商家搭建了舞台，有各种演出助兴，和搞怪节目。<br/>
-之前的视频了，不知道天冷了，还有演出吗<br/>
-好像春丽还挺好看，找了个好角度的，能看清脸<br/>
-https://v.douyin.com/4JD59twChM4/</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480496">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>劝退：青食钙奶饼干似乎配方变了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480495</link>
-<guid isPermaLink="false">4d4y-tid-3480495</guid>
-<pubDate>Sat, 12 Dec 2026 12:04:00 +0000</pubDate>
-<dc:creator>roc.wang</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480495</comments>
-<description><![CDATA[<p>变得更像是饼干了，也没了奶味和香香的口感。<br/>
-之前蘸热水吃，能来一包，换好几次热水。<br/>
-现在吃两口索然无味，倒是廉价的饼干味道很足，也没得奶香味了。质地也非常松散。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480495">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>你的电车现在出二手，报价多钱了？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480489</link>
-<guid isPermaLink="false">4d4y-tid-3480489</guid>
-<pubDate>Sat, 12 Dec 2026 11:36:00 +0000</pubDate>
-<dc:creator>roc.wang</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480489</comments>
-<description><![CDATA[<p>扎心不，老铁</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480489">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>Cloudflare 拦截，怎么办？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480477</link>
-<guid isPermaLink="false">4d4y-tid-3480477</guid>
-<pubDate>Sat, 12 Dec 2026 10:54:00 +0000</pubDate>
-<dc:creator>qudon</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480477</comments>
-<description><![CDATA[<p>我想让workbudyy 给我下载几本zlib的书籍，一直告诉我 Cloudflare 拦截</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480477">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>《墓道》好看么，小破站有</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480471</link>
-<guid isPermaLink="false">4d4y-tid-3480471</guid>
-<pubDate>Sat, 12 Dec 2026 10:34:00 +0000</pubDate>
-<dc:creator>roc.wang</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480471</comments>
-<description><![CDATA[<p>刚开始，许三多他爹主角啊<br/>
-看了一会，关了<br/>
-好像是第二次看了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480471">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>《少年特种兵》肯定是科幻</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480470</link>
-<guid isPermaLink="false">4d4y-tid-3480470</guid>
-<pubDate>Sat, 12 Dec 2026 10:31:00 +0000</pubDate>
-<dc:creator>roc.wang</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480470</comments>
-<description><![CDATA[<p>一度怀疑，我没看过。其实是看过的。<br/>
-怎么现在硬件各种条件好了，却没了这种少年题材连续剧。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480470">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>相比肾上腺素猪,病死猪才是最可怕的吧</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480469</link>
-<guid isPermaLink="false">4d4y-tid-3480469</guid>
-<pubDate>Sat, 12 Dec 2026 10:29:00 +0000</pubDate>
-<dc:creator>2014-04-04</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480469</comments>
-<description><![CDATA[<p>澎湃新闻影子调查队历时三个月追踪暗访发现，猪贩子低价采购疑似带病“残猪”，换“假耳标”送屠宰场；通体鲜红、带红斑、长“肉瘤”的生猪胴体遭分割出售，集市所售内脏检出疫病。<br/>
-https://www.thepaper.cn/newsDetail_forward_34674465<br/>
-https://jinguxun.com/article/news/11228337</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480469">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>在B站的半个馒头哥买个电池挺费劲</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480466</link>
-<guid isPermaLink="false">4d4y-tid-3480466</guid>
-<pubDate>Sat, 12 Dec 2026 10:14:00 +0000</pubDate>
-<dc:creator>lewislau</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480466</comments>
-<description><![CDATA[<p>看论坛有很多人推荐，B站上就加微信买了一块，这人一直很忙，发货用了三天，语音回复也很不耐烦。<br/>
-下载<br/>
-(134.68 KB)<br/>
-2026-12-12 18:09<br/>
-下载<br/>
-(138.93 KB)<br/>
-2026-12-12 18:09<br/>
-下载<br/>
-(144.63 KB)<br/>
-2026-12-12 18:09<br/>
-下载<br/>
-(150.7 KB)<br/>
-2026-12-12 18:09<br/>
-下载<br/>
-(164.2 KB)<br/>
-2026-12-12 18:10</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480466">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>2070s 老显卡玩 gta6 基本能全程 50 帧</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480439</link>
-<guid isPermaLink="false">4d4y-tid-3480439</guid>
-<pubDate>Sat, 12 Dec 2026 07:21:00 +0000</pubDate>
-<dc:creator>cupidy</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480439</comments>
-<description><![CDATA[<p>这技术进步太快了，感觉每天都在迭代，打开加载器升级一下，效率又会提升。<br/>
-论坛助手</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480439">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>能不能把以前注册的115合并到现在的号？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480438</link>
-<guid isPermaLink="false">4d4y-tid-3480438</guid>
-<pubDate>Sat, 12 Dec 2026 07:09:00 +0000</pubDate>
-<dc:creator>tyong</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480438</comments>
-<description><![CDATA[<p>忘了以前邮箱注册过115，年初用手机号开了个8年40T，前段时间115搞注册时间送空间，才找到2010年邮箱注册过，但不能绑定现在的手机号了（提示手机号已注册）</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480438">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>这应该是骗子吧</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480428</link>
-<guid isPermaLink="false">4d4y-tid-3480428</guid>
-<pubDate>Sat, 12 Dec 2026 06:33:00 +0000</pubDate>
-<dc:creator>jiandanbill</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480428</comments>
-<description><![CDATA[<p>下载<br/>
-(364.21 KB)<br/>
-2026-12-12 14:32<br/>
-不包邮，运费让直接转账，让加在价格里不肯，不过运费也就三五十，不懂套路。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480428">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>买spark小主机来跑本地大模型实用性如何？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480424</link>
-<guid isPermaLink="false">4d4y-tid-3480424</guid>
-<pubDate>Sat, 12 Dec 2026 06:16:00 +0000</pubDate>
-<dc:creator>Administer</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480424</comments>
-<description><![CDATA[<p>4070ti本地部署的Qwen 4 35B A3B差不多刊用了，但在量化上和上下文上还是有限制，噪声也大，准备搞台spark 64G或者128G的小主机专门来跑，不知道实用性怎么样。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480424">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>国博又要大货了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480423</link>
-<guid isPermaLink="false">4d4y-tid-3480423</guid>
-<pubDate>Sat, 12 Dec 2026 06:05:00 +0000</pubDate>
-<dc:creator>BoD</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480423</comments>
-<description><![CDATA[<p>下载<br/>
-(333.61 KB)<br/>
-2026-12-12 14:05<br/>
-我亲自去甘博看的都是复制品…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480423">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>一个很有意思的本地小模型，硬件要求比较低</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480422</link>
-<guid isPermaLink="false">4d4y-tid-3480422</guid>
-<pubDate>Sat, 12 Dec 2026 06:02:00 +0000</pubDate>
-<dc:creator>老兵-猫族</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480422</comments>
-<description><![CDATA[<p>MiniCPM5-15B-A2.5B（面壁智能）<br/>
-明确面向端侧（手机、PC）的智能体基座，MoE架构激活仅2.5B。数学推理是亮点：CMO 2026决赛AI测试得分123/126，获官方金牌认定；IMO 2026自测32分，超过29分金牌线。支持混合思考模式。<br/>
-· SWE-Bench-Pro-Verified：52.2 分（全场第一）。这个基准模拟真实软件工程中的问题修复，直接检验模型理解代码库、定位并修复 Bug 的能力。<br/>
-· SWE-Bench-Verified：68.4 分，在 MoE 架构模型中排名第一。<br/>
-· Terminal-Bench v2.1：50.2 分，同样是 MoE 模型中的最高分，衡量在终端环境中执行命令、完成开发任务的能力。<br/>
-· LiveCodeBench v6：82.1 分，在更基础的代码生成任务上也有很高水准。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480422">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>方便面我只有日清那种合味道吃了不会觉得恶心</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480411</link>
-<guid isPermaLink="false">4d4y-tid-3480411</guid>
-<pubDate>Sat, 12 Dec 2026 04:50:00 +0000</pubDate>
-<dc:creator>lcsoton</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480411</comments>
-<description><![CDATA[<p>方便面我只有日清那种合味道吃了不会觉得恶心，其他什么康师傅，统一，白象，吃了都感觉恶心。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480411">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>说说今天早上和迅雷客服的扯淡。草台班子啊</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480393</link>
-<guid isPermaLink="false">4d4y-tid-3480393</guid>
-<pubDate>Sat, 12 Dec 2026 02:52:00 +0000</pubDate>
-<dc:creator>云淡风轻</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480393</comments>
-<description><![CDATA[<p>早上信用卡收到一条扣费信息，139。很纳闷，翻遍了购物软件也没见先用后付啊。打开信用卡app，居然是迅雷扣的，印象中也没点过自动续费啊，当然，这么说的人大概率是自己忘了。<br/>
-然后联系人工客服，人工客服明确说是会员到期前一天扣款的，我看了一下，我现在到期的时间是2027年12月20日。那应该是今年2026年12月21日到期啊，你为什么现在就扣款，客服说去年你是12月13日续费的，我说着和什么时候续费无关，你说的是会员到期前一天啊。难道你送了我一个星期的会员？客服无法接话。<br/>
-我又说，按理你应该通知我啊，我没收到短信啊，他说我们在app的会员通知里通知过。我想这到是很可能的，问题是正常不都是关闭app通知的吗。然后我就退出对话看了一下，也没有通知，最早的会员通知是2026年1月1日的，我就截图给客服说没看到通知啊。奇葩来了，客服说，麻烦你更新到最新的版本。我就问他，你的意思是不是最新的版本的迅雷收不到你们的续费通知是吗？客服傻了一会，说我不这个意思，然后问我需求，我当然是要退款了，同意了。然后关闭对话。过了一会退款到账。<br/>
-关闭对话后，再想看已经打不开了。<br/>
-发起对话前看了一下PDD的迅雷会员，不到80。话说迅雷的云盘还是挺好用的。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480393">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
