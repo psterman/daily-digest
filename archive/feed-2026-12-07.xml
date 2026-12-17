@@ -16,9 +16,7 @@
 <dc:creator>xcode</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3479806</comments>
-<description><![CDATA[<p>沙僧是个老实人？ 就这个发型，能镇住的人也不多。<br/>
-https://xhslink.cn/o/5fVIVx81q6w<br/>
-先复制这段，再进【小红书】就能浏览笔记。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479806">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>秃顶从来不是卡颜值的因素</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479806">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>X也要实名制</title>
@@ -28,9 +26,7 @@ https://xhslink.cn/o/5fVIVx81q6w<br/>
 <dc:creator>k_u_u_k</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3479805</comments>
-<description><![CDATA[<p>下载<br/>
-(285.97 KB)<br/>
-2026-12-7 23:38</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479805">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>X也要实名制</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479805">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>发现用豆包换发型好厉害啊</title>
@@ -40,7 +36,7 @@ https://xhslink.cn/o/5fVIVx81q6w<br/>
 <dc:creator>不知不觉</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3479804</comments>
-<description><![CDATA[<p>玩的不亦乐乎，一会功夫让它给我搞了七八个发型了，毫无破绽</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479804">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>发现用豆包换发型好厉害啊</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479804">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>所谓的比特币杀手-AI大厂引爆的密码学危机深度解读</title>
@@ -50,23 +46,7 @@ https://xhslink.cn/o/5fVIVx81q6w<br/>
 <dc:creator>zerosoul</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3479803</comments>
-<description><![CDATA[<p>前情提要<br/>
-12月2日NSA发布公告要求国家安全系统立刻加快迁移到后量子密码，紧接着美国8大互联网巨头联署表示支持，但是这事说的不清不楚，并且当有人问RSA-2048是否被破解的时候，Cloudflare CEO还回了一句：&quot;还有比这更糟的事&quot;，&quot;应该假设任何使用 RSA 或椭圆曲线密码的系统都在其列&quot;，而比特币的交易签名用的正是椭圆曲线，因此这事直接造成了加密货币持有者大量恐慌，本来就已经从高点跌了很多的BTC直接从接近6W刀一路跌到4W出头，并且网络上开始流行一对乱七八糟的传言，有人说AI破解了RSA-2048，有人说量子计算机已经能破解BTC，并且拿沉睡17年的地址被激活作为证据，实际上这些传言如果稍微懂点技术或者稍微愿意严谨一点随便找个AI问问很容易就能证伪，我看到网上很多人在那煞有介事的发帖喊比特币已经彻底完蛋了，觉得挺逗的。<br/>
-但这件事又绝对不是虚张声势，那么多大厂不可能联合起来拿这种事开玩笑，但是各种声明又都是含糊其词，让人难以推理出真实情况，12月5日，OpenAI 与 Anthropic 又发布了一份联合声明，虽然仍然是含糊其词，但是联合声明里的内容结合几个科技大厂的动作，至少已经可以把这事的真实情况大幅缩小范围，推理出大致的真实情况。<br/>
-解读结论<br/>
-我让AI帮我梳理了从NSA发布公告开始到今天的相关资料，结合OpenAI 与 Anthropic最新的联合声明，基本可以得出以下结论：<br/>
-256 位椭圆曲线的破解难度被显著降低<br/>
-但仍然处于理论可被破解（以国家力量），实际成本太高几乎不可能实现的程度<br/>
-与量子计算和RSA无关。<br/>
-影响面极广(BTC甚至都不算那么重要了)，但不算迫在眉睫<br/>
-依据<br/>
-结论1的依据<br/>
-如下：<br/>
-OpenAI 与 Anthropic 的联合声明明确说了问题出在底层数学中，而NSA 技术指引给了一份排查清单，要求排查 &quot;P-384 或 P-521 以外的椭圆曲线，结合Chrome/Mozilla/Let&#x27;s Encrypt都在下一步的升级计划中排除了256 位椭圆曲线，Chrome 直接宣布 2027-03-15 起不信任 P-256 的 CA 密钥，与另一个独立信源交叉验证：NBC 引述知情人士说这次发现显著缩短了攻破 curve25519 与 P-256 的时间线。<br/>
-结论2的依据<br/>
-复杂一些：<br/>
-如果结论1正确，那破解难度到底降低了多少就非常重要，目前社区推断攻击复杂度从 (2^{128}) 降到约 (2^{85})(从128位降到85位)，后续所有成本推论都是基于这个假设。<br/>
-现在网络上广为流传的版本是，256 位椭圆曲线的破解成本降低到了1000 万–10 亿美元之间，但我让AI做了很多轮的资料梳理+计算验证之后认为，这个说法完全站不住脚，这个说法的前提是建立在预设了前提的纯理论层面，实际不可能做得到，合理度极低。然后又对另外几个独立的破解…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479803">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>所谓的比特币杀手-AI大厂引爆的密码学危机深度解读</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479803">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>有白牌云台摄像头推荐吗</title>
@@ -76,8 +56,7 @@ OpenAI 与 Anthropic 的联合声明明确说了问题出在底层数学中，�
 <dc:creator>flyingkob</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3479802</comments>
-<description><![CDATA[<p>被上海电信光猫插件事件搞怕了 想搞个不联网或者全链路可自建的白牌摄像头<br/>
-有人折腾过吗</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479802">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>有白牌云台摄像头推荐吗</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479802">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>又看了会科比集锦</title>
@@ -87,8 +66,7 @@ OpenAI 与 Anthropic 的联合声明明确说了问题出在底层数学中，�
 <dc:creator>大不了点</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3479800</comments>
-<description><![CDATA[<p>哎，还是帅的一批啊。<br/>
-可以说他独，但不可否认帅</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479800">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>又看了会科比集锦</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479800">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>又要买老黄历了，有个疑问</title>
@@ -98,7 +76,7 @@ OpenAI 与 Anthropic 的联合声明明确说了问题出在底层数学中，�
 <dc:creator>irbesartan</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3479799</comments>
-<description><![CDATA[<p>rt，老人家要买老黄历挂客厅，每天翻一张，出门要看宜忌，每年都买，突然有个疑问，不同商家卖的黄历会不会有不同，比如同一天，这个版本黄历提示宜嫁娶，另外一个版本黄历提示忌嫁娶？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479799">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>又要买老黄历了，有个疑问</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479799">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>为啥肯德基我最爱吃薯条</title>
@@ -108,10 +86,7 @@ OpenAI 与 Anthropic 的联合声明明确说了问题出在底层数学中，�
 <dc:creator>gcom</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3479798</comments>
-<description><![CDATA[<p>好像这年头肉早就吃腻了<br/>
-吃肉嫌嘴累<br/>
-就爱啃薯条<br/>
-Dis iOS</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479798">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>为啥肯德基我最爱吃薯条</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3479798">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>热衷于手搓app的，我再给点思路</title>
