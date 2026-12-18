@@ -3,81 +3,8 @@
 <title>每日精选 · 版喃</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=66</link>
 <description>版喃 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Tue, 15 Dec 2026 04:48:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-66.xml" rel="self" type="application/rss+xml"/>
-<item>
-<title>小区在成立业委会了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480861</link>
-<guid isPermaLink="false">4d4y-tid-3480861</guid>
-<pubDate>Tue, 15 Dec 2026 04:48:00 +0000</pubDate>
-<dc:creator>venhow</dc:creator>
-<category>全部</category><category>版喃</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480861</comments>
-<description><![CDATA[<p>已经开始在粤省事里面投票了<br/>
-但是，有一半资料还在物业那里，无法联系到业主。<br/>
-咋办？有什么办法可以拿到所有业主联系方式吗<br/>
-论坛助手</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480861">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>几天功夫写了个《地板夜市》，想请坛友们进来摆摊、逛街</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480857</link>
-<guid isPermaLink="false">4d4y-tid-3480857</guid>
-<pubDate>Tue, 15 Dec 2026 04:32:00 +0000</pubDate>
-<dc:creator>屋大维</dc:creator>
-<category>全部</category><category>版喃</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480857</comments>
-<description><![CDATA[<p>下载<br/>
-(363.39 KB)<br/>
-2026-12-15 12:31<br/>
-前两天有坛友感慨年味越来越淡了，我就开始回想小时候的幸福和快乐。 突然想到夜市。如果我现在揣着几十块钱回到小时候的夜市，吃吃喝喝，打打气球，套套圈，该有多快乐啊！<br/>
-于是开始和AI许愿，营造一个梦境，名字叫做《地板夜市》。代码是AI写的，自己主要花了很多心思做策划：套圈的、打气球的、捞金鱼的，糖画师傅一转转盘围一圈小孩，烤红薯和糖炒栗子的味儿飘半条街，零花钱攥在手里，算着今晚还能玩几样。除夕晚上烟花一放，大人小孩都站在街上抬头看。还有很多小细节，大家自己去慢慢体验吧！<br/>
-在地板年终大戏的帖子里，大家会抢楼层，卖瓜子花生汽水。。。于是我想，把大家都搬进夜市该多有趣啊！现在街上逛的路人、摊位后面的老板，都是随机生成的。我想慢慢把他们换成坛友：你可以是逛街的路人，也可以是吆喝的摊主。等过些年再打开，在夜市里碰到当年的熟人，应该会会心一笑。<br/>
-我特地做了一个页面支持这个企划。<br/>
-1. 打开捏人页：<br/>
-https://nowheremanx.github.io/lopda/special/floor-market/<br/>
-2. 捏一个像素小人，写最多三句台词（每句不超过 12 个字）<br/>
-3. 想当摊主的话选一个摊位，先到先得，一个 ID 一个。摊主长成你捏的样子，招呼客人时带着你的 ID<br/>
-4. 点「复制」，把那一段贴到这个帖子里回帖<br/>
-【可以认领的摊位】一共 31 个，已认领 5 个（灰色划掉的），还剩 26 个，先到先得，一个 ID 一个<br/>
-（捏人页的「想冠名一个摊位吗」下拉框里就是这 31 个，选好了复制回帖就行）<br/>
-▍玩的摊：每晚都开，摊主天天在<br/>
-- 套圈：上排最左。有的晚上垫子上会走来一只鹅，套中有大奖<br/>
-- 打气球：上排左二，端枪打一墙气球<br/>
--<br/>
-兑奖台：上排，去后院的路口右边，拿票换奖品和扭蛋<br/>
-（已认领：<br/>
-Jeyha<br/>
-）<br/>
-- 弹珠台：上排，拉杆弹珠，落到哪格给几张票<br/>
-- 推币机：上排，往里投筹码，推下来的算你的<br/>
--<br/>
-遥控车：上排右边，开小车跑圈，一圈给票<br/>
-（已认领：<br/>
-qironghua<br/>
-）<br/>
--<br/>
-抓娃娃：上排右边，抓到的娃娃摆在家里奖品架上<br/>
-（已认领：<br/>
-admin01<br/>
-）<br/>
-- 算命摊：下排左边，抽一签（只有好签）<br/>
-- 轮滑滑板：下排中间，租轮滑鞋或滑板，跑得快<br/>
-- 遥控船：下排右边，在水上开小船跑圈<br/>
-- 小宠物：下排右边，仓鼠、小鸡、乌龟、兔子，摸摸不要钱<br/>
-- 糖画：下排最右，转转盘，转到什么画什么<br/>
-- 小火车：大门左边的车站，小火车绕夜市外圈一圈<br/>
-- 捞金鱼：大门右边，露天的盆，纸网捞鱼<br/>
-▍小吃：8 样，每晚随机出 5 样，你认领的那样哪晚出摊你哪晚在<br/>
-- 煎饼、糖葫芦、烤肠、臭豆腐、鸡蛋仔、烤红薯、棉花糖、关东煮<br/>
-▍推车：4 样，每晚出 1 到 2 辆，停在上排<br/>
-- 瓜子花生、<br/>
-糖炒栗子<br/>
-（已认领：<br/>
-yxqs<br/>
-）<br/>
-（吃…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480857">阅读原文 / 查看回复</a></p>]]></description>
-</item>
 </channel></rss>
