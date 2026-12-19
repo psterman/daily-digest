@@ -3,18 +3,212 @@
 <title>每日精选 · Discovery</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=56</link>
 <description>Discovery 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Sat, 19 Dec 2026 02:21:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 07:54:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-56.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>物理随机本地排盘AI解读的六爻起卦工具（只有安卓版）</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481481</link>
+<guid isPermaLink="false">4d4y-tid-3481481</guid>
+<pubDate>Sat, 19 Dec 2026 07:54:00 +0000</pubDate>
+<dc:creator>Max</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481481</comments>
+<description><![CDATA[<p>最近折腾了个安卓小工具，叫「六爻」。为了还原摇卦那点仪式感，把木桌、龟壳和三枚铜钱都搬进了手机。免费开源，发到 D 版给大家玩玩。<br/>
+拿起手机就能摇，在办公室也能悄悄摇<br/>
+写下想问的事，拿起手机摇几下，手一停，三枚铜钱就落到桌上。摇得轻重、什么时候停，都会影响这次摇出的结果。<br/>
+不方便晃手机，就按住屏幕上的龟壳，等提示出来再松手。左图刚摇完四次，这时候切出去回个微信，回来还能接着摇第五次。嫌麻烦也可以点「自动摇完」。<br/>
+下载<br/>
+(737.35 KB)<br/>
+2026-12-19 15:49<br/>
+从三枚铜钱到一张卦盘，断网也能玩<br/>
+拿图里这卦举个例子，第四次摇出了三个背，记作「老阳」。六次摇完，手机自动排好卦盘。点开「九四」，就能看到这一爻怎么变，还可以翻到「经文」看《周易》原文。<br/>
+家里有真铜钱的，照常在桌上摇，把六次结果填进去就行。卦案可以复制留底，过段时间再导回来复盘。<br/>
+下载<br/>
+(382.11 KB)<br/>
+2026-12-19 15:49<br/>
+AI 说的这句话，依据在哪儿？<br/>
+比如问「这个月能拿到等的那份文件吗？」下图的解读示例里，特意把「收到消息」和「文件到手」分开讲了。<br/>
+想听大白话就看「简明解卦」。想自己琢磨，切到「专业详解」，哪里有利、哪里有阻力，都能点回原来那一爻对照着看。<br/>
+下载<br/>
+(300.55 KB)<br/>
+2026-12-19 15:49<br/>
+不接 AI 也有本地解读。想用 AI 的可以选 DeepSeek、通义千问等，密钥自备。开启在线解读后，问题和卦盘会发给你选的服务。<br/>
+点这里下载安卓版 v1.10.0<br/>
+GitHub 项目主页<br/>
+我用夸克网盘给你分享了「liuyao-1.10.0.apk」，点击链接或复制整段内容，打开「夸克APP」即可获取。<br/>
+链接：<br/>
+https://pan.quark.cn/s/4ede791b09f3?pwd=tUgj<br/>
+提取码：tUgj<br/>
+当个传统文化小玩具就好，大事还得自己拿主意。D 版有平时自己摇卦的朋友吗？欢迎拿以前记的卦来试试，看跟你当时排的一不一样。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481481">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>十二年义务教育之后，学制还会被 AI 压缩吗</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481473</link>
+<guid isPermaLink="false">4d4y-tid-3481473</guid>
+<pubDate>Sat, 19 Dec 2026 06:59:00 +0000</pubDate>
+<dc:creator>singlejoe</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481473</comments>
+<description><![CDATA[<p>最近老听到十二年义务教育的风声，高中不用考了。这事儿让我想了一层：AI 把“最强大脑”塞到每个人手里后，我们还在等孩子把书读完干嘛？<br/>
+以前靠天赋和学校熬出来的知识，现在问一句就有。只要逻辑成熟，谁都能调用顶级智能。人跟人的差距，不再是脑子差多少，而是你问什么、信哪个答案、拿它去造什么。<br/>
+那学制为啥不能压缩？高中和大学的专业教育完全可以提前。条件合规、治理到位，没必要再让孩子苦熬十二年甚至读到硕博。初中一毕业就能按行业分工，早点进社会做事。<br/>
+考试也会变成开卷。每人一台电脑、最高等级 AI 随便用，不怕作弊。谁能用同样的工具答出让人眼前一亮的东西，谁就该拿高分。<br/>
+家长也别再死盯分数刷题了。真要卷，就卷提问、判断和创新——怎么用 AI 创造价值。至于以后会不会冒出“应付 AI 考试的新应试”，我也不知道。但方向很清楚：知识随取随用，人就得更早开始提问和创造。<br/>
+Dis iOS</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481473">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title># 100 GPT‑6.3 Astra 提示词（拿下 2027）</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481472</link>
+<guid isPermaLink="false">4d4y-tid-3481472</guid>
+<pubDate>Sat, 19 Dec 2026 06:58:00 +0000</pubDate>
+<dc:creator>wei2cool</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481472</comments>
+<description><![CDATA[<p># 100 GPT‑6.3 Astra 提示词（拿下 2027）<br/>
+分类：10 组 × 每组 10 条<br/>
+分组目录：配置与 AGENTS.md、按结果写代码、持续模式、长任务中途纠偏、子代理与代理团队、音频与视频输入、网站 / 3D 与动效、研究与分析、内容与增长、商业与自动化<br/>
+说明：方括号 `[ ]` 里替换成自己的内容<br/>
+## 01｜配置与 AGENTS.md（01–10）<br/>
+01 迁移项目 `$openai-docs` 把这个项目迁移到 gpt‑6.3‑astra。列出你改过的每一项设置，以及所有依赖 Pro 模式或 Ultrafast 的地方，然后跑一遍测试。<br/>
+02 AGENTS.md 瘦身 审查 AGENTS.md。逐条标注保留、删除或重写。删掉宽泛的风格和格式规则，保留应用依赖的约定。保存前先给我看改动对比。<br/>
+03 仓库地图 阅读这个仓库，写一页地图：入口文件，构建、测试和部署命令，高风险文件夹。保存为 docs/MAP.md。标出你无法核实的内容。<br/>
+04 验证命令 找出安装、代码检查、类型检查和测试这个项目的确切命令。每个都跑一次。只把能跑通的命令写进 AGENTS.md 的「验证」一节。<br/>
+05 完成的标准 根据这个仓库的交付方式，给 AGENTS.md 写一节「完成的标准」。最多 6 条，每条都必须能用一个命令检查。<br/>
+06 反驳规则 加入 AGENTS.md：如果我的要求与代码冲突或看起来不对，动手前先说出来，并用两行提出更好的做法。<br/>
+07 阻塞规则 加入 AGENTS.md：遇到真正的阻塞时，说明你试过什么、需要我提供什么，然后继续做所有不依赖它的工作。<br/>
+08 进度节奏 长任务中大约每分钟发一行简短进度：完成了什么、下一步做什么。不要重复之前的进度。<br/>
+09 规则 A/B 测试 把 [任务] 跑两遍：一遍用原样的 AGENTS.md，一遍去掉 [X] 部分。对比差异和测试结果。告诉我这一部分是否值得保留。<br/>
+10 默认推理强度 本次会话使用中等推理强度。切换之前，告诉我哪些任务值得用更高强度或持续模式，以及原因。<br/>
+## 02｜按结果写代码（11–20）<br/>
+11 验收优先编码 先写清楚验收标准：输入、预期输出、边界、异常行为。代码全部满足验收项才算完成，不要先写大段解释。<br/>
+12 最小变更修复 只改动解决问题所必需的范围，标注改动位置，附带回归测试，不顺便重构无关代码。<br/>
+13 契约先行 先定义接口契约：入参、返回值、异常。实现完成后同步更新调用方与测试用例，契约变更必须显式说明。<br/>
+14 可独立验证 Demo 产出自包含可运行 Demo，不需要额外复杂本地配置，附带一条启动命令和一条验证命令。<br/>
+15 失败路径优先 优先实现空值、非法输入、超时、权限不足等异常分支，再写主流程，每个分支都要有对应测试。<br/>
+16 代码自评 写完之后自行评审：安全漏洞、性能、可读性、重…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481472">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>普通人怎么适应ai吊炸天一会儿一个样子</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481471</link>
+<guid isPermaLink="false">4d4y-tid-3481471</guid>
+<pubDate>Sat, 19 Dec 2026 06:57:00 +0000</pubDate>
+<dc:creator>roc.wang</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481471</comments>
+<description><![CDATA[<p>有自己的生产力环境<br/>
+然后某家吊炸天盖过对手的新模型一出，一般处于新旧交替时候，新的看看有没有羊毛，旧的有没有免费，一般这时候价格可能相对算是便宜了（能力提高了，干活成本降了）。<br/>
+比如现在美国大豆包gemini风头正劲，刚发的hydrogen 升级版的H打头的模型，是替换hydrogen的，除了幻觉变高了，其他都挺好。那就先用大豆包。<br/>
+claude这玩意儿爱封号，连想也别想，当不存在好了。<br/>
+那就是gemini4+chatgpt组合着来吧。<br/>
+国产的也用，先让任务需求，过滤啥的，国产的先跑一跑。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481471">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>预告，12月26日，韩老魔斗法，与穆兰人开始大战特战</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481470</link>
+<guid isPermaLink="false">4d4y-tid-3481470</guid>
+<pubDate>Sat, 19 Dec 2026 06:53:00 +0000</pubDate>
+<dc:creator>roc.wang</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481470</comments>
+<description><![CDATA[<p>本周就别看了，垃圾时间，太垃圾了，太垃圾了<br/>
+掐头去尾，<br/>
+絮絮叨叨的，魏无涯发表站前动员<br/>
+两方彼此骂阵（比较文明），劝降<br/>
+交换人质<br/>
+开始斗战，斗战准备大场景<br/>
+韩老魔入场，亮相<br/>
+遁出红尘……</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481470">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>调查结果出来慢是有原因的，因为涉及车型多</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481468</link>
+<guid isPermaLink="false">4d4y-tid-3481468</guid>
+<pubDate>Sat, 19 Dec 2026 06:27:00 +0000</pubDate>
+<dc:creator>kevinwui</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481468</comments>
+<description><![CDATA[<p>握草？尊界这回是全军覆没啊！尊界S800、尊界V800还有尊界V680全系车辆都要召回！统一免费更换制动踏板总成！<br/>
+几乎是所有车型，合着懂车帝只是抓到冰山一角而已<br/>
+下载<br/>
+(488.3 KB)<br/>
+2026-12-19 14:27</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481468">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>求个在电视上玩植物大战僵尸的方案</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481464</link>
+<guid isPermaLink="false">4d4y-tid-3481464</guid>
+<pubDate>Sat, 19 Dec 2026 06:16:00 +0000</pubDate>
+<dc:creator>jedens</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481464</comments>
+<description><![CDATA[<p>如题，一个女性朋友，想让孩子在电视上玩植物大战僵尸，有啥电视盒子的思路么？越简单越成品越好<br/>
+from 星槎</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481464">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>三亿人的语言可以追溯至台湾土著</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481459</link>
+<guid isPermaLink="false">4d4y-tid-3481459</guid>
+<pubDate>Sat, 19 Dec 2026 05:40:00 +0000</pubDate>
+<dc:creator>JiaZhi</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481459</comments>
+<description><![CDATA[<p>这支语言，最早南下波及东南亚的万千岛屿后，又向西跨越印度洋波及马达加斯加，向东深入太平洋，波及夏威夷、复活节岛、新西兰，形成一庞大的语族。<br/>
+在西方列强大举对外殖民之前，它曾是地球上覆盖了最大经纬度范围的一支语言。海上民族就是这么厉害，一艘小船被风吹到哪里，就能在那里繁殖出来一个新社会。而内陆民族靠腿迁徙，效率就要逊色不少。<br/>
+其中最强势的就属印尼-马来语了，它当年通行于印太两洋的诸多海港码头，后来马来亚与印尼分别独立后就顺手将其定为国语了。<br/>
+最简单的语法，动词本身不变化，只需前后搭配其他词，就能表示出不同的动作主语，以及不同的动作时间，这一点与中文非常相似。<br/>
+许多单词的含义可以从构成该词的几个语义元素里大致猜出，这一点也与大量中文词汇的构成方法颇为相似。<br/>
+但人家用的是拼音文字，比汉字容易多了。缺点是起不到智商筛选作用，无法成为身份地位的标记。不过中文在新文化运动之后，也失去了社会标记的作用，<br/>
+https://www.bilibili.com/zh-Hans/video/BV1GfUvz8E8C/</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481459">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>你们觉得还需要几代人国人才能停止习惯性跪舔白皮？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481455</link>
+<guid isPermaLink="false">4d4y-tid-3481455</guid>
+<pubDate>Sat, 19 Dec 2026 05:33:00 +0000</pubDate>
+<dc:creator>爱书</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481455</comments>
+<description><![CDATA[<p>昨晚沙丘一禁映，小红书和微博如丧考妣，国人是一点新闻都不关注吗？明明梁杰财都白死了，捐款捐了个寂寞，黑命贵都正式回学校上课了，在这种白皮习惯性辱华的时代，竟然国内的跪族们还是在不停的舔，真的是刷新我的三观。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481455">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>99的google会员不能浪费，让香蕉3帮我设计3d打印稿</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481441</link>
+<guid isPermaLink="false">4d4y-tid-3481441</guid>
+<pubDate>Sat, 19 Dec 2026 03:47:00 +0000</pubDate>
+<dc:creator>chinaemunanpa</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481441</comments>
+<description><![CDATA[<p>感觉效果还不错，等下下个cad工具开打<br/>
+下载<br/>
+(1.99 MB)<br/>
+2026-12-19 11:46<br/>
+下载<br/>
+(1.74 MB)<br/>
+2026-12-19 11:46<br/>
+下载<br/>
+(1.54 MB)<br/>
+2026-12-19 11:47</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481441">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>iphone 15promax用了3年了</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481434</link>
+<guid isPermaLink="false">4d4y-tid-3481434</guid>
+<pubDate>Sat, 19 Dec 2026 03:02:00 +0000</pubDate>
+<dc:creator>胡大锤</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481434</comments>
+<description><![CDATA[<p>看了下电池首次使用时间2023年11月，循环1000次，85%效率，到现在3年多了，27.2系统还很好用，有时候用烦它了想换，但又觉得还能用，有多少兄弟手机用三年不换的，还能撑到明年20周年款吗</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481434">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>现在二手几十块值得买得智能手环有哪些</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3481428</link>
 <guid isPermaLink="false">4d4y-tid-3481428</guid>
 <pubDate>Sat, 19 Dec 2026 02:21:00 +0000</pubDate>
 <dc:creator>巴克利利</dc:creator>
-<category>Discovery</category>
+<category>Discovery</category><category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481428</comments>
 <description><![CDATA[<p>现在二手几十块值得买得智能手环/手表有哪些？麻烦大家分享推荐推荐</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481428">阅读原文 / 查看回复</a></p>]]></description>
 </item>
@@ -968,46 +1162,5 @@ Python 使用 UNC 路径也失败，说明 不同执行方式可能存在运行�
 我理解是<br/>
 Python 执行环境与平台文件接口之间有错位。<br/>
 这个应该是accio自身的问题吧？还能怎么解决？？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481032">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>闲来无事又买了个开放耳夹耳机，感觉有巨大提升。</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481024</link>
-<guid isPermaLink="false">4d4y-tid-3481024</guid>
-<pubDate>Wed, 16 Dec 2026 07:49:00 +0000</pubDate>
-<dc:creator>皇.帝</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481024</comments>
-<description><![CDATA[<p>水月雨Pill，200元那个。对比前面的两个，一个是坛友那个ABO16，一个塞纳Z50Ultra，可以说是提升巨大，不止是听个响的水平了。坛友的ABO16确实是听个响，声音稍微大一些就开始有破音，而且工艺有问题，最后坏得比较严重，盖子摔地上一两次就断裂了。塞纳的工艺实在是不行，都属于新型号了，模具缝隙很大，体验了一下现在某些厂家神吹的AI功能，纯扯淡，就是给你个定制的AI的客户端，要另外付费，也不能用耳机唤醒AI。音质比前面的那个又好了一些，没有破音，但谈不上音质，总体还是听个响。<br/>
-前两天无聊拍了个Pill，绝对是超出预期了。层次感不如韶音，毕竟层次感是骨传导强项，但骨传导几乎没有低音。而且骨传导戴时间长了确实也会夹头。这个Pill是有低音的，效果还不错，不轰头但很明显，因为开放，某种程度上强于封闭耳机低音的听感。也能双连，但默认是关闭的，不但要打开，还要把双连节能也关闭了才正常。佩戴完全无感。如果现在的耳夹能做到这种效果，那耳夹全面替代封闭式指日可待。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481024">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>ps5 破解游戏哪里下</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480993</link>
-<guid isPermaLink="false">4d4y-tid-3480993</guid>
-<pubDate>Wed, 16 Dec 2026 04:12:00 +0000</pubDate>
-<dc:creator>maxwell.tang</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480993</comments>
-<description><![CDATA[<p>我的群晖可以派用场了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480993">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>大家现在安卓手机上用哪个输入法？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3480977</link>
-<guid isPermaLink="false">4d4y-tid-3480977</guid>
-<pubDate>Wed, 16 Dec 2026 02:30:00 +0000</pubDate>
-<dc:creator>wdeng</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3480977</comments>
-<description><![CDATA[<p>前几天一直用坛子里推荐的 cyIME，用下来确实堪用了。但在一些细节上还是差一点意思。<br/>
-在这之前用了至少一年多的微信输入法，再再早之前用谷歌输入法。<br/>
-微信胜在所有的都很顺手，词库，语音，小功能都很好用，但一直觉得体积大，占用多。<br/>
-谷歌一个鸟样，词库还不行。<br/>
-大家还有什么推荐的吗？<br/>
-我主要想用的是：<br/>
-9 键的词库准确<br/>
-语音输入准确率高<br/>
-剪贴板的同步<br/>
-自定义短语的功能<br/>
-Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480977">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
