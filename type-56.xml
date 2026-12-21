@@ -3,11 +3,68 @@
 <title>每日精选 · Discovery</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=56</link>
 <description>Discovery 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Sun, 20 Dec 2026 18:51:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 01:31:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-56.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>江淮居然不跌停，我果然是不能炒股的。。。</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481716</link>
+<guid isPermaLink="false">4d4y-tid-3481716</guid>
+<pubDate>Mon, 21 Dec 2026 01:31:00 +0000</pubDate>
+<dc:creator>wedf</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481716</comments>
+<description><![CDATA[<p>完全看不懂啊</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481716">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>周末用大模型收拾了一下老电视，兼模型能力对比。</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481714</link>
+<guid isPermaLink="false">4d4y-tid-3481714</guid>
+<pubDate>Mon, 21 Dec 2026 01:28:00 +0000</pubDate>
+<dc:creator>龙韬雪</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481714</comments>
+<description><![CDATA[<p>2016年买的创维酷开60N2电视。底层系统andord6.0；还有另一台乐视x60s，这个已经root过了刷过精简固件，这次是去广告和加快开机启动使用workbuddy，分别用了deepseek4.1，qwen4 max，glm5.4 和minimax-M4四种模型。<br/>
+目标是清理开机广告、精简不用的app，然后清理无关自启动app加快启动顺序。<br/>
+老电视cleanyoutv没有相关固件，所以借用论坛推荐的提示词自己抓包分析。<br/>
+先说结论，最后root了，成功精简，电视现在秒开。<br/>
+模型对比：<br/>
+1、deepseek4.1，qwen4 max，glm5.4 三个从不同方向root，没成功；<br/>
+minimax-M4最后成功root，通过查找cve-下载利用代码-提权成功。<br/>
+2、token消耗：glm5.4消耗是最大的，比deepseek多5-10倍。deepseek反而消耗最少。<br/>
+3、清理乐视x60s时，元宝开机广告清理的不行，换的glm成功了，但是删除app不行，消耗了我5-600token还是没彻底解决。后来换了deepseek，大概60token就解决了<br/>
+总结：国内大模型能力水平参差不齐，需要经常对比才行。国外的模型，没用，以后找机会使用对比下能力。据说差距很大。<br/>
+仅供参考。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481714">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>[求助]iOS 客户端打开不了图片</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481709</link>
+<guid isPermaLink="false">4d4y-tid-3481709</guid>
+<pubDate>Mon, 21 Dec 2026 01:15:00 +0000</pubDate>
+<dc:creator>shan3753802</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481709</comments>
+<description><![CDATA[<p>今早起来，12元的苹果手机客户端打开不了图片，有知道解决方案的没？<br/>
+下载<br/>
+(172.37 KB)<br/>
+2026-12-21 09:15</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481709">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>奔跑着歌颂一本奇书</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481704</link>
+<guid isPermaLink="false">4d4y-tid-3481704</guid>
+<pubDate>Mon, 21 Dec 2026 00:29:00 +0000</pubDate>
+<dc:creator>德味儿</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481704</comments>
+<description><![CDATA[<p>都说番茄看书是屎里淘金，但真金不怕屎炼，好书总会发光的啊。<br/>
+这又是一部能改变个人世界观的网文，如果自己能在20岁时看到这种奇书，也许现在我的人生完全是另外一番样子。建议老登们把这本书推荐给自己已经成年的儿子，甚至是女儿，看看没坏处，只有好处。<br/>
+下载<br/>
+(460.99 KB)<br/>
+2026-12-21 08:29</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481704">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>现在国产软件是取消开屏广告了吗</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3481698</link>
@@ -1112,84 +1169,5 @@ gemini plus不值得，因为没有gemini4<br/>
 下载<br/>
 (447.99 KB)<br/>
 2026-12-18 10:35</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481271">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>一般的游戏手柄能不能操作刷 D 版？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481269</link>
-<guid isPermaLink="false">4d4y-tid-3481269</guid>
-<pubDate>Fri, 18 Dec 2026 02:24:00 +0000</pubDate>
-<dc:creator>capr9</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481269</comments>
-<description><![CDATA[<p>自从安装了本版自定义 APP 后，感觉是爽多了，平时在家喝茶的时候，用手举着手机看不舒服，放茶几手机支架上又不方便操作。怎样把游戏手柄利用起来，用来刷论坛？<br/>
-from 星槎</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481269">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>什么时候能有高人用ai破高版本IOS啊</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481268</link>
-<guid isPermaLink="false">4d4y-tid-3481268</guid>
-<pubDate>Fri, 18 Dec 2026 02:13:00 +0000</pubDate>
-<dc:creator>v2666</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481268</comments>
-<description><![CDATA[<p>习惯巨魔系统了，想换个果机都没法换</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481268">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>有没有大神能复刻Ex拨号软件</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481267</link>
-<guid isPermaLink="false">4d4y-tid-3481267</guid>
-<pubDate>Fri, 18 Dec 2026 02:10:00 +0000</pubDate>
-<dc:creator>muzi.2140</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481267</comments>
-<description><![CDATA[<p>由于三星one ui 8.5版本不支持 作者也早就停止更新了 哪位大神能用修复一下 让它支持安卓16以上</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481267">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>好像workbuddy的积分月底都会过期。。。</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481264</link>
-<guid isPermaLink="false">4d4y-tid-3481264</guid>
-<pubDate>Fri, 18 Dec 2026 01:53:00 +0000</pubDate>
-<dc:creator>pink.floyd</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481264</comments>
-<description><![CDATA[<p>你们抓紧去看看，我的积分在12月底都会过期呢。。。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481264">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>折叠屏大家见过，折叠人见过吗？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481265</link>
-<guid isPermaLink="false">4d4y-tid-3481265</guid>
-<pubDate>Fri, 18 Dec 2026 01:53:00 +0000</pubDate>
-<dc:creator>狄仁杰</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481265</comments>
-<description><![CDATA[<p>http://t.cn/AXQMRFhI</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481265">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>这是正经科普吗？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481263</link>
-<guid isPermaLink="false">4d4y-tid-3481263</guid>
-<pubDate>Fri, 18 Dec 2026 01:53:00 +0000</pubDate>
-<dc:creator>不知不觉</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481263</comments>
-<description><![CDATA[<p>9.20 复制打开抖音，看看【马哥科普的作品】什么是一线天 # 科普# 涨知识# 女性知识# 男...<br/>
-https://v.douyin.com/TL<br/>
-sA9aGyTs4/ 11/13 :5pm kPx:/<br/>
-[email protected]<br/>
-下载<br/>
-(150.11 KB)<br/>
-2026-12-18 09:53</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481263">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>对比特币有没有影响</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481255</link>
-<guid isPermaLink="false">4d4y-tid-3481255</guid>
-<pubDate>Fri, 18 Dec 2026 00:38:00 +0000</pubDate>
-<dc:creator>Administer</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481255</comments>
-<description><![CDATA[<p>下载<br/>
-(312.15 KB)<br/>
-2026-12-18 08:38</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481255">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
