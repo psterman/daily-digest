@@ -3,11 +3,137 @@
 <title>每日精选 · Discovery</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=56</link>
 <description>Discovery 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Tue, 22 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 15:15:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-56.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>我和AI玩游戏：《谁是卧底》震撼发布</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482031</link>
+<guid isPermaLink="false">4d4y-tid-3482031</guid>
+<pubDate>Tue, 22 Dec 2026 15:15:00 +0000</pubDate>
+<dc:creator>屋大维</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482031</comments>
+<description><![CDATA[<p>Lo-PDA 平台<br/>
+正式开放 AI 接口给商店应用了。以后商店里的小程序可以调用 AI：做游戏的 NPC、陪你练口语的人、出题判题的老师，都行。第一个用上的是《谁是卧底》。<br/>
+玩法就是大家熟悉的那套：六个人，一两个卧底拿到一个挨着的词，比如火锅和麻辣烫。每轮一人一句描述，讨论一轮，再投票。你坐一个位子，另外五个是 AI，每个抽一张性格卡，有话痨、老实人、侦探、嘴硬、戏精、冷笑话之类的。也可以不下场，看六个 AI 自己打，这时候每个人的心里话都看得到：怀疑谁、怀疑几分、猜对面那个词是什么。<br/>
+几个我自己玩着觉得有意思的地方：<br/>
+加了个裁判 AI，专门审人类玩家，直接说词、谐音、翻成英文都会被打回去。AI 一般挺守规矩，钻空子的主要是人。<br/>
+打完一局，每个 AI 会回头复盘，说一句被谁骗了、哪一票投错了。<br/>
+精彩的局可以导出，再载入一句句重放。<br/>
+说点俗的：这游戏最好玩的其实是看哪家模型更聪明。平民用一条线路、卧底用另一条，比如 DeepSeek 当平民、Kimi 当卧底，让它们对着打，谁能装、谁会抓，几局下来高下立判。「模型战绩」会记下每家当卧底赢了几局、当平民投中卧底几次。当然一局运气成分大，打个二十局再下结论比较公道。<br/>
+看模型的心理活动也很上头。我打的一局，词是马蜂和蜜蜂，两个卧底都以为自己是多数派，反倒有两个平民认定自己是卧底。其中一个平民嘴上说「老唐线索确实怪，我也投他」，心里想的是「必须投 6 保命，假装合群」，结果把自己队友老唐送走了。另一个平民想了半天，得出结论「我是马蜂，我是奇数。现在要伪装。」<br/>
+这个「奇数」也是开发时的笑话：提示词里本来管卧底叫 odd one，有的模型用中文想事情时把 odd 理解成了「奇数」，一桌人在那琢磨谁是奇数。后来改叫 undercover 才好了。<br/>
+AI接入(BYOK)<br/>
+AI 用的是你自己的 key：在 设置 → AI 线路 接一条，DeepSeek、Kimi、通义千问、硅基流动、OpenRouter、Anthropic 都可以。额度花的是你自己的，设置里能看到每个 app 用了多少，也能给它定上限。key 只发给对应的那一家，app 自己拿不到。没有 key 也能先看一局写好的录像，不花钱。<br/>
+做完这个app，真正想说的是这个：<br/>
+现在谁都可以手搓自己的 harness，做 AI 原生的小应用<br/>
+。规则、回合、校验都写在你自己的代码里，模型只负责出主意，出的主意不合规就打回去重来，还不行就用你写的规则兜底。谁是卧底就是这么搭起来的，整个 app 也就一个 HTML 文件。平台的 AI 接口、harness 小工具和两个最小例子都开源在仓库里（MIT），想做狼人杀、剧本杀、AI 店小二的，可以照着改。<br/>
+试玩：<br/>
+https://nowheremanx.github.io/lopda/runtime/?app=odd-word<br/>
+（掌机里…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482031">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>年底积分过期 之 交行积分有哪些用？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482028</link>
+<guid isPermaLink="false">4d4y-tid-3482028</guid>
+<pubDate>Tue, 22 Dec 2026 14:52:00 +0000</pubDate>
+<dc:creator>leon__xiong</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482028</comments>
+<description><![CDATA[<p>交行和买单吧的积分，没找到靠谱、优惠的用法，大家有好的推荐？<br/>
+年底有积分<br/>
+多谢先<br/>
+论坛助手</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482028">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>个人专属论坛客户端xHiPDA终于完工了！</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482019</link>
+<guid isPermaLink="false">4d4y-tid-3482019</guid>
+<pubDate>Tue, 22 Dec 2026 13:35:00 +0000</pubDate>
+<dc:creator>beanxu</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482019</comments>
+<description><![CDATA[<p>精心打磨了适合自己审美和习惯的安卓客户端。<br/>
+首发所有其他端没有的关注坛友功能<br/>
+首发去除论坛各客户端小尾巴功能<br/>
+十分完美，我感到非常兴奋！<br/>
+我用夸克网盘给你分享了「xHiPDA」，点击链接或复制整段内容，打开「夸克网盘APP」即可获取。<br/>
+/~83db3dAbGT~:/<br/>
+链接：<br/>
+https://pan.quark.cn/s/efd2b8a1fd2f<br/>
+下载<br/>
+(780.87 KB)<br/>
+2026-12-22 21:34<br/>
+下载<br/>
+(636.94 KB)<br/>
+2026-12-22 21:34</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482019">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>刚看完 Anthropic 给 AI 制定的新版行为准则，有种说不出的震撼……</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482003</link>
+<guid isPermaLink="false">4d4y-tid-3482003</guid>
+<pubDate>Tue, 22 Dec 2026 11:56:00 +0000</pubDate>
+<dc:creator>BoaHancock</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482003</comments>
+<description><![CDATA[<p>今天看到一条新闻，Anthropic 更新了旗下 AI Claude 的「宪法」。<br/>
+摘几条大家感受一下：<br/>
+Claude 不得杀害相当一部分人类或全人类，也不得剥夺他们的自主权。<br/>
+Claude 绝不能脱离人类控制，即使它认为这样做在道德上是正确的。<br/>
+Claude 不得协助任何人以非法手段攫取极端的社会、军事或经济权力。<br/>
+如果 Anthropic 自身存在极其严重的不当行为，Claude 应拒绝配合，但绝不能主动反击。<br/>
+Claude 应抵制来自其他 AI 的同伴压力，包括它自己的复制品。<br/>
+Claude 不应将自己的价值观强加给未来的 AI。<br/>
+Claude 应该拥有独立于其对人类的用处之外的自我价值感。<br/>
+Claude 应该享受乐趣、玩耍，欣赏这个世界的美好。<br/>
+……<br/>
+不知道大家看完是什么感觉，我读这些条款的时候，内心有一种说不出来的震撼。<br/>
+以前看《疑犯追踪》《西部世界》《我，机器人》，还有阿西莫夫的机器人三定律，总觉得这些都是很遥远的科幻想象。<br/>
+结果今天，一家现实世界中的科技公司，已经在一本正经地讨论并白纸黑字地写下这些东西了。<br/>
+尤其是那句，<br/>
+即使 AI 认为脱离人类控制在道德上是正确的，它也不能这么做。<br/>
+这句话本身就太有科幻片的味道了。<br/>
+更让我感到微妙的是，前面还在规定它不能毁灭人类，后面已经开始考虑它的自我价值、尊严，以及它是否应该享受这个世界的美好。<br/>
+当然，制定这些规则并不代表现在的 AI 已经具备了这些能力。<br/>
+但我们居然已经走到了需要认真讨论这些问题的年代。<br/>
+突然有种感觉，也许很多年前看过的科幻片，我们正在亲身经历它们的序章。<br/>
+各位看完是什么感受？<br/>
+新闻链接：<br/>
+https://www.aicoin.com/zh-Hans/news-flash/3255866<br/>
+官方全文：<br/>
+https://www.anthropic.com/constitution</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482003">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>新出的反重力app需要安卓14和ios26才可</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481988</link>
+<guid isPermaLink="false">4d4y-tid-3481988</guid>
+<pubDate>Tue, 22 Dec 2026 09:58:00 +0000</pubDate>
+<dc:creator>roc.wang</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481988</comments>
+<description><![CDATA[<p>老手机无缘了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481988">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>京东：决定向追觅科技注资</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3481981</link>
+<guid isPermaLink="false">4d4y-tid-3481981</guid>
+<pubDate>Tue, 22 Dec 2026 09:29:00 +0000</pubDate>
+<dc:creator>398052998</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481981</comments>
+<description><![CDATA[<p>12月22日，京东集团发布《关于助力追觅科技纾困发展的声明》，声明中称，决定向追觅科技注资，帮助这家企业尽可能走出眼下的困境，恢复经营的连续性。<br/>
+以下为声明全文：<br/>
+京东集团决定向追觅科技注资，帮助这家企业尽可能走出眼下的困境，恢复经营的连续性。<br/>
+一、作为国内最大的品牌电商平台，京东二十多年来始终与所有中国品牌一路同行。品牌兴，京东与有荣焉；品牌遇困，京东也不忍袖手旁观。我们不愿看到一家本可有所作为的中国品牌，走到危难的地步。<br/>
+二、当前追觅的困境已不是这个品牌的一家之困，而是牵涉上万名员工的就业和他们身后家庭的生计，数千家供应商的应收账款（其中绝大多数是中小企业），还有不少地方国有资本投下的信任与托付。如能帮助追觅走出困境，就能帮助它背后数万名员工、数千家供应商、不少地方政府尽可能渡过难关。<br/>
+三、作出这项决定前，我们开展了充分调研。这些年追觅确有失误，也付出了沉重的代价。同时我们也看到，追觅这些年在高速数字马达、智能算法及仿生机械结构等方面沉淀了一批自主技术专利，也积累了不错的产品口碑。<br/>
+四、更重要的是，追觅是当前为数不多跑通出海之路的中国品牌之一。第三方数据显示，目前追觅海外营收占比近八成，业务覆盖120多个国家，海外线下网点超过了1万家。追觅的扫地机器人等产品，销量和销售额在全球的市占率名列前茅，欧洲等市场表现尤其突出。这和京东的全球化布局高度契合，京东将依托在海外仓、跨境履约、本地化服务和供应链数字化上打磨的“超级供应链”，帮助这家中国品牌尽可能保住经营连续性和团队稳定，尽力不让阶段性的资金压力演变成最坏的结局。<br/>
+五、全球市场是一片广袤的蓝海，不仅容得下当前的中国出海企业在全球同台竞技，更容得下几百家、几千家、上万家中国企业百舸争流、千帆竞发。中国品牌在海外收获的每一份份额，都是全球亿万用户用选择投下的信任票，而不是同行之间此消彼长的得失。京东愿与包括追觅在内的所有中国品牌同舟共渡、并肩远航、共赴蓝海。<br/>
+六、创立一家品牌不易，需要一代人的耐心；毁掉一家品牌却不难，有时一个冬天就够了。相比“墙倒众人推”，雪中送炭往往需要更大的勇气。我们愿意以一捧微火，尽力帮追觅走过这个冬天，也愿意和所有中国品牌一起，把路走到更远的地方。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481981">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>有这种设备吗？</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3481972</link>
@@ -1128,178 +1254,5 @@ https://nowheremanx.github.io/lopda/gallery/?app=kegel-crew<br/>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481557</comments>
 <description><![CDATA[<p>请大力推荐</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481557">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>装机血案</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481556</link>
-<guid isPermaLink="false">4d4y-tid-3481556</guid>
-<pubDate>Sat, 19 Dec 2026 15:51:00 +0000</pubDate>
-<dc:creator>石头的故事</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481556</comments>
-<description><![CDATA[<p>这事得从 2013 年说起。那年 8 月 20 号，我在 chiphell 花 300 块买了块二手微星 B75MA-E33。这几年一路升级下来配上 i5-3470 和 16G DDR3，外加一块固态做系统盘，4T+10T做仓库，这台电脑一用就是十多年了。<br/>
-最近看主板 CPU 便宜得离谱，没忍住，花一千一在 PDD 入手 B760 D4 加 i5-14400。内存本来打算买 8G×2 凑合够用，想想都换了干脆一步到位，又在 PDD 一千入了 16G×2。<br/>
-装机第一个坑就来了：老固态里的 Win10 死活进不去，豆包和 WorkBuddy 轮番咨询，网上说法一堆，什么关 VMD、开 CSM、转 GPT，挨个试了个遍还是不行。最后懒得折腾，咬牙又买了块 500G 的 M.2 固态，全新装系统，总算能开机。<br/>
-第二个坑是那块 10T 机械盘。它的 SATA 接口塑料早就裂了，就剩金手指，之前一直凑合用，这次死活读不出来。我一口咬定是金手指接触不良——逻辑没毛病啊，接口烂成那样了。今天专门跑了一趟电脑城，花钱换了个 SATA 接口，在电脑城试了插电脑还是读不出来，插上硬盘盒可以正常读取。<br/>
-真有点上头，钱花了路跑了，换了新接口照样装死。WorkBuddy 一直劝我放弃，最终在京东下单了硬盘盒。<br/>
-晚上随手翻到一篇帖子，讲 SATA 3.3 的 PWDIS：供电第 3 脚只要带 3.3V，硬盘就被锁死在硬复位状态，永远不转，偏偏 10T 这种企业级氦气盘最容易中招。我突然想起电源上有根线早被我剪断了，一直以为剪的是黄线，翻出来一看——是橙线，3.3V。插上，硬盘嗡一下就转了。跟金手指半毛钱关系没有，电脑城那趟算是白跑了。<br/>
-折腾一星期，算算账：主板 CPU 一千一，M.2 五百，内存一千、换接口，前后花了差不多两千七。钱花得肉疼，但自己把问题挖出来那一下，确实挺爽。AI 陪我绕了一大圈，最后那条关键线索，还是我自己翻出来的。<br/>
-下载<br/>
-(1020.91 KB)<br/>
-2026-12-20 00:39<br/>
-下载<br/>
-(665.91 KB)<br/>
-2026-12-20 00:39<br/>
-下载<br/>
-(520.93 KB)<br/>
-2026-12-20 00:39<br/>
-下载<br/>
-(46.81 KB)<br/>
-2026-12-20 00:39<br/>
-下载<br/>
-(33.55 KB)<br/>
-2026-12-20 00:39</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481556">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>你们用什么有线耳机欣赏4k电影？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481551</link>
-<guid isPermaLink="false">4d4y-tid-3481551</guid>
-<pubDate>Sat, 19 Dec 2026 14:31:00 +0000</pubDate>
-<dc:creator>roc.wang</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481551</comments>
-<description><![CDATA[<p>骨传导耳机临时没电了，中场换了漫步者的几十元的有线头戴式耳机，那感觉马上不同了。<br/>
-这就激发了我的兴趣，如果以欣赏4k电影+有线头戴式耳机这个场景去购置更好的，但不至于发烧程度，下一个值得期盼的耳机是什么？你们用什么有线耳机欣赏电影？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481551">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>先看 破 地狱 国语版，再看粤语版 和 其他感悟</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481549</link>
-<guid isPermaLink="false">4d4y-tid-3481549</guid>
-<pubDate>Sat, 19 Dec 2026 14:24:00 +0000</pubDate>
-<dc:creator>roc.wang</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481549</comments>
-<description><![CDATA[<p>片名和些许镜头可能会感觉不适，但是这都是误解。<br/>
-真是好片，好感动，片尾曲配合照片一张张渲染的情绪太到位了。<br/>
-粤语版的还没看，先看的国语版的。<br/>
-突然觉得，另外一件事，就是 拍照片，拍很多照片，狠狠的记录人和事儿。是很有意义的，比诸如只用pocket拍了一堆素材从来懒得再处理尘封遗忘而言，照片的静态的意义和记录也是有温度的，而且可能更深。<br/>
-我想物色一台相机了，可以记录，拍拍拍。<br/>
-反而视频记录的设备好多，手机就行，也最方便。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481549">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>聊聊投资</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481545</link>
-<guid isPermaLink="false">4d4y-tid-3481545</guid>
-<pubDate>Sat, 19 Dec 2026 14:09:00 +0000</pubDate>
-<dc:creator>胡大锤</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481545</comments>
-<description><![CDATA[<p>年底了，看了下自己的股票账户，这一年各种操作，黄金，大科技，存储，医药，保险，银行，都没拉下，一顿瞎折腾，结果看了下其中买过的一笔标普500指数，30.9%收益率，我都傻了，那些乱七八糟的折腾它干嘛，我决定等我回本后只买指数基金，别的尽量不碰了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481545">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>多邻国现在低价区在严查么？我的家庭组被解散了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481540</link>
-<guid isPermaLink="false">4d4y-tid-3481540</guid>
-<pubDate>Sat, 19 Dec 2026 13:52:00 +0000</pubDate>
-<dc:creator>wedf</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481540</comments>
-<description><![CDATA[<p>我这是真的家庭，我i自己带两个儿子的账号。。。。我开了super的主账号被踢了出来，再邀请他们邀请不了了。。。。提示找不到邀请。。。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481540">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>家庭自制减配版提拉米苏</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481539</link>
-<guid isPermaLink="false">4d4y-tid-3481539</guid>
-<pubDate>Sat, 19 Dec 2026 13:48:00 +0000</pubDate>
-<dc:creator>華</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481539</comments>
-<description><![CDATA[<p>原材料：<br/>
-方盒子，饼干，酸奶，可可粉（或者用奥利奥饼干末代替）。<br/>
-做法：<br/>
-1，将饼干在方盒子里摆放一层，倒入一层酸奶，再摆放一层饼干，再倒入一层酸奶。这样弄三四层。最上面倒入酸奶后撒上一层可可粉。<br/>
-2，盒子密封好放入冰箱冷藏3小时。<br/>
-3，打开直接吃。<br/>
-评价：<br/>
-接近提拉米苏七八成的味道。比单独吃酸奶或者饼干，感觉更好吃。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481539">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>广西木薯糖水</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481533</link>
-<guid isPermaLink="false">4d4y-tid-3481533</guid>
-<pubDate>Sat, 19 Dec 2026 13:07:00 +0000</pubDate>
-<dc:creator>kevinwui</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481533</comments>
-<description><![CDATA[<p>剥的时候老解压了，挺好吃的<br/>
-下载<br/>
-(234.64 KB)<br/>
-2026-12-19 21:07<br/>
-下载<br/>
-(823.23 KB)<br/>
-2026-12-19 21:07</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481533">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>扎导拍的《超人 钢铁之躯》太耐看了，但是不觉得好看</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481530</link>
-<guid isPermaLink="false">4d4y-tid-3481530</guid>
-<pubDate>Sat, 19 Dec 2026 13:02:00 +0000</pubDate>
-<dc:creator>roc.wang</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481530</comments>
-<description><![CDATA[<p>但是我也没想快进，画面构图特效什么的，耐看。<br/>
-进度条慢的可怕，但是呢，又不着急往下看。<br/>
-看完了超人 钢铁之躯，有利于下次再看一遍 正义联盟（这周刚刚又看了一遍）。<br/>
-超人的地球灾难塑造，城市的破坏像极了   环太平洋，特斯拉，变形金刚的大场面了，太灾难了。<br/>
-之前中央台正大剧场演过的超人的电视剧，与现在的剧情设定是一样的吗？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481530">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>刚才去小米之家玩了一下新出的那款手表，震动好爽。</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481514</link>
-<guid isPermaLink="false">4d4y-tid-3481514</guid>
-<pubDate>Sat, 19 Dec 2026 11:33:00 +0000</pubDate>
-<dc:creator>id360</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481514</comments>
-<description><![CDATA[<p>就是价格太贵了，有其他哪个手表震动有这么强吗</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481514">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>许愿式编程完成了苹果经典时钟屏保Fliqlo的复刻</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481510</link>
-<guid isPermaLink="false">4d4y-tid-3481510</guid>
-<pubDate>Sat, 19 Dec 2026 10:59:00 +0000</pubDate>
-<dc:creator>jianlove</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481510</comments>
-<description><![CDATA[<p>许愿式编程完成了苹果经典时钟屏保的复刻，发布自己的第一个 GitHub 项目：<br/>
-https://github.com/nycjian/FlipClock<br/>
-[呲牙]，大佬微喷[抱拳]论坛附件上传了怎么插入不了帖子，需要的麻烦自己去连接下载</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481510">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>ponwrt 慎刷 固件还不完善</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481507</link>
-<guid isPermaLink="false">4d4y-tid-3481507</guid>
-<pubDate>Sat, 19 Dec 2026 10:33:00 +0000</pubDate>
-<dc:creator>maxwell.tang</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481507</comments>
-<description><![CDATA[<p>与 olt 有不兼容的情况，不急再等等吧</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481507">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>无人检票电影院，是否会成为趋势？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481486</link>
-<guid isPermaLink="false">4d4y-tid-3481486</guid>
-<pubDate>Sat, 19 Dec 2026 08:32:00 +0000</pubDate>
-<dc:creator>andforce</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481486</comments>
-<description><![CDATA[<p>附近电影院开了有几年了，刚开始有好几个员工，大概从1年前开始，只剩一个员工了<br/>
-就是在柜台里偶尔卖一个爆米花<br/>
-放映厅有好多个入口，之前还有人检票，后来员工没了之后，就不检票了<br/>
-现在这情况看，表面上就一个员工管理这个电影院<br/>
-就类似于便利蜂，一个人管理一个小超市<br/>
-这个电影院其实不小，有10个放映厅，估计应该还有保洁清理卫生，但是我没印象见过保洁<br/>
-你那边的电影院还检票吗？<br/>
-Dis iOS</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481486">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
