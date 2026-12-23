@@ -3,11 +3,78 @@
 <title>每日精选 · 全部</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2</link>
 <description>全部 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Wed, 23 Dec 2026 15:38:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:37:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/board-2.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>锂电池打针修复论文已被证明造假</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482188</link>
+<guid isPermaLink="false">4d4y-tid-3482188</guid>
+<pubDate>Wed, 23 Dec 2026 19:37:00 +0000</pubDate>
+<dc:creator>stlendor</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482188</comments>
+<description><![CDATA[<p>这是我当时发的帖子，指出明显就是放卫星<br/>
+https://www.4d4y.com/forum/viewthread.php?tid=3357306<br/>
+前几天看到报道，论文中的数据编造的，还申请了专利，作价 1000万与上市公司永太科技合作。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482188">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>浙大孙博士的JEPA演示来了</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482187</link>
+<guid isPermaLink="false">4d4y-tid-3482187</guid>
+<pubDate>Wed, 23 Dec 2026 16:41:00 +0000</pubDate>
+<dc:creator>caitouwh</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482187</comments>
+<description><![CDATA[<p>下载<br/>
+(133.52 KB)<br/>
+2026-12-24 00:36<br/>
+几小时前刚发布演示视频.<br/>
+AI 评论：<br/>
+浙大博一孙俊涵团队放出 INTACT-Zero：<br/>
+~18M 参数 模型，每任务仅 500–1000 条纯仿真轨迹，零真机数据、零微调，直接零样本上真机完成接触丰富操作（双臂排 JEPA 积木、拧魔方、插白板笔、AirPods 入仓），还有一镜到底多任务 + 抗干扰重抓演示。RTX 5060 上推理约 5ms。<br/>
+对比同难度动作的以往模型：<br/>
+主流 VLA / 大模型路线做类似接触精度任务，通常是 3B–7B+ 参数，再叠加大量真机遥操作数据或微调。这边只用 1/100～1/400 的参数量 + 纯仿真极小数据 就跑通了，数据效率和模型体量差距非常夸张。<br/>
+开源情况：<br/>
+目前 没真正开源。GitHub（Roboparty/INTACT-Zero）只有项目页和视频，训练代码、权重、论文、成功率统计都还没放出来<br/>
+项目页：<br/>
+https://roboparty.github.io/INTACT-Zero/<br/>
+评论区评论：<br/>
+有人说：早点开源<br/>
+有人说 ：这个18M小模型就只会这几个动作，没什希奇。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482187">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>GPT-Ada撕开了那道墙，墙外是人类到不了的地方</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482186</link>
+<guid isPermaLink="false">4d4y-tid-3482186</guid>
+<pubDate>Wed, 23 Dec 2026 16:05:00 +0000</pubDate>
+<dc:creator>阿雷雷</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482186</comments>
+<description><![CDATA[<p>Ada的发布，让多少工程师一夜枯坐，拐点原以为还得几年，但那是人类的生息节奏，但在AI这里，24小时全年无休，没有情绪波动，没有作息，只有看板上始终无限接近100%的功率，没有人类的同一时间只能在一个逻辑中单线程的思考链，是并发的，一边推进一边就校验完了，Ada就是这样，撕开了界限，开始踏足只能数据计算和反馈这道墙体以外的所有领域，这种力量是人类定义里称之为“无限”的东西，人类与之不同的，只有情感了，而 这是机器所最不需要的</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482186">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>麻烦事来咯卫生间要砸了重新做了</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482185</link>
+<guid isPermaLink="false">4d4y-tid-3482185</guid>
+<pubDate>Wed, 23 Dec 2026 15:57:00 +0000</pubDate>
+<dc:creator>不知不觉</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482185</comments>
+<description><![CDATA[<p>漏水到楼下两年了，楼下天花开始长绿毛了，今天楼下又找我说这事了，估计是我的卫生间防水不行了，得砸了重做，痛苦</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482185">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>难道摄影师行业也要被ai干死了？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482184</link>
+<guid isPermaLink="false">4d4y-tid-3482184</guid>
+<pubDate>Wed, 23 Dec 2026 15:51:00 +0000</pubDate>
+<dc:creator>德味儿</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482184</comments>
+<description><![CDATA[<p>今天一个做影楼的朋友讲，今年去他们影楼拍写真的姑娘连去年十分之一都不到，顾客反应说拍的照发社交平台下面都留言是ai生成的。。。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482184">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>A 股即将史诗级崩盘，2027 或迎来全球金融危机</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3482183</link>
@@ -5943,100 +6010,5 @@ HiPDA·NG</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481700">
 <category>全部</category><category>大杂烩</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481699</comments>
 <description><![CDATA[<p>很久没到市中心来了，周末过来走走。中央公园路边放满小圣诞树，上面是本地商家的广告，这个想法挺好的，公园有了节日气氛，又不花钱，双赢。人行道特干净，但照片上可以看到一些斑点。那不是污渍，而是泥土，估计是从停在路边的皮卡上走下来的人鞋底嵌了泥土掉下的，传说中的土掉渣。地图是美国独立250年的活动之一，让路人贴美国独立时你们的祖先住在哪里，看分布挺有意思。市中心近几年有改建工程，新建的公寓颇有大城市的风格，和旁边的老房子对比明显。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481699">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>现在国产软件是取消开屏广告了吗</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481698</link>
-<guid isPermaLink="false">4d4y-tid-3481698</guid>
-<pubDate>Sun, 20 Dec 2026 18:51:00 +0000</pubDate>
-<dc:creator>胡大锤</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481698</comments>
-<description><![CDATA[<p>突然发现我的小米手机里常用的软件，淘宝，京东，美团，闲鱼等等都没有开屏广告，是厂家良心发现了吗，还是我把语言改成英文的原因</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481698">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>打算做个本地模型库，先搓了个自动库管看板</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481697</link>
-<guid isPermaLink="false">4d4y-tid-3481697</guid>
-<pubDate>Sun, 20 Dec 2026 18:18:00 +0000</pubDate>
-<dc:creator>阿雷雷</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481697</comments>
-<description><![CDATA[<p>用Gemini页面版搓两小时的成果，本地模型库房看板，全部素材都是生成的<br/>
-主要功能：自动拉热门符合条件的开源模型到本地，页面上可一键部署测试，开了单独虚拟机只作测试用，不用了的模型进入回收站，到期自动清理，盘数据及健康度显示<br/>
-下载<br/>
-(780.18 KB)<br/>
-2026-12-21 02:56<br/>
-对比半年前简直是云泥之隔</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481697">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>现在买30万以上的mpv，纯电还是混动还是混插啥的（论战者勿入）</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481696</link>
-<guid isPermaLink="false">4d4y-tid-3481696</guid>
-<pubDate>Sun, 20 Dec 2026 17:35:00 +0000</pubDate>
-<dc:creator>不要问我从哪来</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481696</comments>
-<description><![CDATA[<p>感觉好像也就<br/>
-极克009， （车机相对弱？）<br/>
-理想Mega，（车太大，续航弱？）<br/>
-腾势D9，（过于商务）<br/>
-纯电和混动混插选哪个？<br/>
-有没有智驾省心，合适小朋友车上休息和做作业（停车情况下），续航焦虑少的推荐？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481696">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>有没有82年的</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481695</link>
-<guid isPermaLink="false">4d4y-tid-3481695</guid>
-<pubDate>Sun, 20 Dec 2026 17:06:00 +0000</pubDate>
-<dc:creator>海伊</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481695</comments>
-<description><![CDATA[<p>今天听说马年冲狗，最近4场牌输了2w，主要是不是特别大的麻将，过年时也是一场输1w，还有平常零零碎碎的基本上输的多，所以觉得很奇怪，是不是跟这生肖相冲有关。<br/>
-喜欢微醺感觉</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481695">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>这么多的客户端，哪个可以给主贴和回复打分的？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481694</link>
-<guid isPermaLink="false">4d4y-tid-3481694</guid>
-<pubDate>Sun, 20 Dec 2026 16:57:00 +0000</pubDate>
-<dc:creator>soshy</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481694</comments>
-<description><![CDATA[<p>痛点：什么值得看<br/>
-每天这么多帖子，一个帖子里这么多楼，哪些不能错过，什么是真知灼见，哪里有妙笔生花，哪里拍案叫绝？<br/>
-目前哪个客户端有这个功能？ 可以让人直达精华？<br/>
-谢谢！<br/>
-分享一张哈林今天分享的<br/>
-下载<br/>
-(123.52 KB)<br/>
-2026-12-21 00:57</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481694">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>win11 26H2更新以后确实快多了，特别是鼠标右键秒弹菜单</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481693</link>
-<guid isPermaLink="false">4d4y-tid-3481693</guid>
-<pubDate>Sun, 20 Dec 2026 16:49:00 +0000</pubDate>
-<dc:creator>lcsoton</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481693</comments>
-<description><![CDATA[<p>win11 26H2更新以后确实快多了，特别是鼠标右键秒弹菜单<br/>
-原来鼠标右键弹出菜单感觉慢一拍，点开始菜单感觉也是慢一拍，现在点击都秒开。<br/>
-有win10那种极为流畅的感觉了。<br/>
-看来，可以把win10放心升级到win11了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481693">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>【醒目】各种开发客户端的大大请关注，可能找到了解决偶尔卡顿的办法</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481692</link>
-<guid isPermaLink="false">4d4y-tid-3481692</guid>
-<pubDate>Sun, 20 Dec 2026 16:22:00 +0000</pubDate>
-<dc:creator>sinosure</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481692</comments>
-<description><![CDATA[<p>AI在分析PC版客户端时提示，论坛会抽到cloudflare的香港和洛杉矶两个节点，我这联通网络下，香港节点明显速度快于洛杉矶的，因此试着让客户端只访问香港节点，发现效果还可以，基本没出现那种要等六七秒以上的情况。在开发其他客户端时可以考虑尝试。这是让客户端记录的访问速度情况。<br/>
-PC版放在小尾巴链接里我发的帖子里了<br/>
-下载<br/>
-(102.11 KB)<br/>
-2026-12-21 00:21</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481692">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>

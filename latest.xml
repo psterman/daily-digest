@@ -3,11 +3,78 @@
 <title>每日精选 · 实时（最近 30 条）</title>
 <link>https://www.4d4y.com/forum/</link>
 <description>4D4Y 最新 30 帖，服务端每 5 分钟更新</description>
-<lastBuildDate>Wed, 23 Dec 2026 15:38:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:37:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>5</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/latest.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>锂电池打针修复论文已被证明造假</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482188</link>
+<guid isPermaLink="false">4d4y-tid-3482188</guid>
+<pubDate>Wed, 23 Dec 2026 19:37:00 +0000</pubDate>
+<dc:creator>stlendor</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482188</comments>
+<description><![CDATA[<p>这是我当时发的帖子，指出明显就是放卫星<br/>
+https://www.4d4y.com/forum/viewthread.php?tid=3357306<br/>
+前几天看到报道，论文中的数据编造的，还申请了专利，作价 1000万与上市公司永太科技合作。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482188">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>浙大孙博士的JEPA演示来了</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482187</link>
+<guid isPermaLink="false">4d4y-tid-3482187</guid>
+<pubDate>Wed, 23 Dec 2026 16:41:00 +0000</pubDate>
+<dc:creator>caitouwh</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482187</comments>
+<description><![CDATA[<p>下载<br/>
+(133.52 KB)<br/>
+2026-12-24 00:36<br/>
+几小时前刚发布演示视频.<br/>
+AI 评论：<br/>
+浙大博一孙俊涵团队放出 INTACT-Zero：<br/>
+~18M 参数 模型，每任务仅 500–1000 条纯仿真轨迹，零真机数据、零微调，直接零样本上真机完成接触丰富操作（双臂排 JEPA 积木、拧魔方、插白板笔、AirPods 入仓），还有一镜到底多任务 + 抗干扰重抓演示。RTX 5060 上推理约 5ms。<br/>
+对比同难度动作的以往模型：<br/>
+主流 VLA / 大模型路线做类似接触精度任务，通常是 3B–7B+ 参数，再叠加大量真机遥操作数据或微调。这边只用 1/100～1/400 的参数量 + 纯仿真极小数据 就跑通了，数据效率和模型体量差距非常夸张。<br/>
+开源情况：<br/>
+目前 没真正开源。GitHub（Roboparty/INTACT-Zero）只有项目页和视频，训练代码、权重、论文、成功率统计都还没放出来<br/>
+项目页：<br/>
+https://roboparty.github.io/INTACT-Zero/<br/>
+评论区评论：<br/>
+有人说：早点开源<br/>
+有人说 ：这个18M小模型就只会这几个动作，没什希奇。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482187">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>GPT-Ada撕开了那道墙，墙外是人类到不了的地方</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482186</link>
+<guid isPermaLink="false">4d4y-tid-3482186</guid>
+<pubDate>Wed, 23 Dec 2026 16:05:00 +0000</pubDate>
+<dc:creator>阿雷雷</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482186</comments>
+<description><![CDATA[<p>Ada的发布，让多少工程师一夜枯坐，拐点原以为还得几年，但那是人类的生息节奏，但在AI这里，24小时全年无休，没有情绪波动，没有作息，只有看板上始终无限接近100%的功率，没有人类的同一时间只能在一个逻辑中单线程的思考链，是并发的，一边推进一边就校验完了，Ada就是这样，撕开了界限，开始踏足只能数据计算和反馈这道墙体以外的所有领域，这种力量是人类定义里称之为“无限”的东西，人类与之不同的，只有情感了，而 这是机器所最不需要的</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482186">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>麻烦事来咯卫生间要砸了重新做了</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482185</link>
+<guid isPermaLink="false">4d4y-tid-3482185</guid>
+<pubDate>Wed, 23 Dec 2026 15:57:00 +0000</pubDate>
+<dc:creator>不知不觉</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482185</comments>
+<description><![CDATA[<p>漏水到楼下两年了，楼下天花开始长绿毛了，今天楼下又找我说这事了，估计是我的卫生间防水不行了，得砸了重做，痛苦</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482185">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>难道摄影师行业也要被ai干死了？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482184</link>
+<guid isPermaLink="false">4d4y-tid-3482184</guid>
+<pubDate>Wed, 23 Dec 2026 15:51:00 +0000</pubDate>
+<dc:creator>德味儿</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482184</comments>
+<description><![CDATA[<p>今天一个做影楼的朋友讲，今年去他们影楼拍写真的姑娘连去年十分之一都不到，顾客反应说拍的照发社交平台下面都留言是ai生成的。。。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482184">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>A 股即将史诗级崩盘，2027 或迎来全球金融危机</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3482183</link>
@@ -334,117 +401,5 @@ https://mp.weixin.qq.com/s/IBCFc6fpAzlOsVSK1YbclQ</p><p><a href="https://www.4d4
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3482155</comments>
 <description><![CDATA[<p>能看好寒武纪吗？这家做算力卡的，似乎在美帝名单上。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482155">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>吃了个饺子，你们肯定猜不出什么馅的</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482154</link>
-<guid isPermaLink="false">4d4y-tid-3482154</guid>
-<pubDate>Wed, 23 Dec 2026 11:16:00 +0000</pubDate>
-<dc:creator>2014-04-04</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482154</comments>
-<description><![CDATA[<p>下载<br/>
-(383.43 KB)<br/>
-2026-12-23 19:16<br/>
-下载<br/>
-(3.09 MB)<br/>
-2026-12-23 19:16</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482154">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>你们实际使用K3.2-flash相比ds flash感觉如何？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482153</link>
-<guid isPermaLink="false">4d4y-tid-3482153</guid>
-<pubDate>Wed, 23 Dec 2026 11:13:00 +0000</pubDate>
-<dc:creator>jjss521</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482153</comments>
-<description><![CDATA[<p>我觉得写文章轻度coding，<br/>
-体感速度准确度，<br/>
-都比ds 强，<br/>
-但积分消费也多不少。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482153">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>怪不得玩失联，逼得税务部门公告送达呢</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482152</link>
-<guid isPermaLink="false">4d4y-tid-3482152</guid>
-<pubDate>Wed, 23 Dec 2026 11:07:00 +0000</pubDate>
-<dc:creator>chj060707</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482152</comments>
-<description><![CDATA[<p>https://www.toutiao.com/article/7722423982741324288/<br/>
-潘石屹老婆，居然不接税务局电话！或最高补税70亿<br/>
-2026-12-23 17:09·金融界<br/>
-潘石屹老婆张欣，刚刚被税务部门公开点名了。<br/>
-12月23日，北京税务部门在官方网站发布《税务事项通知书》，公开提醒潘张欣等5人，及时办理离岸信托的个人所得税申报。<br/>
-<br/>
-那么问题来了，潘石屹夫妻，到底要补多少税？<br/>
-根据业内财税专家基于相关公开数据和政策规则的测算，潘石屹家族的补税金额大致分为以下几个档位：<br/>
-保守口径（约 20 亿元）：根据SOHO中国历年来的分红情况，信托账户内累积了上百亿港元的分红收益。若按保守口径计算，应税收益约 100 亿港元，按 20% 的税率对应税款约为 20 亿元人民币。<br/>
-中性口径（约 40 亿元）：若应税收益按约 200 亿港元计算，对应税款约为 40 亿元人民币。<br/>
-上限口径（约 70 亿元）：如果未来信托处置全部资产并完成清算，整体补税上限可能达到 70 亿元人民币。<br/>
-上述测算金额仅为基础税款。由于今年 7 月离岸信托个税新规发布后，官方给出了 90 天的申报窗口期（已于 10 月 22 日截止），在此期间主动申报补缴是不加收滞纳金的。<br/>
-所以，潘石屹夫妻还需要在基础税款的基础上加上高额滞纳金。如果被税务机关立案调查并认定为偷逃税，除了补缴本金和滞纳金外，还将面临 0.5 倍至 5 倍的罚款。<br/>
-综合来看，如果潘张欣等人最终被强制追缴，加上纳金和可能的巨额罚款，其最终的实际付出可能会远超 70 亿元的上限测算，甚至达到百亿级别。具体的最终金额，仍需等待税务机关的正式核定。<br/>
-本文源自：深蓝财经</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482152">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>看了国航用 AI 调配飞机的新闻，跟 AI 聊了聊，感觉中国制造可能还会爆发一轮</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482151</link>
-<guid isPermaLink="false">4d4y-tid-3482151</guid>
-<pubDate>Wed, 23 Dec 2026 11:02:00 +0000</pubDate>
-<dc:creator>BoaHancock</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482151</comments>
-<description><![CDATA[<p>最近在 InfoQ 上看到一条新闻，国航用 AI 辅助调配飞机。<br/>
-举个例子，某条热门航线快坐满了，想调一架宽体客机过去，那原来用这架飞机的航班怎么办？其他航班又该如何调整？<br/>
-国航自研算法负责计算飞机如何调配，AI 负责校验方案、解释调整原因和影响，最后由业务人员确认。<br/>
-在一次基于真实航班计划的测试中，3 分钟就完成了涉及 18 条航线的 22 张调整单的测算。<br/>
-看到这个新闻，我突然想到一个问题。<br/>
-如果 AI 能够帮助航空公司优化现有飞机的调配，提高飞机的利用率，那么类似的技术是不是也可以应用到各行各业？<br/>
-比如工厂的产能优化、生产效率优化、原材料利用率、设备利用率、库存管理、供应链调度等等。<br/>
-中国本身就拥有全球规模庞大的制造业和非常完整的产业链，如果这些环节都能借助 AI 进一步优化，哪怕每个环节只提升几个百分点，叠加起来是不是一个非常恐怖的数字？<br/>
-中国制造业会不会因此迎来新一轮爆发？<br/>
-于是把这个问题抛给了 AI，让它帮我查一下国内到底有多少类似的应用已经真正落地，产生了多少实际价值，以及我的这个假设是否成立。<br/>
-跟 AI 深入聊了一轮，结果还挺有意思的。<br/>
-下面把 AI 查到的资料和分析整理了一下，分享给大家。<br/>
-一、国内已经有不少真正产生经济效益的案例了<br/>
-1、南方航空<br/>
-国航这个案例只有测试数据，但 AI 帮我找到了南航已经实际运行三年的项目。<br/>
-覆盖 22 家分子公司及青岛航空，涉及飞机调配、机组排班、地勤排班、航班恢复等。<br/>
-- 周航班计划编排从 4 个小时缩短至 1～5 分钟。<br/>
-- 大面积航班延误时，10 分钟内生成多套调整方案。<br/>
-- 年均节约成本 1220 万元。<br/>
-- 年均增加边际贡献 900 万元。<br/>
-- 投产三年累计收益 6360 万元。<br/>
-2、顺丰<br/>
-根据顺丰 2025 年年报，通过智能算法匹配往返货源、车辆运行时间和司机排班，智能决策方案采纳率超过 80%，干支线车辆利用率同比提升了 8%。<br/>
-想想顺丰有多少辆车，这个数字就很有意思了。<br/>
-3、钢铁厂<br/>
-AI 还帮我找到了一篇今年发表在《过程工程学报》上的论文。<br/>
-国内某钢厂做了 270 炉实际生产对照实验，其中 120 炉采用传统经验控制，150 炉采用智能优化控制系统。<br/>
-在相同钢种、原料条件和生产节奏下：<br/>
-- 成分综合达标率从 92.3% 提升到 98.1%。<br/>
-- 每吨钢合金成本从 89.6 元降到 84.3 元。<br/>
-一吨钢就省了 5 块 3 毛钱。<br/>
-但是按照这条生产线该钢种的年产量计算，光这一项每年就可以节约 190.8 万元。<br/>
-4、康师傅<br/>
-一个在制面车间干了十多年的老师傅发现，每次打开和面机的盖子检查面团，接下来 3～5 分钟，面饼重量都会出现波动。<br/>
-原本用来保障质量的操作，反而影响了生产稳定性。<br/>
-这位没有 IT 背景的师傅借助 AI 写代码，自己搭建了一套面饼重量管理平台。<br/>
-目前已经覆盖 14 家工厂、77…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482151">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>上海的摩托车车险一年比一年更孙子</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482150</link>
-<guid isPermaLink="false">4d4y-tid-3482150</guid>
-<pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
-<dc:creator>szbddz</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482150</comments>
-<description><![CDATA[<p>买个交强险完全没有线上操作的服务，很多公司都下掉了摩托车交强险产品<br/>
-支付宝上可以办，但是上海不在服务范围<br/>
-结果就是必须去营业厅办，然后去了还不行，得预约，预约了之后去办，每天还只给只开2小时的窗口<br/>
-听经理说，上海的摩托车总量太小了（全部颜色和种类加起来二三十万）<br/>
-保司逐渐都不太愿意做产品和服务（有些还捆绑一个驾驶员安全险之类的补贴补贴）</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482150">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>

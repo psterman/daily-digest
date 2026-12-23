@@ -3,11 +3,78 @@
 <title>每日精选 · 全部汇总</title>
 <link>https://www.4d4y.com/forum/</link>
 <description>4D4Y 最近 3 天新帖汇总，按发帖时间倒序，已按帖子去重</description>
-<lastBuildDate>Wed, 23 Dec 2026 15:38:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:37:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>锂电池打针修复论文已被证明造假</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482188</link>
+<guid isPermaLink="false">4d4y-tid-3482188</guid>
+<pubDate>Wed, 23 Dec 2026 19:37:00 +0000</pubDate>
+<dc:creator>stlendor</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482188</comments>
+<description><![CDATA[<p>这是我当时发的帖子，指出明显就是放卫星<br/>
+https://www.4d4y.com/forum/viewthread.php?tid=3357306<br/>
+前几天看到报道，论文中的数据编造的，还申请了专利，作价 1000万与上市公司永太科技合作。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482188">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>浙大孙博士的JEPA演示来了</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482187</link>
+<guid isPermaLink="false">4d4y-tid-3482187</guid>
+<pubDate>Wed, 23 Dec 2026 16:41:00 +0000</pubDate>
+<dc:creator>caitouwh</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482187</comments>
+<description><![CDATA[<p>下载<br/>
+(133.52 KB)<br/>
+2026-12-24 00:36<br/>
+几小时前刚发布演示视频.<br/>
+AI 评论：<br/>
+浙大博一孙俊涵团队放出 INTACT-Zero：<br/>
+~18M 参数 模型，每任务仅 500–1000 条纯仿真轨迹，零真机数据、零微调，直接零样本上真机完成接触丰富操作（双臂排 JEPA 积木、拧魔方、插白板笔、AirPods 入仓），还有一镜到底多任务 + 抗干扰重抓演示。RTX 5060 上推理约 5ms。<br/>
+对比同难度动作的以往模型：<br/>
+主流 VLA / 大模型路线做类似接触精度任务，通常是 3B–7B+ 参数，再叠加大量真机遥操作数据或微调。这边只用 1/100～1/400 的参数量 + 纯仿真极小数据 就跑通了，数据效率和模型体量差距非常夸张。<br/>
+开源情况：<br/>
+目前 没真正开源。GitHub（Roboparty/INTACT-Zero）只有项目页和视频，训练代码、权重、论文、成功率统计都还没放出来<br/>
+项目页：<br/>
+https://roboparty.github.io/INTACT-Zero/<br/>
+评论区评论：<br/>
+有人说：早点开源<br/>
+有人说 ：这个18M小模型就只会这几个动作，没什希奇。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482187">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>GPT-Ada撕开了那道墙，墙外是人类到不了的地方</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482186</link>
+<guid isPermaLink="false">4d4y-tid-3482186</guid>
+<pubDate>Wed, 23 Dec 2026 16:05:00 +0000</pubDate>
+<dc:creator>阿雷雷</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482186</comments>
+<description><![CDATA[<p>Ada的发布，让多少工程师一夜枯坐，拐点原以为还得几年，但那是人类的生息节奏，但在AI这里，24小时全年无休，没有情绪波动，没有作息，只有看板上始终无限接近100%的功率，没有人类的同一时间只能在一个逻辑中单线程的思考链，是并发的，一边推进一边就校验完了，Ada就是这样，撕开了界限，开始踏足只能数据计算和反馈这道墙体以外的所有领域，这种力量是人类定义里称之为“无限”的东西，人类与之不同的，只有情感了，而 这是机器所最不需要的</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482186">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>麻烦事来咯卫生间要砸了重新做了</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482185</link>
+<guid isPermaLink="false">4d4y-tid-3482185</guid>
+<pubDate>Wed, 23 Dec 2026 15:57:00 +0000</pubDate>
+<dc:creator>不知不觉</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482185</comments>
+<description><![CDATA[<p>漏水到楼下两年了，楼下天花开始长绿毛了，今天楼下又找我说这事了，估计是我的卫生间防水不行了，得砸了重做，痛苦</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482185">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>难道摄影师行业也要被ai干死了？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482184</link>
+<guid isPermaLink="false">4d4y-tid-3482184</guid>
+<pubDate>Wed, 23 Dec 2026 15:51:00 +0000</pubDate>
+<dc:creator>德味儿</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482184</comments>
+<description><![CDATA[<p>今天一个做影楼的朋友讲，今年去他们影楼拍写真的姑娘连去年十分之一都不到，顾客反应说拍的照发社交平台下面都留言是ai生成的。。。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482184">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>A 股即将史诗级崩盘，2027 或迎来全球金融危机</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3482183</link>
@@ -2906,87 +2973,5 @@ Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481960">
 下载<br/>
 (54.79 KB)<br/>
 2026-12-22 13:12</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481947">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>你们奔哥的70w充电头这么拉胯？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481946</link>
-<guid isPermaLink="false">4d4y-tid-3481946</guid>
-<pubDate>Tue, 22 Dec 2026 05:12:00 +0000</pubDate>
-<dc:creator>我们胜利了</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481946</comments>
-<description><![CDATA[<p>跟风买了一个，昨晚试了一下，结果发现 a口接上手机，c口的电脑就没电了，c口接到平板上也只有慢充&amp;#128531;，这么拉胯？还是我哪里不对，明明写着双口快充啊，问客服也说出有用的信息，不如问各位专家<br/>
-下载<br/>
-(128.35 KB)<br/>
-2026-12-22 13:11</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481946">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>讨厌华为的人就是看不得人家好，如果进得了华为，这些人肯定是要吹爆华为的</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481944</link>
-<guid isPermaLink="false">4d4y-tid-3481944</guid>
-<pubDate>Tue, 22 Dec 2026 05:11:00 +0000</pubDate>
-<dc:creator>TomYao</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481944</comments>
-<description><![CDATA[<p>如题。<br/>
-他们只会说些：<br/>
-华为做哪行哪行就烂掉<br/>
-华为霸道<br/>
-南山必胜客<br/>
-华为说不得<br/>
-之外，举不出亲身体验过的华为为难他的点<br/>
-他们是唐吉诃德，大战华为风车。<br/>
-Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481944">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>老板要组一台双5090的AI服务器</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481943</link>
-<guid isPermaLink="false">4d4y-tid-3481943</guid>
-<pubDate>Tue, 22 Dec 2026 05:00:00 +0000</pubDate>
-<dc:creator>cyberkiller</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481943</comments>
-<description><![CDATA[<p>老板要求离线运行，需求就是这么简单。<br/>
-现在大概要多少钱？双5090+256GB RAM大概要多少钱，CPU重要吗？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481943">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>这是什么情况？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481941</link>
-<guid isPermaLink="false">4d4y-tid-3481941</guid>
-<pubDate>Tue, 22 Dec 2026 04:45:00 +0000</pubDate>
-<dc:creator>yipsilon</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481941</comments>
-<description><![CDATA[<p>提示用 Gemini 操作的，不知道是 workbuddy 还是 deepseek 的原因...</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481941">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>成都天府区市民捡到开元通宝，网上分享。公安局:请主动上交</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481939</link>
-<guid isPermaLink="false">4d4y-tid-3481939</guid>
-<pubDate>Tue, 22 Dec 2026 04:34:00 +0000</pubDate>
-<dc:creator>yourpanic</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481939</comments>
-<description><![CDATA[<p>下载<br/>
-(468.53 KB)<br/>
-2026-12-22 12:33<br/>
-下载<br/>
-(244.02 KB)<br/>
-2026-12-22 12:33<br/>
-下载<br/>
-(1.09 MB)<br/>
-2026-12-22 12:33<br/>
-下载<br/>
-(119.45 KB)<br/>
-2026-12-22 12:34<br/>
-下载<br/>
-(49.8 KB)<br/>
-2026-12-22 12:34<br/>
-12月21日，四川天府新区文创会展局（文物局）、成都市公安局天府新区分局发布公告：<br/>
-近日，位于天府新区华阳街道的锦江防洪能力提升工程（江安河汇口至牧华路大桥段）在疏浚作业期间，局部河段水位下降、河滩裸露，有市民下河捞鱼时意外发现刻有“开元通宝”字样的古钱币，并在网络上分享，引起了大家的关注。四川天府新区文创会展局（文物局）会同公安分局等相关单位即刻赶赴现场，对该区域进行管控，并向市文物主管部门报告。经组织专家鉴定，该古钱币为唐代铜钱，属于一般文物。<br/>
-根据《中华人民共和国文物保护法》第五条、第四十六条规定，境内地下、内水和领海中遗存的一切文物属于国家所有，任何单位或者个人不得哄抢、私分、藏匿，发现文物或者疑似文物的，应当报告、上交。为更好地保护历史遗存，防止文物流失，请已捡拾文物的市民于2026年12月31 日前主动上交，我们将逐枚登记、发放荣誉证书。若未能在上述期限内上交，文物执法部门将会同公安机关依法追究其法律责任。<br/>
-据封面新闻报道，近日，有市民称在成都二江寺古桥下的河道内挖到铜钱，引发关注。12月20日，记者从华阳街道及有关部门获悉，目前现场已采取管控措施。<br/>
-华阳街道工作人员介绍说，街道接到线索后第一时间赶赴现场，会同四川天府新区农业农村局（水务局）、文创会展局、公安分局及天投集团开展核查处理，对在河道内捞鱼、在浅滩捡拾杂物的市民进行劝离。<br/>
-目前，相关部门已在现场设置安全警戒标识、拉设警戒线，并安排工作人员定点值守，严禁无关人员擅入施工区域及河道，严防发生安全事故。工作人员表示，涉事区域为河道清淤施工现场，施工主要是为提升锦江防洪能力。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481939">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
