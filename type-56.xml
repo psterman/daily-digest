@@ -3,11 +3,69 @@
 <title>每日精选 · Discovery</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=56</link>
 <description>Discovery 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Tue, 22 Dec 2026 18:28:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 00:33:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-56.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482048</link>
+<guid isPermaLink="false">4d4y-tid-3482048</guid>
+<pubDate>Wed, 23 Dec 2026 00:33:00 +0000</pubDate>
+<dc:creator>老兵-猫族</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482048</comments>
+<description><![CDATA[<p>月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配<br/>
+月之暗面 Kimi 公众号发文宣布正式推出 Kimi 3.2 Flash，这也是月之暗面的首个 Flash 模型，旨在实现速度、成本和性能三者之间更好的平衡。<br/>
+Kimi K3.2 Flash 拥有 100 万 tokens 上下文，原生支持图片和视频输入。基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过，在 Kimi 模型家族中，K3.1 Pro 在更难的任务上仍然更强。与其他前沿模型相比，K3.2 Flash 的能力也有明显差距。<br/>
+Kimi K3.2 Flash 将陆续上线最新版 Kimi Work、Kimi Code、<br/>
+Kimi.com<br/>
+和 Kimi App，预计 24 小时内可以覆盖全量用户，未来几周内上线 API 并开放模型权重。<br/>
+Kimi K3.2 Flash 在华为昇腾 950DT、平头哥真武 890 等国产芯片上进行了优化适配，可以充分发挥国产芯片的算力进行无损的高效推理工作。<br/>
+Kimi K3.2 Flash 将通过 Kimi API 开放，价格为每百万 token 输入 2 元，输出 8 元，命中缓存的输入 0.04 元，仅为输入价格的 2%。<br/>
+Kimi K3.2 Flash 适合文档处理、信息抽取和内容分类等高频任务，也适合实时助手、浏览器操作等对延迟敏感的应用。其还能配合 K3.1 Pro 充当子 Agent，并行处理代码库探索、测试和验证等任务。<br/>
+月之暗面披露，在日常使用和测试中发现了 K3.2 Flash 的几个局限：<br/>
+过度解释。K3.2 Flash 可能倾向于过度解释。有时你只需要一句话，它会给出一大段回答，俗称雷霆大回复。在提示词中明确期望的长度或格式，可以让回答更简洁。<br/>
+过度思考。在 Max 推理档位下，K3.2 Flash 容易过度思考。建议日常使用选择 Low 或 High，最具挑战性的任务再使用 Max。Max 是通过推理时扩展探索小模型能力上限的一次早期尝试，推理长度与峰值性能之间的平衡仍在改进中。<br/>
+超出任务范围。K3.2 Flash 偶尔会探索任务范围之外的文件或目录。建议在提示词或<br/>
+AGENTS.md<br/>
+中明确边界，并配合沙箱、目录权限或审批控制。<br/>
+来自IT之家</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482048">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>中期来看，AI 的发展对于女性就业更加不友好</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482047</link>
+<guid isPermaLink="false">4d4y-tid-3482047</guid>
+<pubDate>Wed, 23 Dec 2026 00:18:00 +0000</pubDate>
+<dc:creator>别想太多</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482047</comments>
+<description><![CDATA[<p>肯定是对于所有人都不友好<br/>
+但是对于 AI 更容易替代的岗位，女性占比更高，例如一些文员，客服，翻译，校对，培训之类的<br/>
+?<br/>
+Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482047">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>房屋火灾险？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482045</link>
+<guid isPermaLink="false">4d4y-tid-3482045</guid>
+<pubDate>Wed, 23 Dec 2026 00:13:00 +0000</pubDate>
+<dc:creator>irbesartan</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482045</comments>
+<description><![CDATA[<p>rt，坐标南京，昨天隔壁小区大火，估计整栋楼都报废了，突然想起这种火灾有保险吗？是跟汽车交强险一样强制购买还是跟商业险一样按需购买？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482045">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>年底了，聊聊大家是什么时候怎么样赚到1000万的</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482043</link>
+<guid isPermaLink="false">4d4y-tid-3482043</guid>
+<pubDate>Tue, 22 Dec 2026 23:53:00 +0000</pubDate>
+<dc:creator>胡大锤</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482043</comments>
+<description><![CDATA[<p>给大家传授点经验，我搬个板凳学习学习</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482043">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>AI出来后，考古研究应该容易很多了吧？</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3482041</link>
@@ -1204,37 +1262,5 @@ https://www.znds.com/forum.php?mod=viewthread&amp;<br/>
 <description><![CDATA[<p>户外冷而且下雨，大家怎么带娃亲子运动，而且娃觉得有趣且愿意坚持的？<br/>
 抛砖引玉：switch的健身环，其他好像得付费室内运动场馆了<br/>
 论坛助手</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481590">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>200 上行宽带怎么聚合起来提供 400 上行的体验</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481579</link>
-<guid isPermaLink="false">4d4y-tid-3481579</guid>
-<pubDate>Sun, 20 Dec 2026 01:32:00 +0000</pubDate>
-<dc:creator>maxwell.tang</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481579</comments>
-<description><![CDATA[<p>求教求教都是同一个运营商，我自己用</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481579">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>感觉今年低温来的有点早，取暖方式好像没人管了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481576</link>
-<guid isPermaLink="false">4d4y-tid-3481576</guid>
-<pubDate>Sun, 20 Dec 2026 01:15:00 +0000</pubDate>
-<dc:creator>space123</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481576</comments>
-<description><![CDATA[<p>去年前年三九还在下雨，今年还没进数九白天最高气温都零下了，这个冬天中后期估计不好过<br/>
-论坛助手</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481576">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>哪个现有开源的PDF支持页面拆分和合并以及一面多页打印？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3481571</link>
-<guid isPermaLink="false">4d4y-tid-3481571</guid>
-<pubDate>Sun, 20 Dec 2026 00:32:00 +0000</pubDate>
-<dc:creator>eternaltm</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3481571</comments>
-<description><![CDATA[<p>论坛推荐的下载了，看了一下只是阅读，找不到打印的地方<br/>
-目前用Acrobat，觉得我只用这几个功能，没有必要安装一两个G的程序在电脑上。。。。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481571">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
