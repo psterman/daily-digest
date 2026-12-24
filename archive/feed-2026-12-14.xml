@@ -1466,9 +1466,7 @@ Re:Source<br/>
 <dc:creator>6633563</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3480673</comments>
-<description><![CDATA[<p>大环境太差了，家里有老本的日子过得也挺干吧。<br/>
-要是没老本可以吃更惨啊。<br/>
-我好多年没接顺风车了。现在上下班又开始接了。 混个停车费 香烟钱</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480673">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>消费降级今年很厉害</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480673">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>各位觉得chatgpt 6.3有那么牛吗？</title>
@@ -1478,8 +1476,7 @@ Re:Source<br/>
 <dc:creator>橡筋</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3480672</comments>
-<description><![CDATA[<p>看网上很多人使用的情景确实很厉害，昨晚上试用了一些我自己的工作场景，感觉对我日常工作区别不大。各位感觉如何呢？<br/>
-论坛助手</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480672">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>各位觉得chatgpt 6.3有那么牛吗？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480672">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>给oppo手表点赞</title>
@@ -1489,18 +1486,7 @@ Re:Source<br/>
 <dc:creator>bigbeetle</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3480671</comments>
-<description><![CDATA[<p>同事买了块oppo x3。<br/>
-下载<br/>
-(3.35 MB)<br/>
-2026-12-14 08:43<br/>
-我不是特别喜欢它的外观，但是它有一个设计打动了我。看到表带上那两道银色饰条了吗？其实没那么简单，它并不是单纯的装饰，而且还是表带的转轴：<br/>
-下载<br/>
-(1.78 MB)<br/>
-2026-12-14 08:46<br/>
-通过增加这两个转轴，橡胶表带也可以很贴合手腕，*增加了舒适性，让佩戴更无感。小小的设计让手表更好看，佩戴舒适度更强，不得不为oppo点赞。<br/>
-对了，国补后才1700多，比小米watch6便宜一大截，性价比很高。<br/>
-Re:Source<br/>
-· Xiaomi 18 Pro</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480671">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>给oppo手表点赞</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480671">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>昨天刷到一个视频，讲一个小伙。</title>
@@ -1510,9 +1496,7 @@ Re:Source<br/>
 <dc:creator>当当当</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3480670</comments>
-<description><![CDATA[<p>这个小伙是开游戏代练公司的，安徽安庆人。因家境困难大一辍学，后来做游戏代练陪玩，再后来开了公司，这行业还真赚钱！<br/>
-还真有人花这个钱，一小时几百元，找游戏陪练陪玩。<br/>
-这个生意是以前没有了解过的。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480670">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>昨天刷到一个视频，讲一个小伙。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480670">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>求助，普通打印机实现手机无线打印功能</title>
@@ -1522,18 +1506,7 @@ Re:Source<br/>
 <dc:creator>5zdong</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3480669</comments>
-<description><![CDATA[<p>一、基本情况<br/>
-打印机是hp的M154a，只有USB接口，原来一直连在windows7台式机上使用，电脑是通过wifi连接的主路由器；<br/>
-手机是华为的，鸿蒙系统7.0.0.111 SP12；<br/>
-有一台斐讯N1，刷了iStore OS；<br/>
-二、目前情况<br/>
-周末指挥wordbuddy给N1部署了docker的cups打印服务，并且让n1设置为通过无线连接了主路由器，现在电脑已通过“http://n1地址:631/printers/m154a”添加了该打印机，并正常打印。<br/>
-但是，华为手机始终无法找到该打印机。手机设置里搜不到任何与“打印”相关的设置项；安装了mopira pinrt的app，也是搜不到打印机。也问了workbuddy，提供的一些建议都没有用。<br/>
-换了另外一台小米手机，可以正常搜到打印机，也能无线打印。<br/>
-三、问题求助<br/>
-1、如何才能让这台鸿蒙7.0系统的华为手机找到这台打印机？<br/>
-2、是这种方案有问题吗？还有其他的靠谱方法可以让这台手机实现无线打印功能吗？<br/>
-请各位大佬不吝赐教</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480669">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>求助，普通打印机实现手机无线打印功能</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480669">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>早上停好车，坐车里玩手机的时候车被开门杀了</title>
@@ -1543,10 +1516,7 @@ Re:Source<br/>
 <dc:creator>deboy001</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3480668</comments>
-<description><![CDATA[<p>感觉到碰的一声，我就下车查看，但是我车上确实找不到被碰的点。就没有立即找那个车主。<br/>
-是不是白车被碰了就是不明显啊。<br/>
-后来我又仔细找了一遍，才找到他的后车门拐角的地方蹭到了两处白漆，应该就是我车上的。<br/>
-这类事情已经发生两次了，上次在菜场也是被人开门碰了，声音还挺大的，下车也是没找到被碰的位置。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480668">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>早上停好车，坐车里玩手机的时候车被开门杀了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480668">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>7000米空中刷D版 速度也还行</title>
@@ -1556,14 +1526,7 @@ Re:Source<br/>
 <dc:creator>alfawei</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3480666</comments>
-<description><![CDATA[<p>比移动电信网络下还流畅一些呢<br/>
-下载<br/>
-(83.76 KB)<br/>
-2026-12-14 07:53<br/>
-下载<br/>
-(50.18 KB)<br/>
-2026-12-14 07:53<br/>
-随便看看</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480666">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>7000米空中刷D版 速度也还行</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480666">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>一大早刷D版的没有几个吧</title>
@@ -1573,11 +1536,7 @@ Re:Source<br/>
 <dc:creator>alfawei</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3480665</comments>
-<description><![CDATA[<p>早上好啊！<br/>
-下载<br/>
-(237.54 KB)<br/>
-2026-12-14 06:05<br/>
-随便看看</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480665">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>一大早刷D版的没有几个吧</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480665">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>现在三大运营商的正规线下渠道基本上39起了</title>
@@ -1587,7 +1546,7 @@ Re:Source<br/>
 <dc:creator>我本将心向明月</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3480664</comments>
-<description><![CDATA[<p>线下最低套餐39，资费悄悄涨上来了。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480664">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>现在三大运营商的正规线下渠道基本上39起了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480664">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>一年又要过完了，又到回顾干了些啥的时候了</title>
