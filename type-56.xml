@@ -3,11 +3,23 @@
 <title>每日精选 · Discovery</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=56</link>
 <description>Discovery 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Fri, 25 Dec 2026 14:44:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:14:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-56.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>国际版 Workbudy，限时免费使用 kimi-3.2flash</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482478</link>
+<guid isPermaLink="false">4d4y-tid-3482478</guid>
+<pubDate>Fri, 25 Dec 2026 15:14:00 +0000</pubDate>
+<dc:creator>我今年22岁</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482478</comments>
+<description><![CDATA[<p>刚处理一个需求时，发现的<br/>
+预计持续 3 天或者一周？不确定<br/>
+Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482478">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>漫威宇宙与DC宇宙</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3482475</link>
@@ -1202,58 +1214,5 @@ Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482047">
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3482043</comments>
 <description><![CDATA[<p>给大家传授点经验，我搬个板凳学习学习</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482043">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>AI出来后，考古研究应该容易很多了吧？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482041</link>
-<guid isPermaLink="false">4d4y-tid-3482041</guid>
-<pubDate>Tue, 22 Dec 2026 18:28:00 +0000</pubDate>
-<dc:creator>屋大维</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482041</comments>
-<description><![CDATA[<p>刚刚看到有人用GPT Astra 6.3看iphone摄像头拍的黑胶唱片轨迹，直接把音乐放出来了。<br/>
-突然能想起来之前有大学生用deep learning破解了已经被高温焦化的经卷的内容（x光扫描）。<br/>
-当时惊为天人，现在想来平庸的人也能做到了。。。不用懂一点点的deep learning<br/>
-按理说，考古、证伪、证据线连接都应该非常容易了，人类要做的就是根据AI的指导去挖掘。。。<br/>
-下载<br/>
-(150.39 KB)<br/>
-2026-12-23 02:28</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482041">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>ai时代，可以用win掌机玩Switch的塞尔达荒野之息了吗？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482040</link>
-<guid isPermaLink="false">4d4y-tid-3482040</guid>
-<pubDate>Tue, 22 Dec 2026 17:58:00 +0000</pubDate>
-<dc:creator>lcsoton</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482040</comments>
-<description><![CDATA[<p>如题所示，需要什么模拟器</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482040">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>我和AI玩游戏：《谁是卧底》震撼发布</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482031</link>
-<guid isPermaLink="false">4d4y-tid-3482031</guid>
-<pubDate>Tue, 22 Dec 2026 15:15:00 +0000</pubDate>
-<dc:creator>屋大维</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482031</comments>
-<description><![CDATA[<p>Lo-PDA 平台<br/>
-正式开放 AI 接口给商店应用了。以后商店里的小程序可以调用 AI：做游戏的 NPC、陪你练口语的人、出题判题的老师，都行。第一个用上的是《谁是卧底》。<br/>
-玩法就是大家熟悉的那套：六个人，一两个卧底拿到一个挨着的词，比如火锅和麻辣烫。每轮一人一句描述，讨论一轮，再投票。你坐一个位子，另外五个是 AI，每个抽一张性格卡，有话痨、老实人、侦探、嘴硬、戏精、冷笑话之类的。也可以不下场，看六个 AI 自己打，这时候每个人的心里话都看得到：怀疑谁、怀疑几分、猜对面那个词是什么。<br/>
-几个我自己玩着觉得有意思的地方：<br/>
-加了个裁判 AI，专门审人类玩家，直接说词、谐音、翻成英文都会被打回去。AI 一般挺守规矩，钻空子的主要是人。<br/>
-打完一局，每个 AI 会回头复盘，说一句被谁骗了、哪一票投错了。<br/>
-精彩的局可以导出，再载入一句句重放。<br/>
-说点俗的：这游戏最好玩的其实是看哪家模型更聪明。平民用一条线路、卧底用另一条，比如 DeepSeek 当平民、Kimi 当卧底，让它们对着打，谁能装、谁会抓，几局下来高下立判。「模型战绩」会记下每家当卧底赢了几局、当平民投中卧底几次。当然一局运气成分大，打个二十局再下结论比较公道。<br/>
-看模型的心理活动也很上头。我打的一局，词是马蜂和蜜蜂，两个卧底都以为自己是多数派，反倒有两个平民认定自己是卧底。其中一个平民嘴上说「老唐线索确实怪，我也投他」，心里想的是「必须投 6 保命，假装合群」，结果把自己队友老唐送走了。另一个平民想了半天，得出结论「我是马蜂，我是奇数。现在要伪装。」<br/>
-这个「奇数」也是开发时的笑话：提示词里本来管卧底叫 odd one，有的模型用中文想事情时把 odd 理解成了「奇数」，一桌人在那琢磨谁是奇数。后来改叫 undercover 才好了。<br/>
-AI接入(BYOK)<br/>
-AI 用的是你自己的 key：在 设置 → AI 线路 接一条，DeepSeek、Kimi、通义千问、硅基流动、OpenRouter、Anthropic 都可以。额度花的是你自己的，设置里能看到每个 app 用了多少，也能给它定上限。key 只发给对应的那一家，app 自己拿不到。没有 key 也能先看一局写好的录像，不花钱。<br/>
-做完这个app，真正想说的是这个：<br/>
-现在谁都可以手搓自己的 harness，做 AI 原生的小应用<br/>
-。规则、回合、校验都写在你自己的代码里，模型只负责出主意，出的主意不合规就打回去重来，还不行就用你写的规则兜底。谁是卧底就是这么搭起来的，整个 app 也就一个 HTML 文件。平台的 AI 接口、harness 小工具和两个最小例子都开源在仓库里（MIT），想做狼人杀、剧本杀、AI 店小二的，可以照着改。<br/>
-试玩：<br/>
-https://nowheremanx.github.io/lopda/runtime/?app=odd-word<br/>
-（掌机里…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482031">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>

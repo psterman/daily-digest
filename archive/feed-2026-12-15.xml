@@ -16,26 +16,7 @@
 <dc:creator>kavenshi</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3480945</comments>
-<description><![CDATA[<p>有人把本地 AI 推理玩到了裸机级别，不用操作系统、不用 CUDA，一根 U 盘就能让 RTX 3090 跑起通义千问！<br/>
-整个启动程序只有 704KB，使用汇编语言编写，直接通过主板 UEFI 启动。<br/>
-从 U 盘加载体积为 5.3GB 的 Qwen3.5-9B（Q4_K_M），绕过传统显卡驱动和 CUDA，直接调用 RTX 3090 进行推理。<br/>
-作者公布的测试成绩：<br/>
-・上下文长度：64K<br/>
-・生成速度：105.4 tok/s<br/>
-・无需 Windows 或 Linux<br/>
-・无需虚拟机、QEMU 或 Proxmox<br/>
-一台电脑、一张显卡、一根 U 盘，开机就能跟 AI 聊天。<br/>
-这个开源项目叫 llm.asm，目前在 GitHub 已突破 8K Star。<br/>
-更离谱的是，同一张 RTX 3090 裸机运行 Qwen4-35B-A3B，作者还测出了下面这组数据：<br/>
-→ 64K 上下文<br/>
-→ 显存占用仅 22GB<br/>
-→ 解码速度 145～150 tok/s<br/>
-→ 峰值速度 153.5 tok/s<br/>
-当然，目前这些成绩均来自作者自测，尚未得到第三方真机复现，而且项目主要针对 RTX 30 系显卡，折腾门槛并不低。<br/>
-但真正牛逼的地方，是它直接砍掉了操作系统、传统驱动、CUDA 和常规推理框架这一整套软件栈。<br/>
-插上 U 盘，开机直接进入 AI 聊天界面，这不就是一台纯粹的离线 AI 机器吗？<br/>
-MIT 协议开源，免费折腾。<br/>
-https://github.com/alesha-pro/llm.asm</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480945">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>一根 U 盘就能让 RTX 3090 跑起通义千问</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480945">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>年底了，想兑换5w美元存定期，有推荐的吗？</title>
@@ -45,7 +26,7 @@ https://github.com/alesha-pro/llm.asm</p><p><a href="https://www.4d4y.com/forum/
 <dc:creator>l32606</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3480938</comments>
-<description><![CDATA[<p>今年没换汇，人民币看着还算比较高，想存点美元，求推荐</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480938">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>年底了，想兑换5w美元存定期，有推荐的吗？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3480938">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>该说不说，刘浩存的颜还是很能打的</title>
