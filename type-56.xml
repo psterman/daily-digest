@@ -3,11 +3,65 @@
 <title>每日精选 · Discovery</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=56</link>
 <description>Discovery 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Fri, 25 Dec 2026 15:14:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 20:46:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-56.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Docker版Home Assistant安装</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482485</link>
+<guid isPermaLink="false">4d4y-tid-3482485</guid>
+<pubDate>Fri, 25 Dec 2026 20:46:00 +0000</pubDate>
+<dc:creator>georgelois18</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482485</comments>
+<description><![CDATA[<p>踩了EMMC的坑，重新安装了docker版<br/>
+在用的T1电视盒子安装Home assistant用了3年之后，出现了EMMC寿命告警，本想买个其他盒子顶上，但为了后面一定会出现的迁移，还是跺脚用了x86和容器再安装了一遍。  教训：不要相信emmc的寿命，x86+ssd保平安; 塞墙里面的控制器无法匹配，幸好我还有个物理开关<br/>
+环境<br/>
+硬件<br/>
+Intel N3150  8W功率<br/>
+SSD SATA 500G<br/>
+双网卡<br/>
+USB Zigbee Dongle一个<br/>
+涂鸦zigbee 门磁，漏水探测若干<br/>
+软件<br/>
+Ubuntu LTS 26.04 X86-64<br/>
+Docker+compose最新版<br/>
+HomeAssistant镜像<br/>
+Portainer镜像<br/>
+1 双网卡角色分配-可选<br/>
+enp1s0 连家庭网  192.168.42.2/24<br/>
+enp2s0 连IOT子网  192.168.41.3/24 用于Docker监听<br/>
+2 安装docker---如果你之前没有安装docker的话，否则跳过<br/>
+sudo apt-get -y remove docker docker-engine docker.io containerd runc<br/>
+sudo apt-get -y update<br/>
+sudo apt-get -y install ca-certificates curl gnupg lsb-release<br/>
+curl -fsSL<br/>
+https://download.docker.com/linux/ubuntu/gpg<br/>
+| sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg<br/>
+sudo apt install docker-ce docker-ce-cli containerd.io docker-compose-plugin<br/>
+3 普通用户运行docker命令<br/>
+sudo usermod -aG docker $USER<br/>
+sudo newgrp docker<br/>
+docker compose --version<br/>
+4 安装运行portaniner<br/>
+mkdir ~/bin<br/>
+cd !$<br/>
+sudo mkdir -p /data/portainer<br/>
+nano docker-compose.yaml  #其内容为<br/>
+services:<br/>
+portainer:<br/>
+container_name: portainer<br/>
+image: portainer/portainer-ce<br/>
+restart: always<br/>
+network_mode: host<br/>
+environment:<br/>
+- TZ: Asia/Hong_Kong<br/>
+- BIND_ADDRESS=192.168.41.3<br/>
+volumes:<br/>
+- /var/run/docker.sock:/var/run/…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482485">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>国际版 Workbudy，限时免费使用 kimi-3.2flash</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3482478</link>
@@ -1181,38 +1235,5 @@ Kimi K3.2 Flash 适合文档处理、信息抽取和内容分类等高频任务�
 AGENTS.md<br/>
 中明确边界，并配合沙箱、目录权限或审批控制。<br/>
 来自IT之家</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482048">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>中期来看，AI 的发展对于女性就业更加不友好</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482047</link>
-<guid isPermaLink="false">4d4y-tid-3482047</guid>
-<pubDate>Wed, 23 Dec 2026 00:18:00 +0000</pubDate>
-<dc:creator>别想太多</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482047</comments>
-<description><![CDATA[<p>肯定是对于所有人都不友好<br/>
-但是对于 AI 更容易替代的岗位，女性占比更高，例如一些文员，客服，翻译，校对，培训之类的<br/>
-?<br/>
-Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482047">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>房屋火灾险？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482045</link>
-<guid isPermaLink="false">4d4y-tid-3482045</guid>
-<pubDate>Wed, 23 Dec 2026 00:13:00 +0000</pubDate>
-<dc:creator>irbesartan</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482045</comments>
-<description><![CDATA[<p>rt，坐标南京，昨天隔壁小区大火，估计整栋楼都报废了，突然想起这种火灾有保险吗？是跟汽车交强险一样强制购买还是跟商业险一样按需购买？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482045">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>年底了，聊聊大家是什么时候怎么样赚到1000万的</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482043</link>
-<guid isPermaLink="false">4d4y-tid-3482043</guid>
-<pubDate>Tue, 22 Dec 2026 23:53:00 +0000</pubDate>
-<dc:creator>胡大锤</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482043</comments>
-<description><![CDATA[<p>给大家传授点经验，我搬个板凳学习学习</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482043">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
