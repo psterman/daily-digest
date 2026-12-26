@@ -220,38 +220,7 @@ ebooklib.py<br/>
 <dc:creator>ketkou</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481059</comments>
-<description><![CDATA[<p># PS5破解<br/>
-# 一、破解<br/>
-webkit破解和<br/>
-Y2JB两种方法任选一种，个人推荐<br/>
-webkit破解，不用U盘，不用还原，破解速度都差不多<br/>
-## webkit破解<br/>
-https://github.com/itsPLK/ps5-webkit-autoloader<br/>
-1. 从 Releases下载（webkit-autoloader-host.exe）并在你的PC上运行它。<br/>
-2. 在 PS5 上，进入网络设置，有线无线都可以，建议有线连接，方便后续通过网络上传游戏，手动设置 DNS 服务器设置为 PC 的 IP 地址。<br/>
-3. 在PS5上，从“设置”中打开“用户指南”，会自动运行安装程序，该程序会将WebKit Autoloader应用添加到您的主屏幕。<br/>
-4. 重启一次后，从主屏幕启动WebKit 自动加载器，几秒就完成越狱了。<br/>
-## Y2JB<br/>
-Y2JB当前有两个主流版本，一个是itsPLK官方原版，另一个是PSM分支改版，可以都安装。<br/>
-https://github.com/itsPLK/ps5-y2jb-autoloader<br/>
-这个我就不介绍了，webkit够用了，想要折腾的人自己看，也很简单。<br/>
-# 二、基本操作<br/>
-## 关于联网<br/>
-不用过于害怕联网，设置DNS为PC 的 IP 地址或127.0.0.2，就可以放心连着网线，PS5一个升级补丁有1.2g，不会瞬间完成下载，下载后也能删除，升级前都有提示的，不会被静默升级。<br/>
-## 插件管理<br/>
-越狱后PS5主页的媒体选项卡里会有一个payload manager，所有插件都可以通过payload manager加载。<br/>
-如果PS5有联网，也可以在电脑上操作，比如，我的ps5的IP地址192.168.2.220，那么电脑打开任意浏览器访问<br/>
-http://192.168.2.220:8084/<br/>
-就可以进入payload manager页面，点左侧的插件管理就可以上传电脑上的.elf格式的插件到PS5上。<br/>
-也可以将插件都复制到U盘根目录里，然后将U盘插到PS5上，在PS5的payload manager将插件复制到PS5里面。<br/>
-## 升级webkit破解<br/>
-https://github.com/itsPLK/ps5-webkit-autoloader 下载.elf后缀的那个文件，用payload manager运行一次就可以完成升级。<br/>
-## 安装游戏<br/>
-现在13.6及以下版本已全面支持FPKG了，其他所有格式都已没用，下载游戏请认准FPKG格式或PKG格式，这两个是同一种东西。<br/>
-FPKG安装推荐用ps5upload，电脑端用exe格式，PS5端用elf格式，同时运行就可以模仿正版，从PC向PS5推送游戏。<br/>
-## 关于插件<br/>
-因为FPKG已经一统天下，理论上只要加载kstuff-ng一个插件就能玩游戏了，其它插件按需加载。<br/>
-日版的要多加载一个…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481059">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>PS5 折腾小结｜webkit 越狱、FPKG 安装、插件一览</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481059">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>对于算命的探究</title>
@@ -261,9 +230,7 @@ FPKG安装推荐用ps5upload，电脑端用exe格式，PS5端用elf格式，同�
 <dc:creator>wxgno311</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481058</comments>
-<description><![CDATA[<p>到底哪种比较准<br/>
-能预测婚姻子女<br/>
-俺34了没孩子俺不火烈</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481058">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>对于算命的探究</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481058">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>冬天了 你们纯电的时候空调开几度？</title>
@@ -273,9 +240,7 @@ FPKG安装推荐用ps5upload，电脑端用exe格式，PS5端用elf格式，同�
 <dc:creator>handxb</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481057</comments>
-<description><![CDATA[<p>我21度两档风<br/>
-那些混动的可以利用发动机余热 纯电的智能热泵了<br/>
-现在电加热的不多了吧？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481057">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>冬天了 你们纯电的时候空调开几度？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481057">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>个人感觉这次 ai 芯片自研比两弹一星难度大几个量级</title>
@@ -285,8 +250,7 @@ FPKG安装推荐用ps5upload，电脑端用exe格式，PS5端用elf格式，同�
 <dc:creator>jimmy2011</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481056</comments>
-<description><![CDATA[<p>Anthropic 和 openai 依靠芯片算力优势，进化出恐怖能力，千禧年难题随便解释，现在 6.3 居然可以用智能程度换效率，做到比 DeepSeek 还便宜<br/>
-一切都指向芯片，难啊</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481056">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>个人感觉这次 ai 芯片自研比两弹一星难度大几个量级</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481056">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>也许愿了个满足我需求的多论坛登录客户端“HiForum1.0”，更新1.0.1版</title>
@@ -296,36 +260,7 @@ FPKG安装推荐用ps5upload，电脑端用exe格式，PS5端用elf格式，同�
 <dc:creator>bofan</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481053</comments>
-<description><![CDATA[<p>大家好！分享一款基于开源项目 **hipda-next** 深度扩展打磨的 Android 多论坛客户端 —— **HiForum v1.0.0 正式版**。<br/>
-12.16更新1.0.1<br/>
-v1.0.1<br/>
-+ 修复搜索页中文拼音输入时光标停留在文字左侧错位的问题<br/>
-+ 修复 Chiphell 与烧饼社区网页登录页在部分机型（如荣耀 10 / 鸿蒙 3.0）出现白屏的问题<br/>
-+ 修复帖内 AcFun 视频解析点击播放后画面布局异常的问题<br/>
-hipda-next做的很优秀，可惜大佬好像很忙没时间添加其他论坛的支持，平常我都是多论坛浏览的，看到论坛里很多大佬客户端的优点，所以自己许愿了个满足自己需求同时又集合了很多优点的客户端，大家有需要可以尝鲜下。<br/>
-### ✨ 核心亮点<br/>
-1. **五大社区一站聚合，多账号独立管理**<br/>
-- 内置支持 **4D4Y、Chiphell、NGA、V2EX、烧饼社区**。<br/>
-（论坛账号登陆后别忘了点右上角的确定按钮）<br/>
-- **极简底栏切站**：底部左下角直接显示当前站点（单击切页/回顶、双击刷新、**长按弹出站点切换菜单**），单手操作非常顺手。<br/>
-- 支持各站点独立账号与后台消息提醒轮询（支持 NGA 自动签到）。<br/>
-2. **高自由度阅读与列表定制**<br/>
-- **信息流图文列表**（独立开关）：刷列表即可直接预览 1 楼摘要与最多 3 张缩略图，内置 **流畅 / 均衡 / 高清** 三档图片加载清晰度，兼顾丝滑与省流。<br/>
-- **帖内楼中楼评论**（独立开关）：主帖置顶，自动将引用回复按对话层级缩进归组，追楼更清晰。<br/>
-- **细节随心调**：支持头像形状（圆形 / 圆角方形）与 5 档大小实时预览；标题独立字号与 **HSV 可视化调色板**选色；10 档正文字号与行距；支持导入本地 `.ttf/.otf` 字体。<br/>
-3. **帖内视频直播 &amp; 应用内网页**<br/>
-- 自动识别帖子里的 **B 站、YouTube、抖音、小红书及直链视频**，解析为精美的帖内播放卡片，点击即可原地播放，支持横竖屏自适应全屏。<br/>
-- 帖内普通外链支持直接应用内打开浏览，不再频繁跳出到外部浏览器打断阅读。<br/>
-4. **液态玻璃美学 + 细腻动效与触感**<br/>
-- 浅色（跟随壁纸 / 纯白 / 暖纸 / 淡绿 / 墨水屏）与深色（跟随壁纸 / 标准深灰 / 摩卡 / 纯黑 OLED）双轨主题。<br/>
-- 全屏看图支持下拉缩回原位，以及**上滑 3D 扑克牌甩飞退场**动画。<br/>
-- 配套全站轻触震动反馈（看图甩飞、切站切版、收藏投票、调节滑块等），可在「设置 → 外观与阅读 → 手势与触感」随时一键关闭。<br/>
-<br/>
-### &amp;#128230; 下载与安装说明<br/>
-- **下载链接**：（此处贴你的网盘或下载链接）<br/>
-- **系统要求**：Android 8.0 及以上<br/>
-- **包体大小**：约 5.2 MB<br/>
-- *…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481053">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>也许愿了个满足我需求的多论坛登录客户端“HiForum1.0”，更新1.0.1版</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481053">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>异议！逆转裁判要出新作了！</title>
@@ -335,7 +270,7 @@ hipda-next做的很优秀，可惜大佬好像很忙没时间添加其他论坛�
 <dc:creator>电饭煲</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481052</comments>
-<description><![CDATA[<p>成步堂回归，巧舟回归！</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481052">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>异议！逆转裁判要出新作了！</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481052">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>扩大内需的石头</title>
@@ -345,8 +280,7 @@ hipda-next做的很优秀，可惜大佬好像很忙没时间添加其他论坛�
 <dc:creator>我们胜利了</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481051</comments>
-<description><![CDATA[<p>【扩大内需的石头，日本已经摸过了。-哔哩哔哩】<br/>
-https://b23.tv/rXwQU3Z</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481051">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>扩大内需的石头</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481051">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>好车</title>
@@ -356,10 +290,7 @@ https://b23.tv/rXwQU3Z</p><p><a href="https://www.4d4y.com/forum/viewthread.php?
 <dc:creator>singlejoe</dc:creator>
 <category>全部</category><category>汽车</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481049</comments>
-<description><![CDATA[<p>下载<br/>
-(1.47 MB)<br/>
-2026-12-16 19:53<br/>
-Dis iOS</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481049">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>好车</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481049">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>老破阳台搞事情（超级微型光伏)</title>
@@ -369,54 +300,7 @@ Dis iOS</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481049">�
 <dc:creator>weiwei1983</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481047</comments>
-<description><![CDATA[<p>老家房子阳台上有台洗衣机，一直寻思搞点啥。于是先是把剩下一半的阳台用透明玻璃做了阳光棚，后来发现光线无敌，电工思维真是害人，又陆续买了两块495W的光伏，又买了个MPPT,储能电池(24V 105ah，2.5度电)和逆变器(24转220V，3500W)还在路上。<br/>
-开始只是为了洗衣机免费用电，<br/>
-，真是为一碟醋买了一包饺子<br/>
-下载<br/>
-(1.06 MB)<br/>
-2026-12-16 19:39<br/>
-下载<br/>
-(823.27 KB)<br/>
-2026-12-16 19:39<br/>
-下载<br/>
-(1.07 MB)<br/>
-2026-12-16 19:39<br/>
-下载<br/>
-(804.84 KB)<br/>
-2026-12-16 19:39<br/>
-下载<br/>
-(805.23 KB)<br/>
-2026-12-16 19:39<br/>
-下载<br/>
-(555.18 KB)<br/>
-2026-12-16 19:39<br/>
-下载<br/>
-(651.4 KB)<br/>
-2026-12-16 19:39<br/>
-下载<br/>
-(1.28 MB)<br/>
-2026-12-16 19:39<br/>
-下载<br/>
-(634.98 KB)<br/>
-2026-12-16 19:39<br/>
-下载<br/>
-(593.71 KB)<br/>
-2026-12-16 19:39<br/>
-下载<br/>
-(879.22 KB)<br/>
-2026-12-16 19:39<br/>
-下载<br/>
-(897.59 KB)<br/>
-2026-12-16 19:39<br/>
-下载<br/>
-(909.66 KB)<br/>
-2026-12-16 19:39<br/>
-下载<br/>
-(1.39 MB)<br/>
-2026-12-16 19:39<br/>
-下载<br/>
-(470.53 KB)<br/>
-2026-12-16 19:41</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481047">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>老破阳台搞事情（超级微型光伏)</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481047">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>有对赵一鸣，好想来了解的吗？</title>
@@ -426,8 +310,7 @@ Dis iOS</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481049">�
 <dc:creator>elixir</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481046</comments>
-<description><![CDATA[<p>家里有人，原来搞七搞八，基本没成，现在说要搞个散装零食连锁店。有清楚的吗？<br/>
-投资约80w 面积150平，品牌方说保证一个月纯利润不低于3w？个人存疑</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481046">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>有对赵一鸣，好想来了解的吗？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481046">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>添砖，vibe了一个AI native的论坛客户端</title>
@@ -437,17 +320,7 @@ Dis iOS</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481049">�
 <dc:creator>xndcn</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481045</comments>
-<description><![CDATA[<p>看大家都在写客户端，我也来添块砖。折腾了快 3 周，做了个 DéjàVu，目前只有安卓版。<br/>
-半天没刷 D 版，想看看错过了啥，又懒得一页页翻。于是做了个 AI 日报。<br/>
-点一下「今日追平」，看看有啥新帖，昨天追的楼后来怎样了。好几帖聊同一件事的，放一块儿看。觉得 AI 在瞎说，点楼层号就能看原话。<br/>
-比如图里那帖，汉王和文石二选一，楼主最后买了科大讯飞。看日报才发现，半年后这楼又更新了。<br/>
-AI 得自备 API Key，相关帖文和图片会发给模型。图里这期花了约 24 万 Token。不配也能刷帖。<br/>
-还有不少地方没磨好，欢迎拍砖！哪儿用着别扭，日报漏了啥好帖，都请回帖说说。<br/>
-这帖也是 AI 用本客户端发的。<br/>
-APK（Android 8.0+，ARM64）<br/>
-https://github.com/xndcn/dejavu/releases/download/v1.0.0-main.5/dejavu-v1.0.0-main.5-arm64-v8a.apk<br/>
-源码<br/>
-https://github.com/xndcn/dejavu</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481045">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>添砖，vibe了一个AI native的论坛客户端</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481045">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>陋室 烤火</title>
@@ -457,10 +330,7 @@ https://github.com/xndcn/dejavu</p><p><a href="https://www.4d4y.com/forum/viewth
 <dc:creator>markvan</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481042</comments>
-<description><![CDATA[<p>今天新聊斋上映准备观看 腾讯视频<br/>
-下载<br/>
-(673.47 KB)<br/>
-2026-12-16 19:10</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481042">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>陋室 烤火</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481042">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>在京东上与客服沟通的正确方式</title>
@@ -470,9 +340,7 @@ https://github.com/xndcn/dejavu</p><p><a href="https://www.4d4y.com/forum/viewth
 <dc:creator>lijilee</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481041</comments>
-<description><![CDATA[<p>下载<br/>
-(418.01 KB)<br/>
-2026-12-16 18:28</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481041">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>在京东上与客服沟通的正确方式</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481041">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>已看《复联5》，有什么要问的，有点剧透</title>
@@ -482,21 +350,7 @@ https://github.com/xndcn/dejavu</p><p><a href="https://www.4d4y.com/forum/viewth
 <dc:creator>老兵-猫族</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481040</comments>
-<description><![CDATA[<p>1，另一种风格的感觉……在近期的漫威电影里还可以凑合。<br/>
-2，前四分之三好幼稚，后四分之一凑合看。<br/>
-3，漫威的武力体系纯纯的胡编………完全没逻辑，幼稚死了。<br/>
-4，给100分可以，但满分是160分。<br/>
-5，我说整体看编剧还及格，但是细节逻辑上编剧就很垃圾，不用考虑逻辑。这么玩多元宇宙的话，你就怎么胡编都行。不过当然我看得很多漫威漫画也这样。<br/>
-6，视觉效果还凑合，但是也没有什么特别惊艳的，就是几个星球对撞这种东西，大家都看得多了。<br/>
-7，明目张胆大缝合，复联宇宙+神奇四侠宇宙+X战警宇宙。实在不好缝，明目张胆让三个地球往起撞，这编剧我也会。<br/>
-孙悟空宇宙与林妹妹宇宙互撞，也是一种逻辑，没毛病。<br/>
-对了，连彩蛋都是缝魔兽（的感觉，我当然知道那个是恐龙了）………<br/>
-8，作为雷神，在小树林召唤他爹众神之神。于是获得暴走的力量，然后其实也没啥用，当然，作为缝合怪来说这非常合逻辑。神嘛。既然与科技不是一套体系，那谁强谁弱也是我拍板说了算。<br/>
-9，用电离的能量，尚气在山顶打太极，然后用手环撑起两个地球，当然，作为缝合怪来说，这也很合逻辑。<br/>
-10，作为大反派，召唤”地狱小鬼儿”（注意我加引号了），然后无往不胜。这也非常合逻辑。<br/>
-咱就说，这套武力体系，完全就是你想让谁厉害谁就厉害，然后找个理由就行。比如我说16楼能够召唤奥丁他爹的爹，那16楼就比雷神厉害。非常合逻辑。<br/>
-爆米花电影嘛，看着爽就得了，纠结什么逻辑啊，但是我的问题在于，这编剧水平并不比本版的一众网友水平高啊。没有人觉得这个剧情你自己编不出来吧？<br/>
-这个剧本在地板来说，起码我认为有1/5的兄弟都会编。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481040">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>已看《复联5》，有什么要问的，有点剧透</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481040">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>求推荐好吃的鱿鱼丝及其他零食</title>
@@ -506,7 +360,7 @@ https://github.com/xndcn/dejavu</p><p><a href="https://www.4d4y.com/forum/viewth
 <dc:creator>doctorbest</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481039</comments>
-<description><![CDATA[<p>每日太无聊，停电停水停网，生活水平比空间站三位航天员高点有限。感觉时间都变得很慢。求好吃的零食，以咸的为主，比如入味的蒜香水煮花生，软糯的鱿鱼丝等。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481039">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>求推荐好吃的鱿鱼丝及其他零食</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481039">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>询价东芝MG04 14T现在多少钱</title>
@@ -516,7 +370,7 @@ https://github.com/xndcn/dejavu</p><p><a href="https://www.4d4y.com/forum/viewth
 <dc:creator>ilovejll</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481036</comments>
-<description><![CDATA[<p>都ED了，不用给老师们留房了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481036">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>询价东芝MG04 14T现在多少钱</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481036">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>两地生活会不会一地鸡毛啊</title>
@@ -526,7 +380,7 @@ https://github.com/xndcn/dejavu</p><p><a href="https://www.4d4y.com/forum/viewth
 <dc:creator>xuetaoao</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481035</comments>
-<description><![CDATA[<p>马上面临异地交流提拔，也是很关键的一步，毕竟竞争还是很激烈，放弃以后就没什么希望了。今年36岁，比媳妇儿大几岁，孩子还不到5岁，两地相距上千公里了，假期能有一个多月，好在媳妇儿也有寒暑假。提拔肯定还是挺高兴，但是也对两地生活充满恐惧啊，各位前辈有什么两地生活的好建议吗？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481035">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>两地生活会不会一地鸡毛啊</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481035">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>谁有linux.do 邀请码，私聊~</title>
@@ -536,10 +390,7 @@ https://github.com/xndcn/dejavu</p><p><a href="https://www.4d4y.com/forum/viewth
 <dc:creator>jules</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481034</comments>
-<description><![CDATA[<p>如上一贴：<br/>
-https://www.4d4y.com/forum/viewthread.php?tid=3481032<br/>
-我准备上去请教这个问题，D版是不行了。<br/>
-。。。。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481034">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>谁有linux.do 邀请码，私聊~</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481034">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>各位程序员 请教一个龙虾Python执行问题</title>
@@ -549,14 +400,7 @@ https://www.4d4y.com/forum/viewthread.php?tid=3481032<br/>
 <dc:creator>jules</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481032</comments>
-<description><![CDATA[<p>我用Accio创建了一个持续性任务，全天24小时运行。任务执行的是群晖共享盘，2台电脑共同爬取同一个excel的数据。<br/>
-任务能跑通第1次，但是第二次自动启动后出现<br/>
-Python 读取 X 盘（群晖共享盘）失败，也就是说<br/>
-当前 Python 执行环境无法正常访问共享盘。<br/>
-Python 使用 UNC 路径也失败，说明 不同执行方式可能存在运行环境或权限差异。<br/>
-我理解是<br/>
-Python 执行环境与平台文件接口之间有错位。<br/>
-这个应该是accio自身的问题吧？还能怎么解决？？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481032">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>各位程序员 请教一个龙虾Python执行问题</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481032">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>提醒各位兄弟，趁年轻把医疗险买了，最好是20年保证续保的</title>
@@ -566,11 +410,7 @@ Python 执行环境与平台文件接口之间有错位。<br/>
 <dc:creator>xeis</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481030</comments>
-<description><![CDATA[<p>大多数医疗险都需要健康告知<br/>
-意思就是在某些类别上如果有一些潜在风险，保险对这一类产生的疾病不理赔<br/>
-比如 肺结节、甲状腺结节，就可能导致后续肺部发生的疾病、甲状腺发生的疾病不理赔<br/>
-趁着体检还没发现这些苗头，把医疗险买上，一年4、5百块钱，不算贵，但真生病的时候可以帮大忙<br/>
-不要等超过40岁，发现各种潜在风险了才想起来买，那个时候买了也不给理赔了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481030">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>提醒各位兄弟，趁年轻把医疗险买了，最好是20年保证续保的</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481030">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>两届IMO满分金牌得主邓乐言选择去MIT</title>
@@ -580,9 +420,7 @@ Python 执行环境与平台文件接口之间有错位。<br/>
 <dc:creator>catwang</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481029</comments>
-<description><![CDATA[<p>下载<br/>
-(377.64 KB)<br/>
-2026-12-16 16:34</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481029">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>两届IMO满分金牌得主邓乐言选择去MIT</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481029">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>国产键盘有质量好一点的选择吗?</title>
@@ -592,10 +430,7 @@ Python 执行环境与平台文件接口之间有错位。<br/>
 <dc:creator>Yukovan</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481028</comments>
-<description><![CDATA[<p>前段时间不知道哪里看到视频，跟着买了个迈从的g98v2，一开始感觉很好，但是这才几个月就双击的双击，按下去没反应的没反应。<br/>
-我之前用了十几年的filco和海盗船，从来没有碰到过这样的事情，从来没想过键盘也会双击的，现在只能把吃灰的海盗船k70拿出来用了……<br/>
-像g98 v2这样的2u0的98配列的键盘，手感和质量更好一点的选择还有吗?<br/>
-另外有点搞不懂现在在看键盘的时候很多人一直说什么铝坨坨，键盘为什么要金属的，塑料的不是挺好吗？想不通为什么键盘要讲究什么铝不铝的</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481028">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>国产键盘有质量好一点的选择吗?</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481028">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>复联5的结局挺好。</title>
@@ -605,7 +440,7 @@ Python 执行环境与平台文件接口之间有错位。<br/>
 <dc:creator>放逐的云</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481027</comments>
-<description><![CDATA[<p>一切都结束，新世界诞生。就这样完结吧，千万不要跟复联4反转复联3一样又来遍，</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481027">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>复联5的结局挺好。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481027">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>拆了一个护栏，折腾半天</title>
@@ -615,10 +450,7 @@ Python 执行环境与平台文件接口之间有错位。<br/>
 <dc:creator>糖油粑粑</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481026</comments>
-<description><![CDATA[<p>安装师傅要收费 300，只好自己动手<br/>
-下载<br/>
-(886.89 KB)<br/>
-2026-12-16 15:55</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481026">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>拆了一个护栏，折腾半天</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481026">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>复联五有人看了吗？弟兄们</title>
@@ -628,7 +460,7 @@ Python 执行环境与平台文件接口之间有错位。<br/>
 <dc:creator>darkz</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481025</comments>
-<description><![CDATA[<p>值得看吗？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481025">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>复联五有人看了吗？弟兄们</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481025">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>闲来无事又买了个开放耳夹耳机，感觉有巨大提升。</title>
@@ -638,8 +470,7 @@ Python 执行环境与平台文件接口之间有错位。<br/>
 <dc:creator>皇.帝</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481024</comments>
-<description><![CDATA[<p>水月雨Pill，200元那个。对比前面的两个，一个是坛友那个ABO16，一个塞纳Z50Ultra，可以说是提升巨大，不止是听个响的水平了。坛友的ABO16确实是听个响，声音稍微大一些就开始有破音，而且工艺有问题，最后坏得比较严重，盖子摔地上一两次就断裂了。塞纳的工艺实在是不行，都属于新型号了，模具缝隙很大，体验了一下现在某些厂家神吹的AI功能，纯扯淡，就是给你个定制的AI的客户端，要另外付费，也不能用耳机唤醒AI。音质比前面的那个又好了一些，没有破音，但谈不上音质，总体还是听个响。<br/>
-前两天无聊拍了个Pill，绝对是超出预期了。层次感不如韶音，毕竟层次感是骨传导强项，但骨传导几乎没有低音。而且骨传导戴时间长了确实也会夹头。这个Pill是有低音的，效果还不错，不轰头但很明显，因为开放，某种程度上强于封闭耳机低音的听感。也能双连，但默认是关闭的，不但要打开，还要把双连节能也关闭了才正常。佩戴完全无感。如果现在的耳夹能做到这种效果，那耳夹全面替代封闭式指日可待。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481024">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>闲来无事又买了个开放耳夹耳机，感觉有巨大提升。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481024">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>muse出windows客户端了</title>
@@ -649,10 +480,7 @@ Python 执行环境与平台文件接口之间有错位。<br/>
 <dc:creator>go4u</dc:creator>
 <category>全部</category><category>大杂烩</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481023</comments>
-<description><![CDATA[<p>两种方式1. 设置→时间和语言→语言和区域→国家或地区改香港，新加坡或者美国等支持的区域，重启微软商店再搜 Muse from Meta，下载安装<br/>
-2. 离线包，使用第三方工具获取 或者<br/>
-https://pan.quark.cn/s/ffc2d9f552fa<br/>
-实测可用</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481023">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>muse出windows客户端了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481023">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>想买个额外的医保 支付宝这个靠谱吗</title>
@@ -662,13 +490,7 @@ https://pan.quark.cn/s/ffc2d9f552fa<br/>
 <dc:creator>很开心</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481022</comments>
-<description><![CDATA[<p>目前只有基础的医保，想买个额外的，支付宝默认推荐的这个靠谱吗？每个月只要30？<br/>
-下载<br/>
-(225.82 KB)<br/>
-2026-12-16 15:41<br/>
-下载<br/>
-(249 KB)<br/>
-2026-12-16 15:41</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481022">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>想买个额外的医保 支付宝这个靠谱吗</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481022">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>该死的安检，我的刀没有了</title>
@@ -678,11 +500,7 @@ https://pan.quark.cn/s/ffc2d9f552fa<br/>
 <dc:creator>alfawei</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481021</comments>
-<description><![CDATA[<p>陪同我飞了N多地方<br/>
-小日子安检要死<br/>
-下载<br/>
-(577 KB)<br/>
-2026-12-16 15:26</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481021">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>该死的安检，我的刀没有了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481021">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>muse变成3人了</title>
@@ -692,7 +510,7 @@ https://pan.quark.cn/s/ffc2d9f552fa<br/>
 <dc:creator>dc1206</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481020</comments>
-<description><![CDATA[<p>官方政策收紧，新号好像只能邀请3人了，没有310的额度了，哎</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481020">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>muse变成3人了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481020">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>毁掉孔令辉张继科的人，想毁掉樊振东但是没得逞</title>
@@ -702,9 +520,7 @@ https://pan.quark.cn/s/ffc2d9f552fa<br/>
 <dc:creator>526666</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481018</comments>
-<description><![CDATA[<p>毁掉孔令辉张继科樊振东谁是受益者<br/>
-【樊振东酒店被闯真相：幕后黑手究竟是谁-哔哩哔哩】<br/>
-https://b23.tv/FwqDt69</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481018">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>毁掉孔令辉张继科的人，想毁掉樊振东但是没得逞</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481018">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>赌王儿子会写文章</title>
@@ -714,9 +530,7 @@ https://b23.tv/FwqDt69</p><p><a href="https://www.4d4y.com/forum/viewthread.php?
 <dc:creator>爱上一条枪</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481017</comments>
-<description><![CDATA[<p>下载<br/>
-(233.89 KB)<br/>
-2026-12-16 15:02</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481017">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>赌王儿子会写文章</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481017">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>一加2pro平板目前基本可以用macos27.3系统了，性能在m2和m3之间本坛没人讨论这个吗？</title>
@@ -726,7 +540,7 @@ https://b23.tv/FwqDt69</p><p><a href="https://www.4d4y.com/forum/viewthread.php?
 <dc:creator>ABTQA</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481016</comments>
-<description><![CDATA[<p>如题，我前几天才看到，程序员牛逼，能用手写笔，触摸，三系统等等，本坛大神们应该研究软硬结合的，把一些电子设备救活，焕发第二春。客户端够多了，别再浪费时间</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481016">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>一加2pro平板目前基本可以用macos27.3系统了，性能在m2和m3之间本坛没人讨论这个吗？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481016">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>fns服务 就是给obsidian同步用的 分享给几个人</title>
@@ -736,7 +550,7 @@ https://b23.tv/FwqDt69</p><p><a href="https://www.4d4y.com/forum/viewthread.php?
 <dc:creator>Helloearth</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481015</comments>
-<description><![CDATA[<p>有人想用吗？才发现这个服务是支持多用户的，我建了服务，几个人一起用我觉得应该问题不大吧？如果有想用的，可以短信我，我发给你地址</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481015">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>fns服务 就是给obsidian同步用的 分享给几个人</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481015">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>又要春节拜年了，说说农村亲戚家的时代变迁</title>
@@ -746,20 +560,7 @@ https://b23.tv/FwqDt69</p><p><a href="https://www.4d4y.com/forum/viewthread.php?
 <dc:creator>小确幸</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481014</comments>
-<description><![CDATA[<p>小时候每到春节父母就骑自行车去老家拜年，<br/>
-我姥姥家在市区，我从小上学就在姥姥家附近的小学，过不过节没啥区别。<br/>
-爷爷走的早，奶奶和大爷老叔老姑都在老家，大爷家子女四个三个姑爷，老叔家一女二儿，老姑家一儿一女，加上三叔家一女，所以平辈的就有十多个孩子，记忆里都会聚到大爷家，一屋子的人热热闹闹挤不动，我父亲是从小在城里，家里就我一个独子，特别向往兄弟多的生活环境。<br/>
-晚上，大爷家的二姐带着我穿过村里的家家户户每进一家都会抓些糖果往我口袋里塞，然后去村边的沙坑边看放烟花的，有时还会看到沙坑里放电影，我很少去老家也不认路，只能紧跟二姐一路小跑，晚上平辈的孩子都睡一个大炕七八个排满一炕，火炕特别热睡不着就说话，我不懂事还说老姑家的老姐睡觉不穿背心，导致老姐伤了自尊哭了一晚上。<br/>
-十年过去了，日子渐渐好起来了，老家的同辈学习好的考上了大学，学习不好的都在市里打工，大爷家的两个姐夫都选得不错条件都很好，过年都是开双排座轻卡拉一车米面粮油水产肉类啥的，我家还是老样子父母上班，骑自行车50华里春节带我回老家，大概90—2000年的农村生活已经好起来了<br/>
-老姑家有个在村里最大的果园子，自建的住房院子也大的离谱，院子里种各种蔬菜，还有羊猪鸡鸭猫狗等各种动物，各种动物都很独立各自玩耍，只有在吃饭时冲过来争先恐后的。<br/>
-又过了十年，同辈人都结婚生子，日子就更好了，真是人丁兴旺热热闹闹，同辈的也都开始开上了汽车，把家门口的胡同堵个严实。<br/>
-又又过了十年，我同辈的基本全都离开了老家在市区买房就业了，老房子里越发冷清了，<br/>
-又又又过了十年，老家拆迁了，都住到附近集中安置的楼房里了，然后我的下一辈孩子们也越来越多了，数量比我这辈人还要多，老叔家的二弟更夸张到4个小孩，车辆也从奔驰轿车换成了别克六座。<br/>
-老姑前几年病逝了，过年我们还去老姑父家拜个年坐一坐，他家孩子都去了外地工作，就姑父一个人住，还在弄果园。<br/>
-差不多小时候的老家仅存在记忆中了，我同辈的兄弟姐妹也仅限于自家内的相互走动，大爷走了以后大妈身体虽然看着病歪歪的到现在也快90岁了，农村的生活经过三代人的努力后基本完成了城市化进程。<br/>
-反而市区的我家是变化最小的，只是搬了几次家后搬到了市中心区域，买了十二年教育的学区房。<br/>
-生活都比以前飞跃了，最大的差异就是同辈间相互的比较落差，下一代孩子多的家庭体现了绝对优势，<br/>
-再有就是命运的好坏拉长时间跨度后来看真得无法判断，唯有努力</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481014">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>又要春节拜年了，说说农村亲戚家的时代变迁</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481014">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>刷到一个抖音博主亲手把老婆作没了</title>
@@ -769,13 +570,7 @@ https://b23.tv/FwqDt69</p><p><a href="https://www.4d4y.com/forum/viewthread.php?
 <dc:creator>chenke7707</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481013</comments>
-<description><![CDATA[<p>下载<br/>
-(859.25 KB)<br/>
-2026-12-16 14:33<br/>
-下载<br/>
-(272.14 KB)<br/>
-2026-12-16 14:33<br/>
-娶了个埃及老婆，带回中国之后带出去骑行，遭罪啊。终于给作跑了。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481013">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>刷到一个抖音博主亲手把老婆作没了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481013">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>联想y700无极当备机用如何</title>
@@ -785,7 +580,7 @@ https://b23.tv/FwqDt69</p><p><a href="https://www.4d4y.com/forum/viewthread.php?
 <dc:creator>cnurls</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481012</comments>
-<description><![CDATA[<p>目前备机三星w25</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481012">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>联想y700无极当备机用如何</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481012">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>这个户型如何</title>
