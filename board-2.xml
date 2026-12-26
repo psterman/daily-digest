@@ -3,11 +3,22 @@
 <title>每日精选 · 全部</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2</link>
 <description>全部 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Sat, 26 Dec 2026 18:24:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 21:56:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/board-2.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>后知后觉半条命Alyx手枪上居然有字</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482627</link>
+<guid isPermaLink="false">4d4y-tid-3482627</guid>
+<pubDate>Sat, 26 Dec 2026 21:56:00 +0000</pubDate>
+<dc:creator>Duncken</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482627</comments>
+<description><![CDATA[<p>刚入的Pico space pro无线串流5070，Pico互联试了各种码率分辨率没看出画质有什么区别，与USB3.2有线串流比较也没看出区别<br/>
+Alyx居然还能移植到space pro上离开PC独立玩，不过画面质量比PC差不少，即便把分辨率调成100%</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482627">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>类似【到离婚的边缘了，恳请各位的意见】</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3482626</link>
@@ -5207,17 +5218,5 @@ PVE 曝出5项严重安全漏洞：仅有控制台权限，就可能接管宿主
 只给机器人训练一个边缘侧小模型，<br/>
 关掉算力中心AI机柜的空开，再切双回路电缆。<br/>
 Claude和chatgpt想成神？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482189">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>锂电池打针修复论文已被证明造假</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482188</link>
-<guid isPermaLink="false">4d4y-tid-3482188</guid>
-<pubDate>Wed, 23 Dec 2026 19:37:00 +0000</pubDate>
-<dc:creator>stlendor</dc:creator>
-<category>全部</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482188</comments>
-<description><![CDATA[<p>这是我当时发的帖子，指出明显就是放卫星<br/>
-https://www.4d4y.com/forum/viewthread.php?tid=3357306<br/>
-前几天看到报道，论文中的数据编造的，还申请了专利，作价 1000万与上市公司永太科技合作。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482188">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
