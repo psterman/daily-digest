@@ -3,11 +3,66 @@
 <title>每日精选 · 大杂烩</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=38</link>
 <description>大杂烩 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Sun, 27 Dec 2026 15:35:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 23:20:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-38.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>X10  NOTE</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482786</link>
+<guid isPermaLink="false">4d4y-tid-3482786</guid>
+<pubDate>Sun, 27 Dec 2026 23:20:00 +0000</pubDate>
+<dc:creator>zlq125</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482786</comments>
+<description><![CDATA[<p>下载<br/>
+(639.76 KB)<br/>
+2026-12-28 07:20<br/>
+下载<br/>
+(253.04 KB)<br/>
+2026-12-28 07:20<br/>
+这玩意儿估计要扑街！虽然老头不太看参数但个人感觉做手机有点大过头了，一个手根本没法操作，这配置做主力够呛</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482786">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>【转】超50家支付机构相关账户疑遭AI攻击</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482785</link>
+<guid isPermaLink="false">4d4y-tid-3482785</guid>
+<pubDate>Sun, 27 Dec 2026 23:00:00 +0000</pubDate>
+<dc:creator>shamorry</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482785</comments>
+<description><![CDATA[<p>头几天黑客搞ERP数据勒索时我就想，明明可以直接划钱，这不，新闻来了。<br/>
+超50家支付机构相关账户疑遭AI攻击 如何筑牢银企直连资金安全？<br/>
+央广网北京12月27日消息（记者 冀文超）据财新近日报道，近期有超过50家第三方支付机构相关银企直连结算账户遭遇黑客借助AI工具攻击，个别企业被盗划资金数百万元。报道称，最近一波攻击发生在12月24日夜间。多位受访人士认为，与传统攻击相比，AI让黑客攻击变得更容易、更快，成本也更低。更值得关注的是，此次攻击的突破口在企业侧，黑客在侵入 ERP、OA 等企业核心系统后，进一步利用企业已开通的银企直连接口发起转账，最终造成资金损失。<br/>
+AI攻击规模化，支付链路风险前移<br/>
+上海屿策智库秘书长侯文杰指出，AI通常不会凭空创造新的底层漏洞，而是提高漏洞探测、利用代码改写和批量载荷生成的效率，使攻击从依赖个人经验的“手艺活”转向自动化、规模化作业。<br/>
+“AI可自动批量测绘线上资产、快速生成适配漏洞的测试载荷，还能生成高仿真社工话术、拟合正常业务报文特征，更容易绕过基于固定规则的静态防护。”天使投资人郭涛介绍，在攻击链路中，AI可能承担目标筛选、绕过策略迭代、批量试错等工作，从而压缩从发现薄弱点到资金盗划的时间窗口。与传统人工驱动的渗透攻击相比，AI辅助攻击在资产探测、载荷生成和策略迭代方面更具规模化、自动化特征，攻击技术门槛有所降低，普通威胁团伙也可能发起带有定向特征的规模化攻击。这被认为是多家第三方支付机构相关端口集中遭遇冲击的重要诱因之一。<br/>
+侯文杰认为，此次攻击更深层的变化在于攻击点位前移。“过去劫持传输报文，如今在数字签名生成之前篡改ERP业务代码，使银行收到的指令‘格式合法、签名有效’，验签环节无法识别业务真实性异常。”<br/>
+此次事件并非孤立发生。据新华社报道，法国互助信贷阿凯亚银行遭网络攻击，攻击者通过外部服务商平台进入银行系统，并利用银行自有账户向其他银行账户转账。据中新经纬报道，韩国友利银行外部合作服务申请系统遭入侵，14175条个人信息外泄，其中包括合作服务申请商和银行职员信息。<br/>
+资金损失责任如何划分？<br/>
+支付机构遭网络攻击的问题时有发生，北京京平律师事务所合伙人雷亚指出，网络攻击导致的资金损失的案件中，责任主体通常包括发起攻击的黑客、团伙；被攻击支付机构；提供银企直连端口、清算、结算通道或账户管理服务的银行；受害企业及其财务、授权、UKey、证书、密钥保管人员；接口外包商、云、安全服务商、短信或认证服务商等。<br/>
+雷亚表示，支付机构负有强制性法定义务和监管责任，通常不以“存在黑客”而当然免除合同相对方即支付机构的责任。从民事上来看，她认为受害企业可向支付机构依合同主张赔偿；也可选择侵权路径，但需证明安全保障义务违反与损失因果关系。支付机构赔付后，可向攻击者追偿、启动保险理赔、依安全服务合同向服务商追偿。<br/>
+湖北若言律师事务所律师张雅茹…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482785">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>此案与D版卖手机钱货两空案如出一辙</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482781</link>
+<guid isPermaLink="false">4d4y-tid-3482781</guid>
+<pubDate>Sun, 27 Dec 2026 20:01:00 +0000</pubDate>
+<dc:creator>JiaZhi</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482781</comments>
+<description><![CDATA[<p>但报道里提及的去年一起同类案件却峰回路转。<br/>
+https://mp.weixin.qq.com/s/Or7y9ag9fCGr36jAjOtsjA<br/>
+……江苏淮安的苏先生向澎湃新闻反映称，他于今年6月通过二手交易平台联系卖家，后在线下出售一部手机，但其后收款账户被陕西旬阳警方冻结。之后他向旬阳警方提供了其购买手机的凭证，及在平台上与买家的聊天记录等材料，以证明其手机来源合法，且不知买家系电诈分子。但经多次沟通后，11月27日，旬阳警方仍将其账户内出售手机所得的7900元划扣。<br/>
+…… 澎湃新闻此前报道，2025年6月， 上海市民陈先生通过平台把他的部分手镯、手链等黄金制品卖了83400元，但因这笔款项涉诈，陈先生的收款账户被河南省驻马店市新蔡县警方冻结，并将8万元划扣。<br/>
+此后，在警方已排除陈先生涉嫌犯罪的情况下，仍将划扣陈先生的8万元退给电诈受害人。<br/>
+陈先生尝试多种途径维权无果后申请复议。<br/>
+8月4日……驻马店市公安局审查后认为，根据《公安部关于规范办理刑事案件适用资金冻结措施的若干规定》第十六条，经甄别、核实，流入涉案账户的资金系开户人或实际控制人提供商品或服务并完成交易合法收取的市场合理对价的，或者账户内没有涉案资金流入的，应当在3日以内解除冻结。<br/>
+驻马店市公安局认为，陈先生对犯罪嫌疑人诈骗受害人张某平并不知情，其账户内的八万元是其售卖二手黄金的合法收入；陈先生不涉嫌犯罪，系善意第三人；新蔡县公安局应通过抓捕犯罪嫌疑人追回受害人张某平的损失，其划扣陈先生合法收入违反法定程序。<br/>
+陈先生表示，上述复议决定作出后不久，他便收到了被划扣的款项。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482781">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>20万级轿车，海豹08是不是无敌了？</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3482775</link>
@@ -414,16 +469,5 @@ Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482414">
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3482371</comments>
 <description><![CDATA[<p>如题<br/>
 HarmonyOS Fly~</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482371">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>俞浩的脸没那么大，还是得靠政府来救</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482349</link>
-<guid isPermaLink="false">4d4y-tid-3482349</guid>
-<pubDate>Thu, 24 Dec 2026 23:07:00 +0000</pubDate>
-<dc:creator>悠闲自发热</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482349</comments>
-<description><![CDATA[<p>https://weibo.com/1663937380/5379621327733422<br/>
-一名11月离职追觅的员工告诉财新，江苏省政府希望京东参与纾困，传言京东、苏州政府将分别出资20亿元、10亿元。京东集团总部位于北京，创始人刘强东是江苏宿迁人。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482349">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
