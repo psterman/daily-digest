@@ -3,11 +3,129 @@
 <title>每日精选 · 大杂烩</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=38</link>
 <description>大杂烩 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Mon, 28 Dec 2026 03:05:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 09:14:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-38.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>各位开发论坛客户端app的大佬们请进，论坛app急需一个功能不知道能否现实？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482894</link>
+<guid isPermaLink="false">4d4y-tid-3482894</guid>
+<pubDate>Mon, 28 Dec 2026 09:14:00 +0000</pubDate>
+<dc:creator>真治</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482894</comments>
+<description><![CDATA[<p>需要一个缓存第一次发帖的原文的功能，现在的论坛帖子是可以编辑的，一但编辑过，后来的人就看不到发帖的人原来最初说的是啥东西，这就造成后来的阅读者很大的被动，特别是交易版，很多二手贩子和卖家，把东西卖完以后就把主帖改成已售，至于原来发的啥东西都看不到，所以我个人强烈建议各位发开大佬能现实这么一个功能。<br/>
+1，对于交易版和交易帖，有这样的功能以后，就算以后交易有纠纷，也可以看到第一次发帖时的原文，这样有的买家或卖家想狡辩也可以拿出原文的证据证明；其次，也可以对一些商品的交易行情价格波动有一个历史的跟踪。<br/>
+2，对于d版的一些吵架帖、争论帖，可以同时显示他原来的帖子和修改后的的帖子的内容，比喻说，我第一次点进去的帖子的内容是a，那么这个a的缓存就一直存在本地，那么他就算改了，显示是b，也能知道他之前说的是什么。两个办法：一个就是不要立刻读取，我第一次点进去看到是什么就是什么，如果他后续再有发动，那么显示的就是第一次看到和后续再改动的内容；第二个就是有没有可能，就算我没有第一时间看到原帖的内容，点进去以后也能看到这个第一次发帖和修改以后的内容，如果他有第三、第四次修改，能也继续显示出来，最恶心的就是BS卖家卖了东西以后把主帖全删了只写个已卖。主要是为了防止纠纷，另一个也是保留证据，特别是吵架帖子，看看谁的嘴脸无耻。像昨晚某个无耻的id发的帖子，随便改一下主帖说自己是为了帮助调侃？别人上他老婆的时候他还能这样不？<br/>
+下载<br/>
+(137.38 KB)<br/>
+2026-12-28 17:14<br/>
+下载<br/>
+(192.2 KB)<br/>
+2026-12-28 17:14<br/>
+下载<br/>
+(97.75 KB)<br/>
+2026-12-28 17:14</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482894">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>[iOS] 业余做了个极简决定小工具「要不 OrMaybe」，无广告轻量化，分享一下设计思路</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482871</link>
+<guid isPermaLink="false">4d4y-tid-3482871</guid>
+<pubDate>Mon, 28 Dec 2026 06:49:00 +0000</pubDate>
+<dc:creator>sca</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482871</comments>
+<description><![CDATA[<p>下载<br/>
+(303.71 KB)<br/>
+2026-12-28 14:48<br/>
+平常用手机，最烦的就是想找个小工具解决“今天吃什么”这种小事，结果点开不是开屏广告就是满屏转盘和周订阅。最近业余用 SwiftUI 自己写了一个，刚过审上架，发上来和 D 版 的各位分享一下，也听听设计和使用上的意见。<br/>
+界面上尽量做了减法：用了暖纸米白和深莓暗底两套色系，留了一颗橙色小圆点当视觉锚点。<br/>
+介绍视频：<br/>
+https://www.bilibili.com/video/BV1vo2pzxE5Q/<br/>
+功能就两块：<br/>
+1. 懒得列选项时，直接输一句话或点内置场景，它会一次只给一个具体提议（「要不，就这个？」），不想吃就换一个，或者补一句「微辣 / 清淡点」。<br/>
+2. 已经有两三个备选时，直接丢进「从我的里挑」，纯本地随机，断网也能用。<br/>
+没有账号体系，没有打卡和推送，也没放任何广告。支持桌面小组件、快捷指令和 iPad。<br/>
+App Store 搜索「要不 · 帮我选一个」即可免费下载，链接：<br/>
+https://apps.apple.com/app/or-maybe-pick-for-me/id6837540164<br/>
+有想体验完整订阅功能（Or Maybe Max）的坛友，可以在下面留个言，我抽空私信发 1 个月免费体验码（兑换后记得去订阅里顺手关掉自动续订就行，30 天照常用）。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482871">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>杭州最最核心地段发生惨烈车祸</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482863</link>
+<guid isPermaLink="false">4d4y-tid-3482863</guid>
+<pubDate>Mon, 28 Dec 2026 06:27:00 +0000</pubDate>
+<dc:creator>征途有你</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482863</comments>
+<description><![CDATA[<p>龙翔桥！！！有多核心，知道的都知道<br/>
+一辆奥迪闯红灯，地上躺了横七竖八的好多人，七八个人是最起码的<br/>
+小红书上刷到说，近在咫尺的市一医院（杭州老牌，算比较好的）已经开启全院广播进入紧急程序<br/>
+哎，年底了，闹得哪出啊，坛友们都小心点吧<br/>
+我有把握的时候也会抢黄灯，但是龙翔桥这种人多的有时候电动车都只能慢慢挪的地方，脑子被门挤了才会去闯红灯<br/>
+有说是酒驾的，我怕是更恶劣的：报复社会<br/>
+等警方通报吧，这么大的事，一定会出的<br/>
+----------------------------------------------------------------------分割线-------------------------------------------------------------<br/>
+管理：<br/>
+通告出来了，我补上。通告在45楼<br/>
+旨在提醒坛友，年底了，注意安全。这种事，我要是不刷到，也根本想不到这种地方会发生这样的车祸！！！</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482863">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>千万别给macbook屏幕贴钢化膜</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482859</link>
+<guid isPermaLink="false">4d4y-tid-3482859</guid>
+<pubDate>Mon, 28 Dec 2026 06:12:00 +0000</pubDate>
+<dc:creator>tianqing</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482859</comments>
+<description><![CDATA[<p>今天带macbook在室内，发现屏幕反光，考虑是半年前的macbook贴了高清钢化膜，准备撕下来，发现胶水已经牢牢粘在屏幕上了，撕下来废了九牛二虎之力，差点把屏幕干坏了。[color=rgba(0, 0, 0, 0.87)]<br/>
+撕完之后，整个世界都清晰了，烦人的反光也消失了。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482859">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>味精  ，鸡精</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482845</link>
+<guid isPermaLink="false">4d4y-tid-3482845</guid>
+<pubDate>Mon, 28 Dec 2026 04:33:00 +0000</pubDate>
+<dc:creator>海伊</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482845</comments>
+<description><![CDATA[<p>前两天在外面吃面，中途来了一对中年夫妇来点单，期间听到女的要求店家他们餐食要用鸡精明确不能使用鸡精。我差点按捺不住不住告诉她鸡精的主要成分就是味精，但忍着不干涉他人的因果的原则继续埋头吃面。  从侧面看 2000年代时 资本对味精的污名化的是多么成功，不谈计量造谣说味精致癌脱发， 差点把莲花等味精企业搞倒闭了。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482845">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>我也来掺和婚姻生活贴。我觉得家庭生活也需要”吵架”。</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482846</link>
+<guid isPermaLink="false">4d4y-tid-3482846</guid>
+<pubDate>Mon, 28 Dec 2026 04:33:00 +0000</pubDate>
+<dc:creator>我心无痕</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482846</comments>
+<description><![CDATA[<p>当然我说的是合理可控的吵架，吵架的过程就是争取自己的权利和边界的过程。是在夫妻之间和老人之间独立成长，树立自己权威的过程。。没有斗争是争取不来权力的。目前只感悟到这么多，下次再继续感悟</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482846">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>联想Y700三代刷了Color OS，好用但有个问题</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482844</link>
+<guid isPermaLink="false">4d4y-tid-3482844</guid>
+<pubDate>Mon, 28 Dec 2026 04:22:00 +0000</pubDate>
+<dc:creator>truealpha</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482844</comments>
+<description><![CDATA[<p>和oppo手机无感联动的感觉很好，但就是桌面的图标和字体太小了，而且也调不大，有没有更好的ROM呢？<br/>
+下载<br/>
+(536.06 KB)<br/>
+2026-12-28 12:22</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482844">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>腾讯网盘可以注册了，它是干嘛的？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482827</link>
+<guid isPermaLink="false">4d4y-tid-3482827</guid>
+<pubDate>Mon, 28 Dec 2026 03:21:00 +0000</pubDate>
+<dc:creator>oldcheetah</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482827</comments>
+<description><![CDATA[<p>看不懂它和微云区别，不能搞成一个吗。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482827">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>陷阵之志有干净版吗</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3482823</link>
@@ -244,7 +362,7 @@ kt-1255蓝牙键盘，查了一下记录是2015年底360块tmall买的。本来�
 <guid isPermaLink="false">4d4y-tid-3482665</guid>
 <pubDate>Sun, 27 Dec 2026 03:50:00 +0000</pubDate>
 <dc:creator>浅浅和作业本</dc:creator>
-<category>全部</category><category>大杂烩</category>
+<category>全部</category><category>大杂烩</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3482665</comments>
 <description><![CDATA[<p>前段时间送奶茶，现在千问办公又送会员。正愁Token不够用，准备拿来当个备用。有没有佬试过，能不能平替WorkBuddy？<br/>
 https://qwenwork.cn/download?utm_source=rentuibang&amp;utm_content=banner6096<br/>
@@ -494,40 +612,5 @@ Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482462">
 (592.53 KB)<br/>
 2026-12-25 20:17<br/>
 iPhone 3gs ~</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482453">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>眼神清澈的大学生好奇的，讲话沟通不是应该讲的仔细，全面，详尽吗？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482447</link>
-<guid isPermaLink="false">4d4y-tid-3482447</guid>
-<pubDate>Fri, 25 Dec 2026 10:39:00 +0000</pubDate>
-<dc:creator>我心无痕</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482447</comments>
-<description><![CDATA[<p>但是有的人就很奇怪讲一句，没一句，留一句的 。烦死了。<br/>
-这种人容易当领导？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482447">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>学渣问，还有不到20天期末考试了，怎么复习?</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482424</link>
-<guid isPermaLink="false">4d4y-tid-3482424</guid>
-<pubDate>Fri, 25 Dec 2026 08:07:00 +0000</pubDate>
-<dc:creator>95879451</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482424</comments>
-<description><![CDATA[<p>现在开始刷他以前的错题，可以吗?还是多做心卷子</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482424">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>华为的职场环境那么恶劣吗</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482414</link>
-<guid isPermaLink="false">4d4y-tid-3482414</guid>
-<pubDate>Fri, 25 Dec 2026 06:22:00 +0000</pubDate>
-<dc:creator>征途有你</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482414</comments>
-<description><![CDATA[<p>刷到 许艺馨 的事情<br/>
-对一个应届生有那么大的恶意啊，还不是一二个人，至于么<br/>
-“昨天我分发瑞幸，发现大家都不要”<br/>
-这样优秀的一个女孩，本该有大好前程的<br/>
-Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482414">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
