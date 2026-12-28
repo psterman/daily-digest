@@ -3,11 +3,82 @@
 <title>每日精选 · 大杂烩</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=38</link>
 <description>大杂烩 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Sun, 27 Dec 2026 23:20:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 03:05:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-38.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>陷阵之志有干净版吗</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482823</link>
+<guid isPermaLink="false">4d4y-tid-3482823</guid>
+<pubDate>Mon, 28 Dec 2026 03:05:00 +0000</pubDate>
+<dc:creator>silverfish</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482823</comments>
+<description><![CDATA[<p>网上的版本总是报警有病毒，扔到virustotal 去查了一遍，也许不那么无辜<br/>
+有没有真正无毒的版本？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482823">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>workbuddy游戏移植</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482822</link>
+<guid isPermaLink="false">4d4y-tid-3482822</guid>
+<pubDate>Mon, 28 Dec 2026 02:56:00 +0000</pubDate>
+<dc:creator>shamorry</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482822</comments>
+<description><![CDATA[<p>大清早我很忙，也不能让大模型闲着，<br/>
+在workbuddy国内版许愿(国际版deepseek免费额度昨天刷完了，今天下午才能恢复使用)，调用deepseek v4.1，给暗黑2 1.13做一个linux移植版。<br/>
+我这台银河麒麟加海思麒麟双国产机器，各种基线版本限制太多，不能乱动，图形栈还有问题。<br/>
+一个半小时，300多积分，workbuddy搞定了暗黑2 1.13在我这台机器上的移植，打上PlugY，亲测可玩。<br/>
+目前让它继续努力，把高分辨率也实现一下。<br/>
+也许下一步就是让workbuddy自己帮我打游戏，刷装备了。<br/>
+Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482822">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>WB+Gemini邪修：WB控制电脑上用windows“手机连接”打开的手机上的Gemini手机APP</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482817</link>
+<guid isPermaLink="false">4d4y-tid-3482817</guid>
+<pubDate>Mon, 28 Dec 2026 02:43:00 +0000</pubDate>
+<dc:creator>max517</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482817</comments>
+<description><![CDATA[<p>对于超长对话，无论是网页版的Gemini还是PC客户端的Gemini，都会变得超级消耗资源，特别是内存，也上下拖动都能卡死，不过这不是这样邪修的主要原因。<br/>
+主要原因是：手机Gemini APP的队列优先级极高，在超长对话里，到后面，<br/>
+网页版的Gemini和PC客户端的Gemini都会高频率报错：我只是个AI，对于这个问题无能为力。<br/>
+手机APP不会，在<br/>
+Gemini和PC客户端疯狂点重做，或者重新发送问题，它会一直报错。但是在手机上点一下重做，立刻真的开始重做，或者直接重新提问相同的问题，立刻开始做。手机端的Gemini APP似乎拥有最高的资源排队优先级，而且手机APP里不管对话多长，上下滚动一点也不会卡。所以，在做大批量自动执行任务的时候，我找到最好的办法就是，WB控制电脑上用windows“手机连接”打开的手机上的Gemini手机APP<br/>
+当然，前提是你的手机支持从电脑上使用手机上的APP<br/>
+下载<br/>
+(278.7 KB)<br/>
+2026-12-28 10:20</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482817">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>离离原上草，野火烧不尽</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482808</link>
+<guid isPermaLink="false">4d4y-tid-3482808</guid>
+<pubDate>Mon, 28 Dec 2026 02:13:00 +0000</pubDate>
+<dc:creator>洗衣液</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482808</comments>
+<description><![CDATA[<p>D 版 er 正在经受婚姻的苦的兄弟，请进。<br/>
+下载<br/>
+(132.75 KB)<br/>
+2026-12-28 10:12</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482808">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>欧不，这是华仔？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482793</link>
+<guid isPermaLink="false">4d4y-tid-3482793</guid>
+<pubDate>Mon, 28 Dec 2026 00:23:00 +0000</pubDate>
+<dc:creator>eistein</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482793</comments>
+<description><![CDATA[<p>如题。。。<br/>
+下载<br/>
+(304.36 KB)<br/>
+2026-12-28 08:23</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482793">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>X10  NOTE</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3482786</link>
@@ -458,16 +529,5 @@ iPhone 3gs ~</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=348245
 “昨天我分发瑞幸，发现大家都不要”<br/>
 这样优秀的一个女孩，本该有大好前程的<br/>
 Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482414">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>重大消息:鸿蒙PC开放侧载</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482371</link>
-<guid isPermaLink="false">4d4y-tid-3482371</guid>
-<pubDate>Fri, 25 Dec 2026 02:05:00 +0000</pubDate>
-<dc:creator>bbcm</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482371</comments>
-<description><![CDATA[<p>如题<br/>
-HarmonyOS Fly~</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482371">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
