@@ -3,11 +3,103 @@
 <title>每日精选 · Discovery</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=56</link>
 <description>Discovery 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Mon, 28 Dec 2026 11:17:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 16:50:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-56.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>obsidian总是下载不了插件，是不是要安装什么代理软件？哪种代理软件比较良心</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482954</link>
+<guid isPermaLink="false">4d4y-tid-3482954</guid>
+<pubDate>Mon, 28 Dec 2026 16:50:00 +0000</pubDate>
+<dc:creator>lcsoton</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482954</comments>
+<description><![CDATA[<p>obsidian总是下载不了插件，是不是要安装什么代理软件？哪种代理软件比较良心</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482954">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>贵司办公电脑配置情况</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482949</link>
+<guid isPermaLink="false">4d4y-tid-3482949</guid>
+<pubDate>Mon, 28 Dec 2026 15:54:00 +0000</pubDate>
+<dc:creator>jiandanbill</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482949</comments>
+<description><![CDATA[<p>我们公司办公电脑最老是4代i3，其他6～9代（全intel全核显），内存8多/12少/16少都有，全24寸液晶，系统win7win10 ，大概9：1。<br/>
+领导啥配置不知道，不过他们也不用<br/>
+。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482949">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>Zlibrary可领取半个月会员</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482943</link>
+<guid isPermaLink="false">4d4y-tid-3482943</guid>
+<pubDate>Mon, 28 Dec 2026 14:49:00 +0000</pubDate>
+<dc:creator>chcfu</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482943</comments>
+<description><![CDATA[<p>进去点圣诞树<br/>
+下载<br/>
+(222.01 KB)<br/>
+圣诞树<br/>
+2026-12-28 22:49</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482943">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>请各位大神推荐：打游戏用的显示屏</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482942</link>
+<guid isPermaLink="false">4d4y-tid-3482942</guid>
+<pubDate>Mon, 28 Dec 2026 14:48:00 +0000</pubDate>
+<dc:creator>martinanamh</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482942</comments>
+<description><![CDATA[<p>我家儿子让我来 D 版找各位大神求推荐打游戏用的显示屏：<br/>
+尺寸： 24 寸或者 27 寸。放在他卧室里用，不需要更大的尺寸了吧？<br/>
+分辨率：2k 和 4k 有明显差别吗？<br/>
+护眼：考虑到他每次打游戏的时间比较长，请尽量推荐相对护眼的屏幕<br/>
+推荐时请说明一下具体型号，以便我转告他，他自己去购买。<br/>
+多谢先！！<br/>
+Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482942">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>用 AI 和 github 上的开源代码实现了 NAS 上的照片备份到 GooglePhoto</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482938</link>
+<guid isPermaLink="false">4d4y-tid-3482938</guid>
+<pubDate>Mon, 28 Dec 2026 14:25:00 +0000</pubDate>
+<dc:creator>wdeng</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482938</comments>
+<description><![CDATA[<p>我有一台自己的飞牛，备份了大约 400 多个 G 的家庭照片。一直担心哪天硬盘噶了那就坏菜了。虽然手机安装 Patch 过的 GooglePhoto 也一直在增量备份着，但手机毕竟麻烦，另外相机拍的总不能再拷贝到手机上备份吧。<br/>
+所以之前买了一个 pixel 手机，一直开机用 syncthing 同步备份，但毕竟十几年的手机了，卡的要死。<br/>
+几天在 muse 上看到了一个动态，提示 https://github.com/ayush5harma/google-photos-backup 这个可以实现无损的照片备份。<br/>
+我接着问 muse 飞牛是否可以用？它回答其实工具是调用的 https://github.com/xob0t/gpmc 来实现的。然后我就让它实现在飞牛上运行，然后把我的图库全部上传到 GooglePhotos 上，<br/>
+muse 一阵操作，docker 安装了 gpmc，让我复制给它了 token，设置了定期上传，并且定期检查谷歌的空间，看看这个工具有没有失效。<br/>
+测试了 1000 张图片，空间占用 0kb，暂时成功了。<br/>
+有这个需求的可以试试呀。<br/>
+Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482938">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>我有个看书记笔记的需求，是不是ipad最合适了？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482933</link>
+<guid isPermaLink="false">4d4y-tid-3482933</guid>
+<pubDate>Mon, 28 Dec 2026 13:59:00 +0000</pubDate>
+<dc:creator>染然柒</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482933</comments>
+<description><![CDATA[<p>平时看pdf文献，可能需要同时批注和记一下笔记，然后平时开会随便写写记记，<br/>
+是不是整一个便宜的ipad 配个笔最划算<br/>
+主要我平时电脑用的也是mac</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482933">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>2026-2027 赤马红羊劫</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482932</link>
+<guid isPermaLink="false">4d4y-tid-3482932</guid>
+<pubDate>Mon, 28 Dec 2026 13:53:00 +0000</pubDate>
+<dc:creator>beanxu</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482932</comments>
+<description><![CDATA[<p>2026 年赤马还有一个月，你还好吗。今年丙午年，火之极也，火克金，火生土，子午冲。好多人突然没了不是没有原因的，比如张雪峰两个子午冲。今年不喜火的，和本身火强的，体感会很差。今年应该有一半的人，有重大变化。<br/>
+from xHiPDA</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482932">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>亚朵的枕头太冷会变硬</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3482908</link>
@@ -1034,132 +1126,5 @@ https://www.bilibili.com/video/BV1aQSxzTEHU</p><p><a href="https://www.4d4y.com/
 于是问题来了，学校领导想把产业化搞起来，决定总经理换人，要换成校外懂产业孵化的人，懂资本的人。 于是问我，有没有人推荐，甚至问我是否愿意干。。。说是社会化薪酬，兼职也可以<br/>
 有没有熟悉高校体系的朋友，说说这是不是坑？<br/>
 我自己肯定不去的，不习惯上面有领导，体制内我也玩不转。   在想要不要推荐朋友去？   拿不准，先问问</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482504">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>Docker版Home Assistant安装</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482485</link>
-<guid isPermaLink="false">4d4y-tid-3482485</guid>
-<pubDate>Fri, 25 Dec 2026 20:46:00 +0000</pubDate>
-<dc:creator>georgelois18</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482485</comments>
-<description><![CDATA[<p>踩了EMMC的坑，重新安装了docker版<br/>
-在用的T1电视盒子安装Home assistant用了3年之后，出现了EMMC寿命告警，本想买个其他盒子顶上，但为了后面一定会出现的迁移，还是跺脚用了x86和容器再安装了一遍。  教训：不要相信emmc的寿命，x86+ssd保平安; 塞墙里面的控制器无法匹配，幸好我还有个物理开关<br/>
-环境<br/>
-硬件<br/>
-Intel N3150  8W功率<br/>
-SSD SATA 500G<br/>
-双网卡<br/>
-USB Zigbee Dongle一个<br/>
-涂鸦zigbee 门磁，漏水探测若干<br/>
-软件<br/>
-Ubuntu LTS 26.04 X86-64<br/>
-Docker+compose最新版<br/>
-HomeAssistant镜像<br/>
-Portainer镜像<br/>
-1 双网卡角色分配-可选<br/>
-enp1s0 连家庭网  192.168.42.2/24<br/>
-enp2s0 连IOT子网  192.168.41.3/24 用于Docker监听<br/>
-2 安装docker---如果你之前没有安装docker的话，否则跳过<br/>
-sudo apt-get -y remove docker docker-engine docker.io containerd runc<br/>
-sudo apt-get -y update<br/>
-sudo apt-get -y install ca-certificates curl gnupg lsb-release<br/>
-curl -fsSL<br/>
-https://download.docker.com/linux/ubuntu/gpg<br/>
-| sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg<br/>
-sudo apt install docker-ce docker-ce-cli containerd.io docker-compose-plugin<br/>
-3 普通用户运行docker命令<br/>
-sudo usermod -aG docker $USER<br/>
-sudo newgrp docker<br/>
-docker compose --version<br/>
-4 安装运行portaniner<br/>
-mkdir ~/bin<br/>
-cd !$<br/>
-sudo mkdir -p /data/portainer<br/>
-nano docker-compose.yaml  #其内容为<br/>
-services:<br/>
-portainer:<br/>
-container_name: portainer<br/>
-image: portainer/portainer-ce<br/>
-restart: always<br/>
-network_mode: host<br/>
-environment:<br/>
-- TZ: Asia/Hong_Kong<br/>
-- BIND_ADDRESS=192.168.41.3<br/>
-volumes:<br/>
-- /var/run/docker.sock:/var/run/…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482485">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>国际版 Workbudy，限时免费使用 kimi-3.2flash</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482478</link>
-<guid isPermaLink="false">4d4y-tid-3482478</guid>
-<pubDate>Fri, 25 Dec 2026 15:14:00 +0000</pubDate>
-<dc:creator>我今年22岁</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482478</comments>
-<description><![CDATA[<p>刚处理一个需求时，发现的<br/>
-预计持续 3 天或者一周？不确定<br/>
-Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482478">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>漫威宇宙与DC宇宙</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482475</link>
-<guid isPermaLink="false">4d4y-tid-3482475</guid>
-<pubDate>Fri, 25 Dec 2026 14:44:00 +0000</pubDate>
-<dc:creator>roc.wang</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482475</comments>
-<description><![CDATA[<p>漫威宇宙就玩酷炫吊炸天，比如这次玩砸了的复联5，全片光效与魔法对轰，英雄轮番登场，没有丝毫镜头是说英雄们本片悉数进出的目的，似乎仅仅是保护自己的家人；毁灭博士也是为家人报仇。而没有英雄片保护地球和人类的宏伟目标了，导致整个观影体验很差，要不然5.9分闹个啥。<br/>
-反观DC宇宙还探究下社会问题，挺有意思的。不过DC宇宙最近是没有大片吗？扎导不拍dc了，去做什么了，感觉好可惜啊。不过蝙蝠侠不太感冒，这就是个人类啊，所以蝙蝠侠大战超人，始终没兴趣看，这俩是该一起pk的吗？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482475">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>为什么手机上不同字体显示效果差别这么大</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482471</link>
-<guid isPermaLink="false">4d4y-tid-3482471</guid>
-<pubDate>Fri, 25 Dec 2026 14:32:00 +0000</pubDate>
-<dc:creator>beanxu</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482471</comments>
-<description><![CDATA[<p>有的字体像油画一样，特别黑。而有的就像 windows lcd 屏幕上显示，有颗粒感。我比较偏爱油画效果的，有推荐的字体吗？<br/>
-下载<br/>
-(275.96 KB)<br/>
-2026-12-25 22:32<br/>
-下载<br/>
-(218.11 KB)<br/>
-2026-12-25 22:32<br/>
-from xHiPDA</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482471">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>你们的城市有没有动物园？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482464</link>
-<guid isPermaLink="false">4d4y-tid-3482464</guid>
-<pubDate>Fri, 25 Dec 2026 13:24:00 +0000</pubDate>
-<dc:creator>roc.wang</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482464</comments>
-<description><![CDATA[<p>一线城市的动物园那真是叫动物园啊，啧啧，真好。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482464">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>非常喜欢惠普的这个鼠标</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482461</link>
-<guid isPermaLink="false">4d4y-tid-3482461</guid>
-<pubDate>Fri, 25 Dec 2026 13:08:00 +0000</pubDate>
-<dc:creator>eistein</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482461</comments>
-<description><![CDATA[<p>今天买了凯华的微动换上了。<br/>
-下载<br/>
-(50.3 KB)<br/>
-2026-12-25 21:08</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482461">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>国产轻薄鼠标有什么推荐的吗？外带搭配笔记本电脑办公用</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482454</link>
-<guid isPermaLink="false">4d4y-tid-3482454</guid>
-<pubDate>Fri, 25 Dec 2026 12:38:00 +0000</pubDate>
-<dc:creator>lcsoton</dc:creator>
-<category>全部</category><category>Discovery</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482454</comments>
-<description><![CDATA[<p>国产轻薄鼠标有什么推荐的吗？外带搭配笔记本电脑办公用</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482454">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>

@@ -3,11 +3,65 @@
 <title>每日精选 · 大杂烩</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=38</link>
 <description>大杂烩 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Mon, 28 Dec 2026 09:14:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 16:04:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-38.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>打印了一个分件彩色模型，精度真是牛逼</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482950</link>
+<guid isPermaLink="false">4d4y-tid-3482950</guid>
+<pubDate>Mon, 28 Dec 2026 16:04:00 +0000</pubDate>
+<dc:creator>pink.floyd</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482950</comments>
+<description><![CDATA[<p>几乎都是完美卡上去，不需要胶水，包括<br/>
+那个米粒大的眼珠子（中间还有针孔大小的孔里面白色能看到），这种建模不知道怎么做出来的，实在是太神奇了。<br/>
+下载<br/>
+(2.82 MB)<br/>
+2026-12-29 00:04<br/>
+下载<br/>
+(2.37 MB)<br/>
+2026-12-29 00:04<br/>
+下载<br/>
+(2.53 MB)<br/>
+2026-12-29 00:04<br/>
+下载<br/>
+(2.16 MB)<br/>
+2026-12-29 00:04<br/>
+论坛助手</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482950">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>我发现Linux系统天然适合AI</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3482929</link>
+<guid isPermaLink="false">4d4y-tid-3482929</guid>
+<pubDate>Mon, 28 Dec 2026 13:25:00 +0000</pubDate>
+<dc:creator>shamorry</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482929</comments>
+<description><![CDATA[<p>单位发的外网机，银河麒麟V10 SP1+海思麒麟9000C的笔记本，哪怕是这么冷门的组合，由于底子是Linux，它的根本是终端，是命令行，是文本，AI就能非常高效地在它上面工作。<br/>
+反而换到Windows平台，我自己的13900HX+4090移动版+64G准系统，性能是前面那台麒麟机不知道多少倍。可拿它跑AI工具，就是不如那台双麒麟机好用。<br/>
+这是我的感觉，可能我没有跑高性能需求的任务。<br/>
+我的认知，现阶段AI工具的本质，还是以文本指令来流转。它的生成，读取，测试，反馈，以远超我们人类输入输出的极限速度，在系统里看不见的地方一遍一遍跑，最后交付成品。<br/>
+顺便一说，Linux平台下，非常方便搞移植项目无头测试，在Windows下面，不说不能弄，但是实现起来就很烦。<br/>
+说说这个月AI给我打工的案例吧。<br/>
+Deepseek自己搓了适合我平台的DSH客户端，DSH拆包国内版Workbuddy客户端，照着社区版本，重做了国际版workbuddy客户端。<br/>
+DSH帮我写了一个属于我个人的大一统数码产品同步管理工具，支持iOS、安卓、鸿蒙三系统。<br/>
+DSH做了个一键获取鸿蒙开发者证书和描述文件的卡片工具，方便我侧载HAP，虽然我压根没有需求。<br/>
+还做了做了iOS自签工具，我把证书丢过去，它自己下载APP自己签名自己部署到手机上。比如小草，比如JAVDB，刚好旧证书快到期了。<br/>
+它还负责给M5 paper s3升级EDC BOOK固件。<br/>
+对了，现在AI还帮我审核一部分工作需求。<br/>
+看来，我这台双麒麟机，真正的用户，是Deepseek V4.1 Flash，而不是我。<br/>
+题外话：<br/>
+我是文科生，但是AI现在让我觉得自己挺极客。<br/>
+Workbuddy和DSH定时读取我在OpenWeb UI那边，和Deepseek API聊天的东西那些增量文本，吃透我的性格，我的日常需求。这是他们的工作规范。其实很多反而是一些人文的思想的东西。<br/>
+他们每搓完一个项目，又会把项目文档丢到OpenWeb UI那边，给Deepseek API审计，总结。形成这么一种AI工作闭环。<br/>
+当然了，部分付费，部分白嫖。<br/>
+我不知道大洋彼岸，最先进的大模型先进到什么程度。但是Deepseek切切实实让我感受到了技术的进步。<br/>
+我想，就算我们的Deepseek落后六到八个月，难道A除的模型能在我搓一个项目的时候搓出五个项目嘛?不至于吧?<br/>
+Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482929">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>各位开发论坛客户端app的大佬们请进，论坛app急需一个功能不知道能否现实？</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3482894</link>
@@ -563,54 +617,5 @@ https://v.douyin.com/HmtnsR7aQ5I/<br/>
 <description><![CDATA[<p>rt，家里有1~3年级的小朋友，并且住上海百联中环附近的 可以看看，老师教的是水彩画图课，最值得说的是价格便宜了，我一开始也是图，一杯星巴克的价格，能解放家长一上午，至于水平如何我由于没有对比过，无法评价，只能说做一个美术启蒙还是合格的，成品可以看看链接，<br/>
 最近老师跟我们说，由于很多学生已经到五年级不学了，新的生源比较少，所以为了娃有伴，老师能继续教，就在这里发一下，本人没有任何利益，仅作推荐，如有冒犯请见谅<br/>
 https://xhslink.com/o/9XaPj8YlE0P</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482506">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>奔歌ios 27.3.1</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482469</link>
-<guid isPermaLink="false">4d4y-tid-3482469</guid>
-<pubDate>Fri, 25 Dec 2026 14:11:00 +0000</pubDate>
-<dc:creator>lsxs</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482469</comments>
-<description><![CDATA[<p>新版本最大的功能亮点是完善了家长控制，家长可以随时控制孩子的设备使用，不再局限于app的时间控制了。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482469">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>小区想撤换物业，还有一点物业费大家说不交了。我想劝老婆交掉去</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482467</link>
-<guid isPermaLink="false">4d4y-tid-3482467</guid>
-<pubDate>Fri, 25 Dec 2026 13:59:00 +0000</pubDate>
-<dc:creator>我心无痕</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482467</comments>
-<description><![CDATA[<p>她只是看群里面起哄 这个物业这不好那不好所以她也跟着说撤换物业。。我感觉她是被人带节奏了。。其实她自己对物业无所谓<br/>
-而且物业费也不多。拖着  人家物业搞来搞去的没必要。<br/>
-换物业可以换。对他不满意 是你的权利。但是之前的物业费该交还是交。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482467">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>华为的负面啥时候成论坛禁区了啊</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482462</link>
-<guid isPermaLink="false">4d4y-tid-3482462</guid>
-<pubDate>Fri, 25 Dec 2026 13:10:00 +0000</pubDate>
-<dc:creator>征途有你</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482462</comments>
-<description><![CDATA[<p>下午发的贴，回头一看已经被直接关闭了<br/>
-这是为啥呀，全网铺天盖地的，有啥说不得的啊<br/>
-我抨击上海网约车新政是典型懒政的帖子都活得好好的，真搞不懂论坛的标准<br/>
-Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482462">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>我胡汉三又又又又又回来了</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482453</link>
-<guid isPermaLink="false">4d4y-tid-3482453</guid>
-<pubDate>Fri, 25 Dec 2026 12:17:00 +0000</pubDate>
-<dc:creator>chenpei</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482453</comments>
-<description><![CDATA[<p>平安夜晚餐又降级了<br/>
-下载<br/>
-(592.53 KB)<br/>
-2026-12-25 20:17<br/>
-iPhone 3gs ~</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482453">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
