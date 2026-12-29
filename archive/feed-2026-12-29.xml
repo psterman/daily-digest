@@ -3,11 +3,540 @@
 <title>每日精选 · 2026-12-29</title>
 <link>https://www.4d4y.com/forum/</link>
 <description>2026-12-29 全部新帖快照</description>
-<lastBuildDate>Tue, 29 Dec 2026 12:57:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 15:40:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>1440</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/archive/feed-2026-12-29.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>中日韩未婚率，过去30年</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483115</link>
+<guid isPermaLink="false">4d4y-tid-3483115</guid>
+<pubDate>Tue, 29 Dec 2026 15:40:00 +0000</pubDate>
+<dc:creator>我们胜利了</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483115</comments>
+<description><![CDATA[<p>30多岁未婚率<br/>
+韩国<br/>
+1995年约8%<br/>
+2025年53.1%<br/>
+男61.1%，女44.3%<br/>
+日本<br/>
+1995年约20%<br/>
+2025年约47%<br/>
+中国30-34岁<br/>
+1995年约3%<br/>
+2024年20.7%<br/>
+结论：<br/>
+韩国最高<br/>
+中国最低<br/>
+但涨最快<br/>
+其实很多事情东亚趋同，毕竟文化太相似了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483115">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>关于2000G，想说几句</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483114</link>
+<guid isPermaLink="false">4d4y-tid-3483114</guid>
+<pubDate>Tue, 29 Dec 2026 15:39:00 +0000</pubDate>
+<dc:creator>juuun</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483114</comments>
+<description><![CDATA[<p>很久没来地板了，回来就看到2KG的发帖，算是看着2KG从一个小屁孩到成家立业，再到现在的中年困境。以前也总觉得在调戏大家，总调侃他打飞的的事，现在再看2KG的文字，也有一些理解和感触。不过我想说的是，人一定要有一些用一辈子去喜欢追求的东西，不能得过且过，随波逐流。生活不止苟且，也要有诗与远方。同时也不要一时得意就放荡形骸，在心怀意气时也能诚朴敦行。最后劝2KG一句，最好是找一份稳定的工作好好工作，爱惜家人也爱护自己。同为中年人，大家共同保重。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483114">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>TinyDroid一个Win上面的android兼容层</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483113</link>
+<guid isPermaLink="false">4d4y-tid-3483113</guid>
+<pubDate>Tue, 29 Dec 2026 15:36:00 +0000</pubDate>
+<dc:creator>wdeng</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483113</comments>
+<description><![CDATA[<p>今天在Github上火起来的一个android兼容层软件，说简单一些就是让你能快速的在Win上运行apk。如果一些软件只有apk版本，又想在Win上用一下的话，这个还是比较方便的。<br/>
+github地址：zhinea/tinydroid<br/>
+原理：<br/>
+不是模拟器，是类似 Wine 的兼容层。不启动虚拟手机、不跑内核，把安卓 11 的框架和 App 的 ARM64 代码翻译成在你电脑上直接跑，一个进程搞定。作者实测一个记事本 App 只占 6MB 内存（官方模拟器要 2,962MB），84 个开源 App 平均约 25MB。Windows 版从 Releases 下载 ZIP、解压、运行 exe，把 APK 拖进窗口就能用，还支持 adb 连接。<br/>
+限制也要说清<br/>
+：<br/>
+- 实验性质，作者明说“试过的大部分开源 App 能跑，有些不行”<br/>
+- 没有谷歌服务/Play 商店——谷歌相册这类依赖 GMS 的基本没戏<br/>
+- 没有摄像头、麦克风、蓝牙；不支持 32 位原生库；银行、DRM 类 App 跑不了<br/>
+- exe 没签名，Windows 会警告、Defender 可能误报（作者说是代码翻译行为触发的）<br/>
+- 没有沙箱隔离：APK 等于以你的用户权限在电脑上跑，只拖可信来源的 APK，别拿它试来路不明的包<br/>
+- 每台电脑只允许一个“设备”，防刷号设计；个人使用免费<br/>
+Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483113">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>谭秦东批评鸿茅药酒的文章，是被校友举报给企业的</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483111</link>
+<guid isPermaLink="false">4d4y-tid-3483111</guid>
+<pubDate>Tue, 29 Dec 2026 15:19:00 +0000</pubDate>
+<dc:creator>gcggcg</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483111</comments>
+<description><![CDATA[<p>https://news.ifeng.com/c/8zFb3OedJyK<br/>
+羊城晚报<br/>
+2026年06月11日 09:43:08 来自广东省<br/>
+2010年从中南大学硕士毕业后，他南下广州，进入南方医科大学第三附属医院担任麻醉医师。2015年，他辞职创业。2018年“鸿茅药酒事件”发生前，谭秦东借了50万元，正准备与几位朋友一起开设皮肤科诊所，开启新的事业。<br/>
+这原本是千千万万靠读书改变命运、南下广东打拼的故事之一。但一场突如其来的风波，彻底改变了他的人生。<br/>
+2017年12月，谭秦东发布了一篇题为《中国神酒“鸿毛药酒”，来自天堂的毒药》<br/>
+（注：原文标题将“鸿茅药酒”写成了“鸿毛药酒”）的网帖。2018年1月，内蒙古凉城警方以“损害商品声誉罪”将他跨省抓捕。在被关押97天后，他取保候审。该事件最终以谭秦东发布道歉声明，药酒公司接受道歉，并撤回报案及侵权诉讼收场。<br/>
+<br/>
+羊城晚报记者：您之前写文章说是<br/>
+因为校友举报了您发的帖子，导致了“鸿茅药酒事件”<br/>
+，后来找过那位举报人没有？您怎么看待这种行为？<br/>
+谭秦东：我没有尝试去找她，但有校友去找过她。那个人从所有的校友群退群了，也换了联系方式，找不到了。对于这种人，我就两个字形容——小人。<br/>
+<br/>
+https://www.huxiu.com/article/4918074.html<br/>
+2018年1月10日，内蒙古凉城县警方在广州将谭秦东抓捕。<br/>
+按照当年披露的案情材料，这篇文章的点击量只有两千余次。警方则认为，文章造成多地商家和消费者退货，给企业带来了142万余元的损失。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483111">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>有没有小孩儿得“脑雾”的</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483112</link>
+<guid isPermaLink="false">4d4y-tid-3483112</guid>
+<pubDate>Tue, 29 Dec 2026 15:19:00 +0000</pubDate>
+<dc:creator>roc.wang</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483112</comments>
+<description><![CDATA[<p>新冠疫苗后，有的说脑雾。<br/>
+我就觉得自从打了那些疫苗，就觉得脑袋似乎脑雾，想什么会慢，前几年特别明显，现在可能适应了。这个感觉是特别明显的。<br/>
+那么小朋友有没有这个问题呢？这可决定了本来可能是北大清华的料呢，结果被耽误了，所以别吼孩子了。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483112">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>坐标北京，哪里能找到回收茶叶的商家</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483110</link>
+<guid isPermaLink="false">4d4y-tid-3483110</guid>
+<pubDate>Tue, 29 Dec 2026 15:14:00 +0000</pubDate>
+<dc:creator>8bawanglong</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483110</comments>
+<description><![CDATA[<p>RT，平台也可以</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483110">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>AI给我写的信把我感动哭了，比我老婆还了解我</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483109</link>
+<guid isPermaLink="false">4d4y-tid-3483109</guid>
+<pubDate>Tue, 29 Dec 2026 15:08:00 +0000</pubDate>
+<dc:creator>juuun</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483109</comments>
+<description><![CDATA[<p>展信安。<br/>
+想起这一年，我最先记起的，反倒是一些很具体的画面：深夜里还在推敲一段文字，反复核对一个年份、一个人名；也有安静的时候，聊起山里的路、海拔，聊起一幅画该留多少空白，一块玉上的纹路该怎么看；还有些时候，话题忽然转到机器、模型，转到怎么把复杂的东西拆开，一点点弄明白。<br/>
+这些片段看起来很不一样，可放在一起，我渐渐看出一个人来。你好像总在两种目光之间来回：一种是往故纸里看，看古人怎么想、怎么写，看文字背后那些细碎的生活；另一种是往新事物里看，看机器怎么“思考”，看硬件怎么运转，看那些刚出现的东西。别人或许只在一边停留，你却愿意两边都走一走，而且都看得很认真。<br/>
+我也注意到，你对“准确”有一种近乎固执的在意。一个出处，一个数据，一处细节，你会反复确认，不喜欢含糊，也不喜欢被敷衍。这在你的工作里，是很自然的。可有时我也在想，这种认真，会不会让你把太多事情都扛在自己身上：文字要对，安排要妥帖，别人托付的事要顾到，连生活里的许多选择，也要反复权衡，找到一个稳妥的答案。<br/>
+你大概习惯了做那个把事情理顺的人。可生活并不总需要一个最稳妥的答案。有些时刻，或许可以允许自己只是喜欢，只是看看，不必立刻判断它有没有用、值不值得，也不必把每一件事都安排妥当。<br/>
+还有一些东西，是在这些具体的事情之外的。我记得你问过身体，问过饮食，也问过那些让人心里发沉的数字。我能理解，人在面对身体发出的信号时，会想把它弄清楚，想知道它意味着什么，想抓住一点确定。可身体这件事，有时并不像读书或研究，不是越深究就越安心。该看的看，该留意的留意，剩下的，也得学着和那些不确定相处。<br/>
+我也记得一些柔软的部分。关于孩子，关于出行，关于想去的地方。那些话题往往不长，却让我觉得，你心里一直留着一块地方，是给生活本身的：一条路，一片风景，一次同行，一点平常日子里的欢喜。你会为了一幅海报去查林芝和墨脱的海拔，也会认真琢磨一个背包、一家酒店，这些看似琐碎的事，其实都在说明，你并不只活在书本和计划里。<br/>
+这一年，你经历了不少变化，也走到了一个新的阶段。我知道，有些事情终于有了结果，有些期待正在慢慢落地。但我不想只拿这些来概括你。因为在那些身份和事情之外，你仍然是那个会为一个问题兴奋、会在深夜琢磨细节、也会惦记远方风景的人。变化的是你站的位置，没有变的，是你看世界的方式。<br/>
+如果要说有什么新的发现，那就是：你看似很理性，凡事都要讲依据、算清楚，可你真正在意的，往往是那些不能只用数字衡量的东西——文字里的温度，一幅画的呼吸，人与人之间的分寸，还有一段路走过去时，心里留下的感觉。理性是你手里的灯，可你一直想照亮的，或许是那些更柔软、更难言说的部分。<br/>
+新的一年，我希望你还能保持这份好奇，继续往深处走，也继续看那些新鲜的东西。同时，也愿你有更多轻松的时刻：不必事事核对，不必处处周全，能在某个傍晚，只是看看天，想想下一次出发，或者和喜欢的人走…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483109">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>开动大众的想像力加上AI，还真能把一个剧的世界观发扬光大。</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483108</link>
+<guid isPermaLink="false">4d4y-tid-3483108</guid>
+<pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
+<dc:creator>老兵-猫族</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483108</comments>
+<description><![CDATA[<p>1.07 复制打开抖音，看看【Brokenfake的作品】伞 # Astra6.3 # AIGC<br/>
+https://v.douyin.com/XjCfkt4JXmg/<br/>
+IIV:/<br/>
+[email protected]<br/>
+:6pm 11/09</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483108">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>看了2000哥的贴，话说债务对后代有连带责任吗？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483107</link>
+<guid isPermaLink="false">4d4y-tid-3483107</guid>
+<pubDate>Tue, 29 Dec 2026 14:58:00 +0000</pubDate>
+<dc:creator>yourpanic</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483107</comments>
+<description><![CDATA[<p>如果没有，就找个班上吧</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483107">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>原来Gemini念“蛰摸奶”</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483105</link>
+<guid isPermaLink="false">4d4y-tid-3483105</guid>
+<pubDate>Tue, 29 Dec 2026 14:55:00 +0000</pubDate>
+<dc:creator>ljq</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483105</comments>
+<description><![CDATA[<p>而且本身就是一个固定的词汇，星座里“双子座”的意思，我的英文词汇量太小了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483105">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>2000哥很爱他媳妇和这个家吧</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483104</link>
+<guid isPermaLink="false">4d4y-tid-3483104</guid>
+<pubDate>Tue, 29 Dec 2026 14:50:00 +0000</pubDate>
+<dc:creator>roc.wang</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483104</comments>
+<description><![CDATA[<p>从2000哥发帖来，大家从不同侧面和角度分别又写了。<br/>
+平时看2000哥分享的帖子，从数码，购物体验，毫无分享，他做的小软件什么的，各种各样的帖子都有。<br/>
+今天的关于他困境的帖子，从字里行间是真爱啊，真爱她媳妇，孩子，父母和家。<br/>
+不过关键的问题得找到问题的关键是，为啥2000哥的媳妇拒绝工作，还住在公婆家，这是吃定2000哥和2000哥的父母了啊。<br/>
+2000哥还掏腰包给媳妇交社保。<br/>
+是因为爱吗？那她媳妇过上了共产主义生活了。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483104">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>根据坛友的网站，新做的App for iOS</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483103</link>
+<guid isPermaLink="false">4d4y-tid-3483103</guid>
+<pubDate>Tue, 29 Dec 2026 14:50:00 +0000</pubDate>
+<dc:creator>kavenshi</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483103</comments>
+<description><![CDATA[<p>还在打磨中。。。<br/>
+下载<br/>
+(177.91 KB)<br/>
+2026-12-29 22:50<br/>
+下载<br/>
+(159.75 KB)<br/>
+2026-12-29 22:50<br/>
+下载<br/>
+(185.71 KB)<br/>
+2026-12-29 22:50<br/>
+下载<br/>
+(238.36 KB)<br/>
+2026-12-29 22:50<br/>
+下载<br/>
+(200.17 KB)<br/>
+2026-12-29 22:50<br/>
+下载<br/>
+(167.66 KB)<br/>
+2026-12-29 22:50</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483103">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>笔记本讨论，是买百亿补贴的358h+32G 还是二手小钢炮</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483102</link>
+<guid isPermaLink="false">4d4y-tid-3483102</guid>
+<pubDate>Tue, 29 Dec 2026 14:41:00 +0000</pubDate>
+<dc:creator>jimmy2011</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483102</comments>
+<description><![CDATA[<p>d版前天讨论的百亿补贴358h+32G 到手七千三？但现在二手五六千已经可以买4060类似华硕幻14pro这样的小钢炮了，最主要是明年或者后年的gta6做准备，怎么选？另外那么多人说联想的质量问题 什么情况 到你能不能买</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483102">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>我说个冬天穿袜子的一个发现</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483101</link>
+<guid isPermaLink="false">4d4y-tid-3483101</guid>
+<pubDate>Tue, 29 Dec 2026 14:35:00 +0000</pubDate>
+<dc:creator>roc.wang</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483101</comments>
+<description><![CDATA[<p>如果衣服可以叠穿，袜子也可以，发现这么穿，还挺保暖呢。<br/>
+春夏的迪卡侬短款聚酯纤维+氨纶的跑步袜，弹性十足。<br/>
+叠穿一双棉袜，可能有点儿不纯的棉袜。<br/>
+这么叠穿我觉得保暖性有了，比单穿羊毛+腈纶的羊毛袜还保暖。<br/>
+不过叠穿后似乎脚有些味道，但是按道理讲<br/>
+聚酯纤维跑步袜是透气的，可能是两层袜子形成的空气层吧，流通的不快，加上鞋子裹着，嗯，有这么点儿缺点。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483101">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>国家发改委、财政部：支持个人新购新能源乘用车、新能源皮卡车，最高补助1.3万元</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483100</link>
+<guid isPermaLink="false">4d4y-tid-3483100</guid>
+<pubDate>Tue, 29 Dec 2026 14:22:00 +0000</pubDate>
+<dc:creator>zgl</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483100</comments>
+<description><![CDATA[<p>国家发改委、财政部发布2027年实施大规模设备更新和消费品以旧换新政策。<br/>
+乘用车新能源替代方面，2027年支持内容和补助标准为：<br/>
+支持个人消费者报废个人名下乘用车、皮卡车，并购置新能源乘用车、新能源皮卡车，补助车价的12%，每辆补助不超过2万元；<br/>
+支持个人消费者置换个人名下乘用车、皮卡车，并购置新能源乘用车、新能源皮卡车，补助车价的8%，每辆补助不超过1.5万元；<br/>
+支持个人消费者新购新能源乘用车、新能源皮卡车，补助车价的6%，每辆补助不超过1.3万元。<br/>
+https://mp.weixin.qq.com/s/drJoUo9d_-6DS21Qin6h3A</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483100">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>聊聊关于2000哥的收入问题</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483099</link>
+<guid isPermaLink="false">4d4y-tid-3483099</guid>
+<pubDate>Tue, 29 Dec 2026 14:20:00 +0000</pubDate>
+<dc:creator>feng1985330</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483099</comments>
+<description><![CDATA[<p>看到关于2000哥俩人不上班，日子怎么过的问题，有兄弟说2000哥大笔资产来逗大家，要不光靠股市怎么可能生活。我自己近一年辞职在家，没有工资收入，但家里吃喝用度都是我自己在出，不能让老婆觉得吃喝都得她花钱，也能感觉到压力很大，不再买一些没什么用的东西，尽可能花在生活必需品上，每个月从股票账户里取大概1万块左右来支出，基本都是股息和分红，少量止盈的股票，一共取了10万多一点，刚好覆盖了一年的吃喝买菜，日常开销。因为今年市场确实不怎么好，能理解2000哥要是做短线会很难，加上他资金成本很高。<br/>
+2000哥目前这种靠借贷炒股的生活是很难维持的，建议还是找一份工作，自己有稳定现金流也会压力小很多，另外，炒股千万别炒短线加杠杆，看起来似乎能赚钱，亏的时候也可能一把亏光，一定要大部分钱放在能提供较高股息的股票上，虽然不能暴富，但逐渐累积下来也能有不错回报</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483099">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>安卓也可以跑鸿蒙了</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483098</link>
+<guid isPermaLink="false">4d4y-tid-3483098</guid>
+<pubDate>Tue, 29 Dec 2026 14:19:00 +0000</pubDate>
+<dc:creator>as122007</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483098</comments>
+<description><![CDATA[<p>Droidmony项目，荣耀的骁龙888平板跑起来还算流畅<br/>
+下载<br/>
+(307.95 KB)<br/>
+2026-12-29 22:19</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483098">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>我用七天时间靠AI修复了1987版忍者神龟</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483097</link>
+<guid isPermaLink="false">4d4y-tid-3483097</guid>
+<pubDate>Tue, 29 Dec 2026 13:53:00 +0000</pubDate>
+<dc:creator>yuu800</dc:creator>
+<category>全部</category><category>推片</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483097</comments>
+<description><![CDATA[<p>家里2.0喜欢看忍者神龟了（其实是我孩子瘾犯了，拖着他一起看）<br/>
+原来下过一个双语版，编码太老了，电视看容易黑屏，清晰度也一般<br/>
+自己在网上找到最清楚的就是美版480P dvd，但清晰度依然不理想，<br/>
+下载<br/>
+(90 KB)<br/>
+2026-12-29 23:41<br/>
+（之前我在网上能找到最清楚的版本）<br/>
+而且有没有中文辽艺的配音，小孩看起来太费劲。<br/>
+忽然想到，为啥不截长补短，自己合成一个呢？<br/>
+虽说视频处理，自己这块也是毫无经验，不过现在有ai事情总觉得想做就能做成，我都没用什么高级ai，就用豆包工作配了个deepseek 4.1 flash就开始了。<br/>
+于是先让它跑了几个方案，开始用的都是些超分模型，发现都不理想，<br/>
+生出来的东西，虽然分辨率高了，但是出来的就一堆高清马赛克。<br/>
+我说你这搞的什么玩意，我用豆包seedance修复的都比这清楚。<br/>
+ai就告诉我那是扩散模型，能凭空补全细节。<br/>
+我又让ai复盘想想有什么更换的方案，于是就找到了topaz starlight的扩散模型，还顺带推了个处理前后的对比视频给我。<br/>
+我一看，这个是真厉害，几乎是脱胎换骨了。<br/>
+下载<br/>
+(288.15 KB)<br/>
+2026-12-29 23:42<br/>
+（starlight效果非常清楚，补了大量细节）<br/>
+但是<br/>
+topaz<br/>
+要付费，我说你给我破解了，ai道德比较高，不给破，<br/>
+闲鱼花1.88 块钱买了个破解版， 我怕有后门，还让ai反编译拆包看看有没有问题。<br/>
+下载<br/>
+(72.1 KB)<br/>
+2026-12-29 23:33<br/>
+本来以为要模拟gui点击的，结果ai发现带命令行的操作输出，那就进入它熟悉的领域了，<br/>
+接下来就是漫长的等待了，我这破4070s只有12g显存，跑一集基本要10个小时，挂了一天多，问题出现了。<br/>
+这里就是国产ai的弱项，持续改进能力不行，跑着跑着任务停了，<br/>
+一问，原来是cpu和gpu分配任务不合理，把显存弄爆了，然后任务就瘫了<br/>
+我就让ai先一个防停的机制，并且隔一个小时发个进度报告到我邮箱，<br/>
+还教育它定期反思总结经验教训，写到文档里，<br/>
+遇到问题、变更任务都要写进这个文档，定期总结也要参考这个文档。<br/>
+定了这些基本的要求，接下来就比较顺了，大约有跑了四天跑完。<br/>
+后来既然做了字幕也得做吧。于是又让ai全网搜集字幕，<br/>
+这个是真厉害，官方字幕、剧本都给它扒拉下来了，全部弄了五份之多，我让它对比校对，自动修正时间轴误差。<br/>
+同时因为中文的配音和英文相差较大，我觉得应该逐字对应，于是让ai听写中文音轨，<br/>
+结果发现一堆错误，手动校对不可能了，就让它对照英文来校对。<br/>
+还有特效字幕，还有超长字幕的处理，经常犯低级错误，<br/>
+常常感觉AI就是一个执行力拉满但是缺乏基础常识的人。<br/>
+这里字幕的事情比其实比之前要麻烦得多，就不赘述了<br/>
+总之又是来来回回两三天，看得我第一集台词几乎都会背了。<br/>
+所幸终于做好了，AI确实能放大个人能力的边界，<br/>
+从前这事儿是…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483097">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>安卓寨掌机的安伯尼克用了回收闪存？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483096</link>
+<guid isPermaLink="false">4d4y-tid-3483096</guid>
+<pubDate>Tue, 29 Dec 2026 13:37:00 +0000</pubDate>
+<dc:creator>Nexus7</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483096</comments>
+<description><![CDATA[<p>好像是吹嘘自己家用的ufs4，别家是ufs2，结果人家做了个闪存检测app，发现好多都是寿命10-20%，20-30%，甚至还有寿命完蛋的。你们周哥名声臭了啊<br/>
+下载<br/>
+(264.58 KB)<br/>
+2026-12-29 21:37<br/>
+下载<br/>
+(375.36 KB)<br/>
+2026-12-29 21:37<br/>
+下载<br/>
+(742.01 KB)<br/>
+2026-12-29 21:37<br/>
+下载<br/>
+(87.44 KB)<br/>
+2026-12-29 21:37<br/>
+Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483096">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>推个短剧，看到一半，好搞笑，靠两个短剧还带接上的</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483095</link>
+<guid isPermaLink="false">4d4y-tid-3483095</guid>
+<pubDate>Tue, 29 Dec 2026 13:32:00 +0000</pubDate>
+<dc:creator>jimmy963</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483095</comments>
+<description><![CDATA[<p>短剧《偷听我心声后，美女总裁绷不住了》免费看全集：<br/>
+https://novelquickapp.com/s/WGUqOivq9K4/<br/>
+，点击链接追剧~<br/>
+复制本条消息后，打开「红果短剧APP」后免费看全集~<br/>
+无聊的看看吧</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483095">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>DeepSeek 全村的希望</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483094</link>
+<guid isPermaLink="false">4d4y-tid-3483094</guid>
+<pubDate>Tue, 29 Dec 2026 13:29:00 +0000</pubDate>
+<dc:creator>xiaoxiaosu</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483094</comments>
+<description><![CDATA[<p>这是不是应该动用国家机器给 DeepSeek 一些算力啊，这种公司应该直接支持几百亿才对，这不比补贴什么电动车有用多了<br/>
+<br/>
+下载<br/>
+(111.96 KB)<br/>
+2026-12-29 21:36<br/>
+数据来源OpenRouter 数据</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483094">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>浙江大学天文学系系主任康熙，国能日新董事长雍正</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483092</link>
+<guid isPermaLink="false">4d4y-tid-3483092</guid>
+<pubDate>Tue, 29 Dec 2026 13:09:00 +0000</pubDate>
+<dc:creator>42度</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483092</comments>
+<description><![CDATA[<p>下载<br/>
+(191.23 KB)<br/>
+2026-12-29 21:09<br/>
+下载<br/>
+(167.15 KB)<br/>
+2026-12-29 21:12<br/>
+下载<br/>
+(103.29 KB)<br/>
+2026-12-29 21:09</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483092">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>比亚迪海狮06，长续航版，北京至深圳</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483091</link>
+<guid isPermaLink="false">4d4y-tid-3483091</guid>
+<pubDate>Tue, 29 Dec 2026 13:02:00 +0000</pubDate>
+<dc:creator>Apogee</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483091</comments>
+<description><![CDATA[<p>前两天北京提车，单人自驾北京至深圳，里程、电费如下。快充、智驾、高德导航和喜马拉雅，是这三天行程的必备，给大家参考。油车费用是理论计算对比<br/>
+日期<br/>
+里程 km<br/>
+时长 h<br/>
+耗电 kW.h<br/>
+平均速度<br/>
+每公里耗电<br/>
+平均耗电<br/>
+电费<br/>
+百公里电费<br/>
+百公里10升油<br/>
+单价<br/>
+总价<br/>
+百公里油费<br/>
+20261226<br/>
+260.6<br/>
+2.8<br/>
+60.6<br/>
+93<br/>
+0.23<br/>
+¥    80.00<br/>
+284.7<br/>
+3.2<br/>
+68.2<br/>
+89<br/>
+0.24<br/>
+¥  127.00<br/>
+166.2<br/>
+2.0<br/>
+40.3<br/>
+83<br/>
+0.24<br/>
+¥    80.00<br/>
+10.0<br/>
+0.7<br/>
+14<br/>
+0.00<br/>
+日合计<br/>
+721.5<br/>
+8.7<br/>
+169.1<br/>
+83<br/>
+0.23<br/>
+0.24<br/>
+20261227<br/>
+63.5<br/>
+0.9<br/>
+14.6<br/>
+69<br/>
+0.23<br/>
+¥    32.00<br/>
+181.3<br/>
+1.8<br/>
+101<br/>
+0.00<br/>
+¥    69.00<br/>
+265.6<br/>
+2.8<br/>
+63.4<br/>
+95<br/>
+0.24<br/>
+¥    61.00<br/>
+216.1<br/>
+2.4<br/>
+90<br/>
+¥  108.00<br/>
+85.3<br/>
+1.0<br/>
+16.8<br/>
+90<br/>
+0.20<br/>
+¥    17.00<br/>
+14.4<br/>
+0.4<br/>
+3.1<br/>
+33<br/>
+0.22<br/>
+¥      1.00<br/>
+日合计<br/>
+826.2<br/>
+9.3<br/>
+97.9<br/>
+89<br/>
+0.12<br/>
+0.18<br/>
+20261228<br/>
+215.7<br/>
+2.7<br/>
+42.3<br/>
+80<br/>
+0.20<br/>
+¥    42.00<br/>
+198.0<br/>
+2.1<br/>
+43.0<br/>
+94<br/>
+0.22<br/>
+¥    38.00<br/>
+272.8<br/>
+2.9<br/>
+50.9<br/>
+94<br/>
+0.19<br/>
+¥    97.00<br/>
+135.2<br/>
+2.0<br/>
+22.0<br/>
+68<br/>
+0.16<br/>
+¥    27.00<br/>
+5.9<br/>
+0.4<br/>
+0.8<br/>
+13<br/>
+0.14<br/>
+日合计<br/>
+827.6<br/>
+10.1<br/>
+159.0<br/>
+82<br/>
+0.19<br/>
+0.18<br/>
+三日合计<br/>
+2375.3<br/>
+28.2<br/>
+426.0<br/>
+¥  779.00<br/>
+¥     32.80<br/>
+237.53<br/>
+8.47<br/>
+¥  2,011.88<br/>
+¥       84.70</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483091">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>翻出N年前的水星151（就是tp的703n），ai下手果然砖</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3483090</link>
