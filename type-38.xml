@@ -3,11 +3,97 @@
 <title>每日精选 · 大杂烩</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=38</link>
 <description>大杂烩 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Tue, 29 Dec 2026 03:55:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 12:49:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-38.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>说说AI搞移植的笑话，关于测试</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483088</link>
+<guid isPermaLink="false">4d4y-tid-3483088</guid>
+<pubDate>Tue, 29 Dec 2026 12:49:00 +0000</pubDate>
+<dc:creator>shamorry</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483088</comments>
+<description><![CDATA[<p>今天又给我的双麒麟平台把席德梅尔的海盗移植过去了。<br/>
+光移植过程本身用了不到300 workbuddy积分，但是测试过程积分烧疯了。<br/>
+AI做无头测试时发现，有段开场即时演算动画，不管是鼠标点击，还是键盘回车，空格，Tab都过不去。<br/>
+它就认为这里出了恶性bug，然后它绕过这段动画，发现读取存档进入游戏，跳过开场动画就没问题。又给搓了一个存档编辑工具。<br/>
+AI认为是音频输出导致的bug。<br/>
+我在忙工作，就信了它的邪，没自己进去看看。不然当场就能告诉它搞错了。<br/>
+后来AI反复无头测试了不知道多少轮，还加了双对比测试。<br/>
+最后它加鼠标点击测试分辨率时，居然发现了，那段动画是选角色，点到角色就可以了。应该是反复移动鼠标截图的时候，发现了，鼠标移到某一块区域，出现了文字对话。<br/>
+我在手机上看到它提醒搞定了的时候，哭笑不得。<br/>
+下班前进去开小船玩了会儿，没发现问题。<br/>
+打包了便携版，晚上或者明天有空就上传发布。<br/>
+Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483088">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>小孩子不爱喝牛奶了，要劝吗？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483071</link>
+<guid isPermaLink="false">4d4y-tid-3483071</guid>
+<pubDate>Tue, 29 Dec 2026 10:15:00 +0000</pubDate>
+<dc:creator>95879451</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483071</comments>
+<description><![CDATA[<p>当然营养是够的，都属于胖的了。想劝他喝牛奶是因为老父亲的心态。喝牛奶长高什么的</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483071">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>这都什么事啊？白白被罚了5K</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483057</link>
+<guid isPermaLink="false">4d4y-tid-3483057</guid>
+<pubDate>Tue, 29 Dec 2026 08:35:00 +0000</pubDate>
+<dc:creator>truealpha</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483057</comments>
+<description><![CDATA[<p>临近年底，之前工作过的两家机构先后打来电话，让交新增不良贷款的罚款，合计5000多。这事我知道，年初上级下了个考核办法，对这两年新增不良贷款的机构自贷款发放起历任班子成员罚款，具体怎么罚由各机构商议，当时给我说了怎么执行，我就提出了异议，一直也没人答复我。<br/>
+先说A机构，历任班子成员10人，竟然所有人平均了。可TM的那是2019年发放的贷款，我18年就离岗驻村3年、然后又挂职，挂职完直接就调离了，和我有什么关系？<br/>
+再说B机构，那笔不良是21年审批投放的，我是23年调入，25年形成不良时我也调离了，而且在职期间也不分管贷后管理，有我什么责任？关键是审批投放那笔贷款的老行长只罚了200元，这不是开玩笑嘛。<br/>
+再说说我所在的机构，是按照历任班子在这笔不良贷款上的责任大小来确定罚款金额的，而A、B两个机构纯纯是在虾扯蛋。<br/>
+我给A、B两个机构同事说，如果有我的责任，别说5K了，1W我都认，但没我责任的，罚100我都觉得不应该。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483057">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>ai对轰</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483051</link>
+<guid isPermaLink="false">4d4y-tid-3483051</guid>
+<pubDate>Tue, 29 Dec 2026 08:05:00 +0000</pubDate>
+<dc:creator>lsxs</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483051</comments>
+<description><![CDATA[<p>我用ai生成技术方案，客户用ai来审核方案提出意见，我再用ai来答复意见。<br/>
+就刚刚发生的事。<br/>
+以后还要人类干嘛呢？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483051">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>突发！华发又爆3颗雷，万科彻底摊牌</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483049</link>
+<guid isPermaLink="false">4d4y-tid-3483049</guid>
+<pubDate>Tue, 29 Dec 2026 07:58:00 +0000</pubDate>
+<dc:creator>悠闲自发热</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483049</comments>
+<description><![CDATA[<p>https://mp.weixin.qq.com/s/RHQaMHT_vjNo-tG2tYj6aw<br/>
+年底了，刷到不少珠海华发员工的视频和帖子，讲述被裁员后的心情，或迷茫、或愤怒、或坦然、或不舍。<br/>
+在巨大的裁员力度之下，不少在华发工作了10年、20年甚至更长时间的人也被裁撤，n+1是常态，大家基本都选择了接受。<br/>
+华发的一些“旧人”或许可以开始过一整天不被手机震动的日子，但华发自己却躲不过“第二波爆雷”的持续震动——<br/>
+12月28日，交易所债券市场收盘，华发系存续债多数下跌，“26珠华01”涨超37%，“25珠华Y3”跌超17%。<br/>
+华发股份的股价也连跌至1.20(截至12月28日收盘)，接近A股“1元”面值退市的警戒线了。<br/>
+在“股债双杀”这颗雷之外，更要命的是，12月24日联合资信对华发主体及相关债项已经终止信用评级。以惠誉为代表的国际评级机构也下调了华发集团的评级(至BB+)，维持负面评级。<br/>
+而这背后，据YY评级消息，上周(12.21-12.27)华发集团第二起非标违约。<br/>
+“华粤1号”(受托人为华能贵诚信托，融资方为华发集团)12月18日到期日未付本金及收益，目前受托人已启动司法追偿。<br/>
+实际上，在2026年11月，华发集团已经出现第一起非标违约——“汇泽优债19号”(受托人为光大兴陇信托，融资方为珠海华发综合发展有限公司)在11月9日应付第二笔本金未付，存续规模约4.233亿元，投向永续债权。目前受托人已宣布剩余全部永续债权加速到期，后续拟诉讼追偿。<br/>
+截至目前，华发集团多笔房地产类信托产品支付当期利息承压，涉及至少8家国内知名信托公司。<br/>
+如果是第一波“爆雷”围绕公开债，第二波关于非标的问题更值得关注。<br/>
+公开债方面，11月1日华发兑付了其中“19华发债”的利息，披露了“25珠华Y3”付息计划；11月4日，珠海市正式对外表示将支持华发化债。<br/>
+但彼时就有的观点认为，公开债不会让违约的，得看非公开债(非标信托、银行借贷)。<br/>
+而没过几天，华发集团的“非标债”就开始出现兑付压力，悬崖无法勒马，引动后续股债双杀、评级终止或下调、股权冻结(近日新增305.4 亿元股权冻结)等更多连锁反应。<br/>
+华发集团的问题，可谓相当棘手。但它的问题又必须妥善解决，因为影响的确很大。<br/>
+有银行人士就告诉凤凰网风财讯，短期理财跌是因为10月底珠海华发爆雷，已经让大家对债券这种标的产生不信任，并出现大额赎回，这导致债券价格下跌，大量短期理财从18月就开始跌。就连R2理财这种底层基本不会持有城投债的产品，因为受到整个债券标的恐慌影响，也被波及下跌了。<br/>
+不过这个时候，没有什么比“信心”更重要。这也是为何一直以来从上到下，从广东省委各部门到各城市都始终不言放弃的原因之一。“专班、一揽子资金筹措安排、全力化解风险……”这几个词，是广东省的决心，也是市场各方的期望。<br/>
+*万科彻底摊牌，上架“巨无霸”方案<br/>
+12月28…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483049">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>翻出来一些20多年前的老物件</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3483004</link>
@@ -597,102 +683,5 @@ https://qwenwork.cn/download?utm_source=rentuibang&amp;utm_content=banner6096<br
 <category>全部</category><category>大杂烩</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3482618</comments>
 <description><![CDATA[<p>最近想把各种邮箱集中在一起偶尔看一眼。包括gmail，qq邮箱，163.263什么的。大概10几个。用邮箱大师?qq邮箱?</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482618">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>一个隧道掘进的视频都把我看怕了，这也太难了。挖了十一年多。</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482597</link>
-<guid isPermaLink="false">4d4y-tid-3482597</guid>
-<pubDate>Sat, 26 Dec 2026 12:50:00 +0000</pubDate>
-<dc:creator>zjmng</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482597</comments>
-<description><![CDATA[<p>8.71 qRK:/ 09/07 :7pm<br/>
-[email protected]<br/>
-高黎贡山隧道建设纪实｜地下765米的人 这是大瑞铁路的高黎贡山隧道，全长三十四点五公里，建成以后，是亚洲最长的铁路山岭隧道。它要穿过十七种地层、十九条断裂带，最大埋深一千一百五十五米。 隧道二〇一四年底开挖，到二〇二六年八月，挖了十一年多，正洞还有将近十公里没有挖通。一条隧道，为什么挖了十一年还没挖完？ 建设者从山顶往下，打了一口七百六十五米深的竖井，一路穿过含着高压水的岩层。斜井那头，一天涌进来的水，最多能装满十三个标准泳池；洞里三十八度，湿度百分之九十九。有的岩层会一点一点往里挤，把撑住它的钢架挤弯。两台掘进机，到二〇二四年底，前后被困了三十八次。 二〇二六年八月十七日，从斜井挖过来的平导，和从一号竖井挖过来的平导，在地下七百六十五米接上了。到这时，正洞已经挖通二十四点七公里，完成百分之七十一点六。 等隧道通车，翻越高黎贡山，从走上整整一天变成大约十五分钟；大理到瑞丽，六个小时的路程将缩短到两个小时左右。从一九三八年的滇缅铁路算起，这条通往西南边陲的铁路，等了八十多年。 谨以此片，献给高黎贡山隧道的全体建设者 本片为个人制作，非任何官方机构出品。片中三维动画依据施工论文和公开报道制作，资料和画面出处见片尾。 # 中国基建 # 超级工程 # 高黎贡山隧道 # 大瑞铁路 # 致敬建设者<br/>
-https://v.douyin.com/HmtnsR7aQ5I/<br/>
-复制此链接，打开Dou音搜索，直接观看视频！</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482597">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>吃燕麦的兄弟进来</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482592</link>
-<guid isPermaLink="false">4d4y-tid-3482592</guid>
-<pubDate>Sat, 26 Dec 2026 11:57:00 +0000</pubDate>
-<dc:creator>maxhu</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482592</comments>
-<description><![CDATA[<p>刚开始吃麦片，方便是方便，看网上说麦片营养不够好，试了一下钢切燕麦和燕麦米。钢切燕麦口感比燕麦米好很多，爽脆的口感，燕麦米如果和饭一起煮，嚼起来很费劲，通常我都是泡几个小时，才稍微软一点。<br/>
-还有，钢切燕麦和燕麦米差价也太大了，燕麦米大概3元/斤，钢切燕麦要10-15元/斤，这有什么说法？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482592">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>到离婚边缘了，恳请各位的意见</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482578</link>
-<guid isPermaLink="false">4d4y-tid-3482578</guid>
-<pubDate>Sat, 26 Dec 2026 09:33:00 +0000</pubDate>
-<dc:creator>一只城</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482578</comments>
-<description><![CDATA[<p>我们两个人，她比我赚的多，工作也稳定。我薪水确实不高，再加上消费也不低，这些年没攒下什么钱。<br/>
-生孩子之前还好。生孩子后一切都变了。她觉得那两年自己比较辛苦，我带的不多，我妈过来带娃，但是晚上母乳喂养，所以她很辛苦。过了母乳后大多时间是我妈带。家里做饭都是我妈。<br/>
-后来孩子慢慢长大，大多时间是我妈在带。她薪水比我多，平时消费欲望也很低，我们房租一人一半。家里吃喝是我父母在出，车的各种费用和孩子教育是我在出。她会偶尔出去玩买车票、给孩子买衣服等。总之她每年攒下的钱是我的5倍以上吧。假设我攒了10w，他就是攒了50w(只是假设，不是真实数字)。<br/>
-我们对对方的父母都不算好。我妈待这么久她不会喊妈，也几乎从不会主动买东西给我妈，我妈的体检什么都是我来。而我也没给她父母买东西，过年就是打个电话祝福一下， 回老家的话会一起买点东西。<br/>
-我曾经做得确实不好，后面也确实在一直改变，每次吵架都是我让步，然后也会更多带娃、更努力工作、更多关照所有人。<br/>
-从生完孩子后，房事频率倒也不是说非常低，但就是我偶尔找她，她会非常不耐烦地让我走开，如果我还想要就跑走。她想要的时候我会配合。后来我因为这个事，我说过她两次，让她下次如果不想的话不要用那种厌恶的感觉看我。可是没有用，她仍然会让我走开。后来我因为这个事情绪到达一个快抑郁的水平了，跟她说一定不要再让我在这方面再受伤了。可是没用。<br/>
-之前一直是两个人各管自己的钱，所以出去买东西大家都过分节省了。我感觉不好，提出建立一个公共账户，以后开销都从这里出，每人固定往里存钱。我是感觉我们没必要过得像低保家庭那样，出去什么都不舍得买。<br/>
-但是她不愿意，吵架后明白，认为我想跟她什么都平分，没担起男人的责任。她说我认为平分的就是吃软饭的。我说我确实积蓄不够多，这么多个月已经月光了。而且也确实在努力赚钱了。<br/>
-然后吵着吵着，都同意要离婚了。她说房事那样对我，是因为曾经对她伤害太多。我说我一直在弥补改变了还是不行吗，她说不行。<br/>
-所以就是，房事、经济问题、经济的承担方面，出现了问题。<br/>
-平时我比较照顾所有人的情绪，家里那么多人的事情我处理的比较多。她不在乎情绪问题，不会关照别人的情绪，但是带孩子会多一些。除了带孩子，家务我们两个人都不怎么做。最近工作累，我自己的情绪也顶不住了。<br/>
-用小号来发贴的，恳请大家的意见。如果有需要补充的我会补充。<br/>
-<br/>
-注：收入差距没有那么大，可能就是1:1.5，但我总体给家里的支出多一些，再加上给自己的投资多一些，主要是买电子产品。所以攒的钱差距比较大。她的消费欲望极低，一年都不会给自己买几件衣服那种。<br/>
-是自由恋爱认识的，恋爱和生孩子前关系都还不错，几乎都不吵架的。<br/>
-感谢大家的回复，真的挺需要的，我已经完全当局者迷了。后续可能再去隔壁也寻求些意见，确实太痛了，却不知道怎么办。<br/>
-再补充些，她明确说如果离婚孩子(5岁)给我。我没出过轨，她说的伤害指的是我…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482578">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>广州今天很冷，用电脑冷手的地步，这么些天来是第一次</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482560</link>
-<guid isPermaLink="false">4d4y-tid-3482560</guid>
-<pubDate>Sat, 26 Dec 2026 07:47:00 +0000</pubDate>
-<dc:creator>springmao</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482560</comments>
-<description><![CDATA[<p>前些天虽然下雨，但用电脑还是没问题。今天天晴，温度也还有10度以上，但风大，待在家里干点工作，手都觉得不太愿意。尤其是这个冰冷的macbook，更难。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482560">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>科研反腐进入深水区？</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482547</link>
-<guid isPermaLink="false">4d4y-tid-3482547</guid>
-<pubDate>Sat, 26 Dec 2026 06:27:00 +0000</pubDate>
-<dc:creator>悠闲自发热</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482547</comments>
-<description><![CDATA[<p>https://mp.weixin.qq.com/s/8qcIaIMkcCN6eH2wzrgWYQ<br/>
-1<br/>
-2026年12月12日，中科院官网悄无声息地撤下了两名院士的个人简历。<br/>
-他们分别是2019年当选的化学部院士陈学思，以及2017年当选的数学物理学部院士徐红星。<br/>
-按照《中国科学院院士章程》，官网撤下信息，并不等于在法律程序上已经剥夺了他们的院士称号。<br/>
-但撤简历通常是一种信号。<br/>
-今年4月被带走调查的中科院院士周成虎，是先卸任行政职务，再撤下官网简历，最后才发了官方通报。<br/>
-这两位站在中国学术金字塔尖的大佬，到底卷入了什么风波，我们不得而知，但财新网指出，陈学思的研究领域，和11月落马的国家自然科学基金委员会材料科学二处处长马劲的工作领域较为重合。<br/>
-在搞材料科学的科研圈里，马劲的名字如雷贯耳。<br/>
-国家每年拨出巨额经费，交由国家自然科学基金委员会（以下简称“自然基金委”），去资助全中国的基础科学研究。<br/>
-马劲任职的材料科学二处，管辖高分子材料等领域的基础研究，他手里捏着的，是该领域重大项目的评审权与经费拨付权。<br/>
-而陈学思主攻的研究方向，是生物降解医用高分子材料。<br/>
-2014年初，自然基金委召开了一个名为“抗肿瘤药物高分子纳米载体的多功能性和协同作用”重大项目启动会。这个项目的主导者就是陈学思，而坐在台下以处长身份出席的，正是马劲。<br/>
-2019年，两人还共同署名，发表了一篇关于该项目的结题综述论文。<br/>
-也是在同一年，自然基金委批准了陈学思负责的“资源生态合成高分子材料”科研项目，并拨付了一笔高达8000万元人民币的经费，资助周期长达五年。<br/>
-这是2016年以来，自然基金委对吉林省该类项目的首次资助。<br/>
-11月23日，浙江省纪委监委发布通报，马劲涉嫌严重违纪违法，主动投案。<br/>
-马劲的主动投案，是否和陈学思简历被撤下有关，目前官方还没有通报，我们不能妄下定论。<br/>
-不过，如果你一直关注科研圈的新闻，就会发现，今年的风向很不一样。<br/>
-仅2026年一年，两院（中国科学院、中国工程院）就有约14名院士出现官网简历被撤下、或被罢免人大代表、或开除党籍、或正式撤销称号等情况。要知道在过去的十年里（2016-2025），合计发生变动的院士才6到7人，年均不足1人。<br/>
-今年的力度如此之大，说明国家对科研腐败的态度，已经从“敲打”，变成了无禁区、全覆盖、零容忍的“严打”！<br/>
-从被“下架”的这十几名院士的背景来看，绝大多数集中在军工、央企和军队科技系统。而这些领域，集中了数以百亿计的国家重大专项资金。<br/>
-那么在科研圈的项目审批中，到底存在着怎样的“潜规则”和利益链？<br/>
-在这圈子里，有两样东西比命还重要：一是经费，二是“帽子”。<br/>
-所谓“帽子”，就是各类稀缺的学术头衔。<br/>
-比如“杰青”（国家杰出青年科学基金）、“长江学者”，乃至最高级别的“院士”。<br/>
-过去在中国的科研评价体系里，“帽子”不单是一种荣誉性质的人才称号，更意味着…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482547">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
