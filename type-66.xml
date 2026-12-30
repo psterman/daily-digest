@@ -3,11 +3,65 @@
 <title>每日精选 · 版喃</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=66</link>
 <description>版喃 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Tue, 29 Dec 2026 23:23:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:35:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-66.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>redmiwatch4 自定义金融数据表盘折腾</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483200</link>
+<guid isPermaLink="false">4d4y-tid-3483200</guid>
+<pubDate>Wed, 30 Dec 2026 06:35:00 +0000</pubDate>
+<dc:creator>wxgno311</dc:creator>
+<category>全部</category><category>版喃</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483200</comments>
+<description><![CDATA[<p>卡5h限制了，5h后回来发攻略。先给发个图<br/>
+下载<br/>
+(128.27 KB)<br/>
+2026-12-30 14:35<br/>
+下载<br/>
+(121.4 KB)<br/>
+2026-12-30 14:36<br/>
+下载<br/>
+(121.8 KB)<br/>
+2026-12-30 14:36</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483200">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>我高科技geek中年缺一个牛逼的安卓手表</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483190</link>
+<guid isPermaLink="false">4d4y-tid-3483190</guid>
+<pubDate>Wed, 30 Dec 2026 05:27:00 +0000</pubDate>
+<dc:creator>wxgno311</dc:creator>
+<category>全部</category><category>版喃</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483190</comments>
+<description><![CDATA[<p>可以刷机的，最好有4g或者5g</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483190">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>AI 辅助攻击银行系统！？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483158</link>
+<guid isPermaLink="false">4d4y-tid-3483158</guid>
+<pubDate>Wed, 30 Dec 2026 02:35:00 +0000</pubDate>
+<dc:creator>ovo60</dc:creator>
+<category>全部</category><category>版喃</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483158</comments>
+<description><![CDATA[<p>公司有人说，财务因为 AI 攻击银行金融客户端工作量高很多。<br/>
+找 AI 查了一下！<br/>
+确实有相关报道，但要分清：不是直接攻破银行核心系统。<br/>
+国内情况<br/>
+- 事件：多家媒体报道，50 多家第三方支付机构的银企直联端口结算账户遭到黑客借助 AI 工具入侵；乌鲁木齐有企业发生数百笔异常转出，上海警方通报有企业被盗转 400 多笔、损失 1800 多万元。<br/>
+- 攻击路径：攻击者先入侵企业的 OA、ERP、司库系统或第三方/第四方支付接口，篡改付款指令，再通过银企直联通道自动发起转账。<br/>
+- 银行应对：部分银行提示企业排查漏洞、增加人工复核，离岗时拔除 U 盾；监管和银行也在加强银企直联安全防控。<br/>
+海外情况<br/>
+- 2026 年 9 月末以来，全球金融系统出现一波 AI 辅助攻击。<br/>
+- 马来亚银行新加坡分行约 1160 名客户受影响，其中 138 人发生未经授权转账。<br/>
+- 美国多家银行也开始限制外部 AI 智能体登录网银，担心 AI 自动执行交易。<br/>
+关键判断<br/>
+- AI 的作用：降低攻击门槛，帮助快速发现漏洞、编写脚本、自动化扫描和批量操作；但具体攻击工具、入口和损失规模仍需官方调查。<br/>
+- 普通个人影响：目前公开案例主要针对企业对公账户、财务系统和支付接口，不是个人储蓄卡被直接攻破。<br/>
+- 企业防范重点：不要让财务系统完全自动付款，启用双人复核、数字证书/ U 盾、网络白名单、及时补丁，离岗拔盾。<br/>
+简单说：这是“AI 辅助黑客攻击企业财务通道”，不是“AI 直接黑进银行金库”。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483158">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>你们都不愿说破真相，我来做那个傻孩子吧:）</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3483125</link>
@@ -86,20 +140,5 @@ https://github.com/everettjf/PocketNT<br/>
 更讽刺的是，我费尽心思打磨出一个“更好用的客户端”，结果却是刷起帖子来更顺手、更沉浸、更停不下来。亲手造出了一把更锋利的武器，反过来把自己更深地锁进了虚拟世界里。<br/>
 屏幕里的像素再精致，终究只是数据的排列组合；算法算得再准，也算不出风吹过树叶时的真实温度。<br/>
 是时候关掉终端、放下手机，从这片由代码和流量编织的电子丛林里抽身出来了。去路边走走，去菜场转转，低头看看花，抬头听听风，就现在。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482713">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>ARM黑苹果最近很火爆啊，发个骁龙和apple m系列的天梯图</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3482669</link>
-<guid isPermaLink="false">4d4y-tid-3482669</guid>
-<pubDate>Sun, 27 Dec 2026 04:19:00 +0000</pubDate>
-<dc:creator>wxgno311</dc:creator>
-<category>全部</category><category>版喃</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3482669</comments>
-<description><![CDATA[<p>个人认为m1以下路边一条，玩玩就行了<br/>
-真正m2以上性能+大内存才有黑苹果的价值<br/>
-你说的对吗<br/>
-下载<br/>
-(455.85 KB)<br/>
-2026-12-27 12:18</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3482669">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>
