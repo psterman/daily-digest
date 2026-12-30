@@ -3,11 +3,47 @@
 <title>每日精选 · 版喃</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=66</link>
 <description>版喃 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Tue, 29 Dec 2026 07:46:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:23:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-66.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>你们都不愿说破真相，我来做那个傻孩子吧:）</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483125</link>
+<guid isPermaLink="false">4d4y-tid-3483125</guid>
+<pubDate>Tue, 29 Dec 2026 23:23:00 +0000</pubDate>
+<dc:creator>bufferin</dc:creator>
+<category>全部</category><category>版喃</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483125</comments>
+<description><![CDATA[<p>世上几乎所有的事情，用情怀的角度，心理的角度解释不通的。着落到利益的角度，就能看明白了。<br/>
+所有的故事都为了引导出一个信息，他有能力量化做到年化十几个点！但是因为他自己蠢，被家庭拖累，资金成本24%，结果还亏了。哎呀，怎么办呢？有没有聪明人如你，用你的便宜资金加上他的量化能力，岂不是天作之合？<br/>
+别怀疑，你就是那个可以利用雨人的能力赚钱的兄弟，赶快上吧?(●??`●)?</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483125">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>用 Win11 榨干你的高配安卓手机！16GB+1TB 终于有了新玩法</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483121</link>
+<guid isPermaLink="false">4d4y-tid-3483121</guid>
+<pubDate>Tue, 29 Dec 2026 20:54:00 +0000</pubDate>
+<dc:creator>wxgno311</dc:creator>
+<category>全部</category><category>版喃</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483121</comments>
+<description><![CDATA[<p>现在很多安卓手机已经拥有16GB甚至24GB内存，存储容量也达到了1TB。但这么高的配置，平时除了玩游戏、刷视频，似乎很难真正发挥出来。<br/>
+最近发现了一个非常有意思的开源项目：PocketNT。<br/>
+它不是传统的虚拟机，而是在安卓上实现 Windows NT 兼容层，让 ARM64 版 Windows 软件直接运行，同时利用 Windows 11 的 Prism 转译技术运行 x86、x64 软件。<br/>
+目前项目已经支持或初步运行：<br/>
+- VS Code、Git、Python、Node.js<br/>
+- Edge、Firefox、LibreOffice<br/>
+- Obsidian、7-Zip、VLC、Notepad++<br/>
+- 部分支持 Direct3D 11 的游戏和软件<br/>
+最有意思的是，不需要Root，不需要解锁BL，也不用刷机。<br/>
+安装只需要下载APK，再通过应用下载Windows系统组件。官方要求Android 10以上、ARM64处理器以及约14GB剩余空间，并需具备有效的Windows 11许可。<br/>
+我已经在自己的红米Note 12 Turbo 16GB+1TB上装好了，准备继续测试实际软件兼容性。<br/>
+当然，项目还处于早期阶段，不等于完整的Windows系统，部分软件和安全隔离功能仍不完善。但如果未来能配合外接显示器、键盘和鼠标，我觉得高配安卓手机和平板完全有机会成为真正的口袋电脑。<br/>
+GitHub项目地址：<br/>
+https://github.com/everettjf/PocketNT<br/>
+欢迎手里有16GB、24GB高配安卓设备的朋友一起折腾，看看能把手机的性能榨到什么程度。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483121">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>今天一件事情刷新我的认知</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3483044</link>

@@ -3,11 +3,26 @@
 <title>每日精选 · 文艺</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=65</link>
 <description>文艺 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Tue, 29 Dec 2026 07:44:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:30:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-65.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>让AI（glm）把家里的垃圾ipad air1利用起来了</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483126</link>
+<guid isPermaLink="false">4d4y-tid-3483126</guid>
+<pubDate>Tue, 29 Dec 2026 23:30:00 +0000</pubDate>
+<dc:creator>funkhoop</dc:creator>
+<category>全部</category><category>文艺</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483126</comments>
+<description><![CDATA[<p>让ai帮忙把ipad air1刷成了arch linux arm，资源占用非常低，可以作为一个小服务器用。<br/>
+说一下曲折历程，先用的deepseek flash1214，搞了一晚上，换了win又换了mac，都失败了，各种报错，deepseek各种修复无果。<br/>
+然后就换了glm 5.3 flash ，全自动化，中间修复了2次小错误，顺利在air1这台老机器上拉起arch linux，顺手给两台小爱音箱pro做了超级小爱xiaogpt<br/>
+下载<br/>
+(116 KB)<br/>
+2026-12-30 07:30</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483126">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>老猫晋东南古建三日自驾游记（更新中） 感谢管理猿设精</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3483042</link>
