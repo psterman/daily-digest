@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>
+<title>每日精选 · 2026-12-31</title>
+<link>https://www.4d4y.com/forum/</link>
+<description>2026-12-31 全部新帖快照</description>
+<lastBuildDate>Wed, 30 Dec 2026 16:29:00 +0000</lastBuildDate>
+<language>zh-CN</language>
+<generator>rss_mvp v4</generator>
+<ttl>1440</ttl>
+<atom:link href="https://psterman.github.io/daily-digest/archive/feed-2026-12-31.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>把普通安卓手机改造成AI智能手机的超简单方案</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483289</link>
+<guid isPermaLink="false">4d4y-tid-3483289</guid>
+<pubDate>Wed, 30 Dec 2026 16:29:00 +0000</pubDate>
+<dc:creator>Administer</dc:creator>
+<category>全部</category><category>Discovery</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483289</comments>
+<description><![CDATA[<p>实现方式很简单，只需要开启手机的无线ADB功能就行：使手机只要和家里电脑的局域网处于同一局域网，就处于无线ADB连接的状态。然后用workbuddy的电脑或者手机客户端，通过智能体自动化的操作手机进行工作。<br/>
+目前能实现下面功能：<br/>
+在 ADB 连接状态下，能通过 adb 通道帮你做下面几类事，一次性或定时都行：<br/>
+一、界面自动化（真机操作）<br/>
+- 点击、滑动、长按、输入文字/中文粘贴（已做）、按返回/主页/多任务/音量/电源、方向键<br/>
+- 截图、录屏、读 UI 树（uiautomator）按控件文字/ID 定位后再点，比固定坐标稳<br/>
+- 可以写“看情况办事”的流程：先读出当前界面/截图判断状态，再决定点哪里、下一步做什么，执行完再截图核对<br/>
+- 例子：自动签到/打卡/领积分、打开某 App 到指定页面、自动填表、自动翻页收集信息、测试 App 的某条操作流程<br/>
+二、App 与权限管理<br/>
+- 启动/强制停止/清除数据、安装 APK、卸载、查看包名/版本/权限<br/>
+- 批量授权或撤销权限（pm grant / revoke）、改默认应用（浏览器、输入法、桌面）<br/>
+- 禁用预装应用或组件（pm disable-user / uninstall --user 0），可恢复<br/>
+三、系统设置与渲染调整<br/>
+- 分辨率/密度/刷新率/旋转锁定（全屏那套就是）<br/>
+- 动画缩放、屏幕常亮/超时、亮度、勿扰、音量、输入法切换、私人 DNS、开发者选项里的部分开关<br/>
+- 手机端常驻脚本，脱离电脑也能在手机上循环执行检测/恢复<br/>
+四、文件与数据搬运<br/>
+- 浏览/上传/下载/搜索/批量整理/删除（已有文件浏览器）、按类型导出相册/截图/文档<br/>
+- 拉取日志（logcat、崩溃、dumpsys 电量/温度/网络/前台应用）、定时采集汇总成报告<br/>
+- 批量重命名、按规则归档、备份到电脑指定目录<br/>
+五、定时/触发式任务（结合我的定时任务能力）<br/>
+- 每天几点自动执行某套操作，如：早上自动打开天气/打卡页面并截图发我；每晚自动勿扰+清理缓存；定时把手机某目录的新文件同步到电脑；定时检查投屏/连接状态并自动恢复<br/>
+- 触发式：检测到某通知/某页面/某状态时执行动作<br/>
+六、受限或做不到的（先说清楚）<br/>
+- 未root的情况下：不能刷机/改系统分区、不能读其他 App 的私有数据（数据库等）、不能改内核/解锁 BL<br/>
+- 不能绕过锁屏密码/指纹/人脸，安全锁屏状态下只能做有限的 shell 命令，界面操作需要手机已解锁<br/>
+- 安装/卸载/禁用应用、改系统设置这类有影响的操作，我会先跟你确认再执行<br/>
+七、怎么用<br/>
+直接用自然语言告诉我目标即可，比如：<br/>
+- “每天 8 点帮我打开某 App 签到，截个图发我”<br/>
+- “把手机里 DCIM 下最近 7 天的截图拷到电脑 E:\phone_shots”<br/>
+- “把这个 APK 装到手机并启动，点允许权限后截图给我看”…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483289">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+<item>
+<title>SpaceX 被曝私下用 Claude 训练 Grok，数百人参与的 Grok 训练被叫停</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483288</link>
+<guid isPermaLink="false">4d4y-tid-3483288</guid>
+<pubDate>Wed, 30 Dec 2026 16:08:00 +0000</pubDate>
+<dc:creator>老公</dc:creator>
+<category>全部</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483288</comments>
+<description><![CDATA[<p>https://www.nytimes.com/2026/12/ ... thropic-openai.html<br/>
+SpaceX 被曝私下用 Claude 训练 Grok，数百人参与的 Grok 训练被叫停<br/>
+11 月，SpaceX 和特斯拉工程师收到内部通知，Anthropic 模型访问被立即禁用；SpaceX 数百名训练 Grok 的数据标注人员被要求停用外部 AI 模型，相关项目关闭。<br/>
+几天后特斯拉恢复访问，部分 SpaceX 工程师也获恢复，但参与 Grok 训练者被永久切断访问，Anthropic 获审计权。报道称，SpaceX 工程师曾暗中用 Anthropic 模型训练 Grok，Anthropic 高管投诉后触发限制。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483288">阅读原文 / 查看回复</a></p>]]></description>
+</item>
+</channel></rss>
