@@ -1266,19 +1266,7 @@ Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481944">
 <dc:creator>蓝田玉暖</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481933</comments>
-<description><![CDATA[<p>周一（12月21日），OpenAI宣布推出Voyager计划，允许少数企业和科研机构提前使用尚未向公众开放的AI模型。GPT-Ada是OpenAI通过该计划向合作伙伴开放的首款模型，芯片制造商AMD已开始使用。首批参与者还包括马自达汽车、游戏开发商Epic Games、电商平台Shopify和云监控服务商Datadog。<br/>
-根据OpenAI发布的新闻稿，部分合作伙伴可以通过Codex等渠道直接使用GPT-Ada。在另一些项目中，OpenAI研究人员会利用仍在研发中的模型为合作伙伴开展实验。<br/>
-OpenAI表示，GPT-Ada已完成包括第三方评估在内的安全和对齐测试。公司暂不打算大范围开放这些模型，但会将其中的部分能力引入面向公众的其他模型。<br/>
-OpenAI联合创始人兼总裁格雷格·布罗克曼（Greg Brockman）在接受采访时表示，与企业合作也有助于了解模型在各行业的实际表现。<br/>
-“在我们不熟悉的领域，有时连我们自己都说不准，模型到底能做到什么程度。”<br/>
-布罗克曼透露，OpenAI已将GPT-Ada用于自研芯片项目，并借助这项技术降低AI模型的运行成本。据OpenAI介绍，在一项测试中，GPT-Ada根据书面技术要求，从零开始设计了一款64位RISC-V中央处理器（CPU）核心。该核心在仿真环境中成功启动了Linux系统，并通过了内存测试。布罗克曼说道：“我很难想象，如果不用这类技术，今后该怎么设计芯片。”OpenAI还让GPT-Ada改写底层代码，以提高Kimi K3.1-Pro模型在英伟达和AMD图形处理器（GPU）上的推理效率。<br/>
-OpenAI的测试结果显示，在处理相同规模的推理请求时，采用GPT-Ada编写的代码可将所需的硬件投入从1亿美元降至最低2800万美元，降幅最高达72%。<br/>
-具体降幅取决于对模型生成速度的要求。这一测试结果已获研究机构SemiAnalysis验证。<br/>
-《堡垒之夜》开发商Epic Games的首席运营官丹尼尔·沃格尔（Daniel Vogel）表示，这项技术将彻底改变公司的内容制作方式。<br/>
-沃格尔透露，过去几周，Epic Games已利用GPT-Ada生成了数万份可直接用于游戏制作的素材。<br/>
-推出Voyager计划也是OpenAI与竞争对手Anthropic争夺企业客户的最新举措。<br/>
-此前有报道称，为改善财务状况、筹备明年上市，OpenAI近期已要求员工优先推进能够在短期内增加营收的项目，扩大用户规模不再是首要目标。布罗克曼表示，OpenAI计划对Voyager提供的模型收费，并坦言GPT-Ada的运行成本并不低。<br/>
-值得注意的是，具体定价可能因用途而异，甚至可能引入收入分成机制。布罗克曼解释道，OpenAI希望在帮助客户取得成功后，也能从中分得一部分收益。双方也可能事先约定一些阶段性目标，在达成这些目标后，OpenAI将获得相应的奖励。“关键是看…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481933">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>zt GPT-Ada来了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481933">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>多边技术控制对齐法案MATCH会带来哪些影响？</title>
@@ -1288,7 +1276,7 @@ OpenAI的测试结果显示，在处理相同规模的推理请求时，采用GP
 <dc:creator>octavia18</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481932</comments>
-<description><![CDATA[<p>多边技术控制对齐法案MATCH会带来哪些影响？手工打磨光刻机镜头是不会很吃香？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481932">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>多边技术控制对齐法案MATCH会带来哪些影响？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481932">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>想在卧室搞一套听音乐的音箱，各位有适合的方案推荐吗</title>
@@ -1298,7 +1286,7 @@ OpenAI的测试结果显示，在处理相同规模的推理请求时，采用GP
 <dc:creator>里欧那多</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481931</comments>
-<description><![CDATA[<p>我看有些方案是接手机连接蓝牙音箱或者手机aux接音箱，但是我想能类似以前的床头音响这类，可以接u盘或者tf卡还有aux和蓝牙输入音源，最好还有个遥控能方便切换歌和和声音大小的，我有好几个蓝牙音箱，感觉音质比我在电脑听差不少，平时用蓝牙耳机睡觉听歌久了耳朵痛，我的一个方案是用一台闲置的音乐手机做前端播放器，输出到小功放再输出到一对2.0音箱，手机接蓝牙遥控器控制切歌不知道是否可以？各位朋友有合适的方案吗？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481931">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>想在卧室搞一套听音乐的音箱，各位有适合的方案推荐吗</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481931">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>追觅是不是已经无限接近倒闭崩溃了？</title>
@@ -1308,8 +1296,7 @@ OpenAI的测试结果显示，在处理相同规模的推理请求时，采用GP
 <dc:creator>pink.floyd</dc:creator>
 <category>全部</category><category>大杂烩</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481930</comments>
-<description><![CDATA[<p>这两天闲鱼买了一个全新的追觅洗地机，想着注册一下，万一保修呢，先关注一个微信号，里面问来问去都是ai回复，要求装一个app，装好后app要求扫码录入机器，我这台机器（T40 pro）机身没有二维码，手动也选择不到这个型号，然后找客服，给了400电话，电话打过去一直排队（期间隔一分钟会问你要不要继续等），这样连续5个循环后，客服也没接听，然后自动挂机。<br/>
-看样子连售后客服都没了。。。真不知道这个学霸创业者是除了什么事，各种行为好像是脑子坏了，听说今年还组织过职工和家属去上海迪士尼，据说花了5k-7k万。。。。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481930">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>追觅是不是已经无限接近倒闭崩溃了？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481930">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>充值 Apple 账户，额外获得 10% 奖励</title>
@@ -1319,8 +1306,7 @@ OpenAI的测试结果显示，在处理相同规模的推理请求时，采用GP
 <dc:creator>wuwen126</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481929</comments>
-<description><![CDATA[<p>有需求的上吧<br/>
-https://mp.weixin.qq.com/s/HQD7lJ__MgrBusl5Oco6Hg</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481929">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>充值 Apple 账户，额外获得 10% 奖励</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481929">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>16G内存，4060显卡，12代英特尔，还能玩AI吗</title>
@@ -1330,7 +1316,7 @@ https://mp.weixin.qq.com/s/HQD7lJ__MgrBusl5Oco6Hg</p><p><a href="https://www.4d4
 <dc:creator>yourpanic</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481927</comments>
-<description><![CDATA[<p>内存升级到32能玩了吗</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481927">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>16G内存，4060显卡，12代英特尔，还能玩AI吗</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481927">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>iOS27.3，点了siri和ai这块会怎么一直在重复更新…</title>
@@ -1340,10 +1326,7 @@ https://mp.weixin.qq.com/s/HQD7lJ__MgrBusl5Oco6Hg</p><p><a href="https://www.4d4
 <dc:creator>jojo4097</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481926</comments>
-<description><![CDATA[<p>还有，怎么把千问改掉？<br/>
-下载<br/>
-(169.91 KB)<br/>
-2026-12-22 11:43</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481926">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>iOS27.3，点了siri和ai这块会怎么一直在重复更新…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481926">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>轻薄本真的变天了，50w的pantherlake玩战地6已经完全不输200w的ps5了</title>
@@ -1353,24 +1336,7 @@ https://mp.weixin.qq.com/s/HQD7lJ__MgrBusl5Oco6Hg</p><p><a href="https://www.4d4
 <dc:creator>tsonglin</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481925</comments>
-<description><![CDATA[<p>现在集显发展的太生猛了，pantherlake这代轻薄本在硬件级xess的加持下，玩战地6已经完全不输ps5了<br/>
-周末孩子跟我抢ps5，突发奇想用ThinkPad x14 u5 338h, 10 xe核心那个玩玩战地6，正好steam上才50块钱跟白给一样。电脑连上sony的ps5摇杆。外接我的32寸4k120hz显示器，<br/>
-1080p有些太糙了，直接2560x1440， 高画质，开了xess质量档 4倍帧生成，很流畅100帧/秒左右。玩起来没有感觉到任何延迟。竟然跟我在ps5上玩没任何差别。设置成xess平衡档4x帧生成的话能干到130帧/秒。完全突破我的想象，以前买过steam上那个黄鸭插帧软件玩红警3，延迟得一塌糊涂，还以为帧生成会导致延迟没法玩fps，没想到xess这种基于xmx硬件计算单元的插帧完全不一样了，颠覆我的旧认知了。<br/>
-下载<br/>
-(562.69 KB)<br/>
-2026-12-22 11:27<br/>
-下载<br/>
-(516.07 KB)<br/>
-2026-12-22 11:27<br/>
-下载<br/>
-(543.27 KB)<br/>
-2026-12-22 11:27<br/>
-下载<br/>
-(701.73 KB)<br/>
-2026-12-22 11:27<br/>
-然后又用另一台magicbook pro14 X7 358h 12xe核心那款试了试，同样设置我靠竟然能4k分辨率流畅玩。<br/>
-轻薄本真的变天了。我很期待明年intel再给来个16个xe核心的集显。<br/>
-这样以后除非极致要求，不怎么需要独显电脑了，把显卡产能都让给搞ai的吧。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481925">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>轻薄本真的变天了，50w的pantherlake玩战地6已经完全不输200w的ps5了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481925">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>安卓有什么本地的个人知识经验积累app么？</title>
@@ -1380,7 +1346,7 @@ https://mp.weixin.qq.com/s/HQD7lJ__MgrBusl5Oco6Hg</p><p><a href="https://www.4d4
 <dc:creator>eistein</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481924</comments>
-<description><![CDATA[<p>比如记录一些个人感想，个人经验，作为以后备查，用微信文件传输助手总不方便。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481924">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>安卓有什么本地的个人知识经验积累app么？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481924">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>大家对未来3到5年，甚至是10年，是悲观还是比较乐观，特别是在ai助力下</title>
@@ -1390,24 +1356,7 @@ https://mp.weixin.qq.com/s/HQD7lJ__MgrBusl5Oco6Hg</p><p><a href="https://www.4d4
 <dc:creator>lcsoton</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481923</comments>
-<description><![CDATA[<p>我先来<br/>
-我个人对未来还是比较乐观的。<br/>
-AI时代和历史上任何一个时代都不同。<br/>
-这个可能是人类星辰大海的起点<br/>
-社会上一众的行业，只要用到电脑的，几乎都可以被替代。<br/>
-唯一可能一时半会替代不了的就是理发师、掏粪工、保洁工、家政钟点工、维修工，这一类的“技工”<br/>
-还有是可以提供情绪价值的东西，美女、陪侍、商务接待、销售<br/>
-之前知乎有一句笑话“电诈人员在ai时代反而生活的很好”<br/>
-但是我还是很乐观。因为<br/>
-对比历史上任何一个时代<br/>
-有没有兵荒马乱：没有<br/>
-有没有自然灾害：没有<br/>
-有没有疾病瘟疫：没有<br/>
-普通人我感觉能做而且性价比最高的事情，就是与时俱进，保持健康<br/>
-生活必需品已经是极低。普通人都可以很好的获取各类食品食物。<br/>
-保持健康，保持心情愉悦、把自己的生命浪费在阳光、沙滩、草坪、尽情的享受生活。<br/>
-汽车代替腿脚，机械替代手臂，ai替代大脑。<br/>
-人只剩下灵魂了。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481923">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>大家对未来3到5年，甚至是10年，是悲观还是比较乐观，特别是在ai助力下</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481923">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>冬至必须吃鲜肉汤圆！</title>
@@ -1417,7 +1366,7 @@ AI时代和历史上任何一个时代都不同。<br/>
 <dc:creator>长泽雅美</dc:creator>
 <category>全部</category><category>大杂烩</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481921</comments>
-<description><![CDATA[<p>什么黑芝麻都是异端！</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481921">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>冬至必须吃鲜肉汤圆！</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481921">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>【分享】一个安卓端的远程桌面工具RdpCast，一键接显示器+键鼠投屏形成随身电脑</title>
@@ -1427,20 +1376,7 @@ AI时代和历史上任何一个时代都不同。<br/>
 <dc:creator>wyvern2000</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481920</comments>
-<description><![CDATA[<p>断断续续一周时间，又搓了一个轮子。<br/>
-一直用手机type-c接单位显示器，相对市面上各种远程工具，还是比较喜欢微软自带的RDP（清晰度好，跑流量低）<br/>
-用扩展屏工具配套微软官方RDP也能用，之前用屏连/屏易连，但升级了手机系统后就出了问题，于是想办法搓一个，目标是一线通自动形成一台PC的效果。<br/>
-初版功能：<br/>
-1. 手机接显示器自动扩展全屏显示，手机默认成为PC的触控板；<br/>
-2. 可切换虚拟键盘或输入法软键盘；<br/>
-3. NAT1网络环境下，Stun穿透获取到的公网IP+端口记录到DNS TXT上（格式：IP : PORT），app可自动解析该域名内嵌的stun ip+端口并接入；<br/>
-4. 手机端的屏幕缩放及WIN10/11原生触控模式兼容；<br/>
-5. 多种分辨率/码流/RDP接入模式配置；<br/>
-6. 投屏过程中可让手机黑屏，保护屏幕。<br/>
-让AI搜刮了一通，底层复用了一个开源工具FreeRDP，目前用的比较顺手了，开源放出：<br/>
-https://github.com/wyvern3000/RdpCast<br/>
-APK下载：<br/>
-https://github.com/wyvern3000/RdpCast/releases/tag/V1.0.12</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481920">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>【分享】一个安卓端的远程桌面工具RdpCast，一键接显示器+键鼠投屏形成随身电脑</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481920">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>如果深圳的房价，能再降一半就好了！</title>
@@ -1450,8 +1386,7 @@ https://github.com/wyvern3000/RdpCast/releases/tag/V1.0.12</p><p><a href="https:
 <dc:creator>猫在裙边</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481919</comments>
-<description><![CDATA[<p>现在还是贵，关外4-6w，关内8-12w<br/>
-大鹏，坪山不算深圳哈，那里没啥产业，通勤相当于我在老家主，去省城上班。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481919">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>如果深圳的房价，能再降一半就好了！</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481919">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>Jeff Bezos的新卡车今天投入量产</title>
@@ -1461,13 +1396,7 @@ https://github.com/wyvern3000/RdpCast/releases/tag/V1.0.12</p><p><a href="https:
 <dc:creator>提拉米苏</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481918</comments>
-<description><![CDATA[<p>下载<br/>
-(1.19 MB)<br/>
-2026-12-22 11:12<br/>
-下载<br/>
-(1.58 MB)<br/>
-2026-12-22 11:12<br/>
-这款起售价为24,950美元的皮卡全车仅使用约800个零部件（远少于传统汽车的约4000个），省去了重型冲压和喷漆车间，以单一配置下线，车主可通过选装贴膜或套件（如改装为29,950美元的五座SUV）进行个性化定制。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481918">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>Jeff Bezos的新卡车今天投入量产</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481918">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>psp使用2小时感受</title>
@@ -1477,21 +1406,7 @@ https://github.com/wyvern3000/RdpCast/releases/tag/V1.0.12</p><p><a href="https:
 <dc:creator>nieqbh</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481917</comments>
-<description><![CDATA[<p>清晰度确实提升很大，但是对焦不锐，总感觉没对上，甜区小<br/>
-头部移动画面会扭曲抖动，屏幕可视角度小，调整头显位置颜色会变化，为了轻薄，光学牺牲得太多了，2片式pancake先天不足，优化也不行<br/>
-快速移动画面会糊，估计是90hz的问题，avp，q3都是120hz<br/>
-所谓的最强播放器thru3D感觉也一般，没觉得比moon好多少，最强3DGS pinch drop在vibe lab里没找到，需要侧载<br/>
-看VR比5年前的XR2方案4k机差别不大，看2D视频差别较大，很清晰了，这是最大的优点，其他没啥了<br/>
-字节太鸡贼，不激活不能用，激活了不能退，不然我就退了<br/>
-下载<br/>
-(524.66 KB)<br/>
-2026-12-22 10:57<br/>
-下载<br/>
-(794.71 KB)<br/>
-2026-12-22 10:57<br/>
-下载<br/>
-(715.21 KB)<br/>
-2026-12-22 10:57</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481917">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>psp使用2小时感受</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481917">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>冬至了，今天记得吃饺子</title>
@@ -1501,10 +1416,7 @@ https://github.com/wyvern3000/RdpCast/releases/tag/V1.0.12</p><p><a href="https:
 <dc:creator>yangds</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481916</comments>
-<description><![CDATA[<p>下载<br/>
-(262.51 KB)<br/>
-2026-12-22 10:51<br/>
-有2只梨</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481916">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>冬至了，今天记得吃饺子</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481916">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>一个反直觉的事情，国内大模型和o还有a两家的差距没有扩大</title>
@@ -1514,10 +1426,7 @@ https://github.com/wyvern3000/RdpCast/releases/tag/V1.0.12</p><p><a href="https:
 <dc:creator>四月风花</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481915</comments>
-<description><![CDATA[<p>o和a的模型确实还在领先。但是，他们的领先的模型，现在只在很少的任务能保持领先了<br/>
-以至于，o和a已经开始想办法搞任务模式而不是token 模式了<br/>
-因为，卖token 他们没什么竞争力了，大家不会因为他们的模型强就愿意付更多的钱买更多的他们的token<br/>
-大家只会在大多数任务使用够用的有性价比的模型，而只会在很少的任务使用更强的更贵的模型</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481915">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>一个反直觉的事情，国内大模型和o还有a两家的差距没有扩大</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481915">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>ng 客户端怎么了</title>
@@ -1527,9 +1436,7 @@ https://github.com/wyvern3000/RdpCast/releases/tag/V1.0.12</p><p><a href="https:
 <dc:creator>beanxu</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481914</comments>
-<description><![CDATA[<p>怎么那么多人说他排版好看，一直在用坚持不换其他的。<br/>
-星搓客户端准备割肉还父了！打造一个船新的客户端！大修大整版本即将上线，精益求精。另外增加即时通讯板块！<br/>
-from 星搓</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481914">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>ng 客户端怎么了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481914">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>面对ai 只要躺平即可。</title>
@@ -1539,7 +1446,7 @@ from 星搓</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481914
 <dc:creator>多啦a梦z</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481913</comments>
-<description><![CDATA[<p>已经不是努力可以解决的了。你要做的 只要吃好喝好 不要忧虑。静等段时间。即可。 想起以前弄论坛端 可是研究了好久 写解析  查资料。弄出来一坨。 现在呢。凭什么别人那么容易。呵呵。平权了。现阶段出来的产品 过小半年  更先进的一用 。又发现是一坨。不如攒好想法。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481913">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>面对ai 只要躺平即可。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481913">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>为什么很多人讨厌许知远  转知乎</title>
@@ -1549,42 +1456,7 @@ from 星搓</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481914
 <dc:creator>石斑鱼</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481912</comments>
-<description><![CDATA[<p>作者：裴元麦<br/>
-链接：<br/>
-https://www.zhihu.com/question/2 ... 2038597176847251224<br/>
-来源：知乎<br/>
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。<br/>
-穿牛仔裤，着人字拖，气质粗犷似野人，痘坑粗大得在脸上栽秧都嫌富余。50岁了，一头乱糟糟长发常年不怎么打理，相貌野蛮，成天<br/>
-在公众面前，在嘉宾面前，摆忧国忧民姿态。<br/>
-我不理解。<br/>
-假如不是因为《十三邀》里的嘉宾各具特色，我绝无可能盯着<br/>
-许知远<br/>
-看。强忍着许知远的脸和神态，我看了多期《十三邀》。<br/>
-许知远提问三板斧：<br/>
-你觉得你的生活有意义吗？<br/>
-你觉得这个时代最大的问题是什么？<br/>
-你有没有觉得自己的生活太轻飘飘了？<br/>
-一开始，我震惊：胆子也太大了，来的嘉宾都是精英啊，人家在各自领域发光，不比你个嘴炮厉害多了。<br/>
-看了几期后，我发现：许知远太偷懒，三五个类似问题，反复追问不同行业的嘉宾，他究竟做功课了么？<br/>
-奇了怪了，我还是对《十三邀》好奇，我继续看：他好像有点上道了，懂得如何提问，视野也开阔了许多。<br/>
-他情商其实颇高，但藏在细节里不刻意让你看到，放眼望去，拧巴依旧是他的标签。<br/>
-2016年，<br/>
-他逮着蔡澜猛问：“读圣贤书，所为何事？这句话困扰你吗？” “你把痛苦藏到哪里去了？” “你一直向前看，是不是回避沉重？”<br/>
-蔡澜是什么人？<br/>
-以吃吃喝喝为人生哲学的蔡澜，不接许知远的招。<br/>
-许知远不死心，反复追问，拼命追问，蔡澜在大众场合，一贯是笑嘻嘻的老顽童形象，此次也被许知远烦得够呛，不看许知远，不搭话，场面一度冷掉，蔡澜只是安静品尝美食。<br/>
-交锋结束，许知远败下阵来，他像个为难80岁老人的小丑。<br/>
-节目组全然保留着这尴尬一幕。<br/>
-2020年，<br/>
-许知远对话女演员郝蕾。郝蕾在业内以真性情著称，演技不错，情绪不太稳定。郝蕾在节目里谈道：“演员你要不真实怎么演呢？大部分人都不真实。” “很多人进来就是为了赚钱呗，名和利最直接。” “红毯上前一天还聊得很好，第二天就装作不认识。<br/>
-聊到原生家庭，郝蕾突然，从专业女演员迅速坍缩成受伤小女孩，她带着哭腔，头歪向一边，双臂环抱着身体，颤抖着声音：“其实，老许我跟你说，你都没问我。别人问我，我也不会说。你知道吗，孩子懂事父母就不懂事。因为我爸、我妈，那个残酷你是不能想象的。真的，你随便问我……” “我想说一些细节……”<br/>
-郝蕾打算，在许知远的镜头下和盘托出最隐秘、最难堪的往事。<br/>
-许知远温柔而坚定，立刻打断她的话：“我们私下聊。”<br/>
-这一刻，镜头前的我很是惊讶：换作别的一些主持人，此刻还不下意识赶紧抓住机会，明天就能做个独家报道。毕竟嘉宾自己主动要讲，并非主持人诱导，公众也抓不住由头。何况还有不少主持人主动引诱嘉宾呢。<br/>
-下意识很难伪装。<br/>
-许知远更关心具体的嘉宾，而不是非要搞个大新闻。爆炸头条，泼天的流量：著名女演员，倾情哭诉原生家庭，独家报道。<br/>
-他不要。<br/>
-我第…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481912">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>为什么很多人讨厌许知远  转知乎</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481912">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>能看油管的哥们可以看看这个节目，一个外国学者眼里中国崛起的意义及影响</title>
@@ -1594,9 +1466,7 @@ https://www.zhihu.com/question/2 ... 2038597176847251224<br/>
 <dc:creator>zydmj</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481911</comments>
-<description><![CDATA[<p>https://youtu.be/wWDG5DGNZiM?si=YoddQLhxtsBGVU-i<br/>
-这标题是我瞎总结的，因为这个WOLFF在这期访谈里讲了太多内容，甚至简单回顾了中国近代史。这个主持人也非常有水平，她没有打断这个老头的讲述，适时抛出问题把话题引导到当前。<br/>
-我用2倍速度看完，花了半小时，受益匪浅。主要是从一个美国学者的视角，好似把我们受教育的结论给印证了一下，中国崛起真如我们被灌输的：我们是蓝星正义的力量，它喷薄欲出，而于世有补。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481911">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>能看油管的哥们可以看看这个节目，一个外国学者眼里中国崛起的意义及影响</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481911">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>论坛里有OPC么</title>
@@ -1606,12 +1476,7 @@ https://www.zhihu.com/question/2 ... 2038597176847251224<br/>
 <dc:creator>xiaotianhu</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481909</comments>
-<description><![CDATA[<p>辞职两年半了<br/>
-最近忙着做OPC，大模型这几个月能干的事儿越来越多，每天都在忙着挣钱<br/>
-感觉论坛上的都少了。<br/>
-这边对AI的认知也有点跟不上了，看很多人的认知，要么AI取代一切人类一败涂地，要么中国AI不行没希望了什么的<br/>
-感觉很难有什么新的认知了，跟不上发展了。<br/>
-过来就是看看大家都在怎么过日子了。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481909">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>论坛里有OPC么</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481909">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>人是三角形分布的，人和人的差别是提问的不同。你看人，让他提问题</title>
@@ -1621,8 +1486,7 @@ https://www.zhihu.com/question/2 ... 2038597176847251224<br/>
 <dc:creator>james200</dc:creator>
 <category>全部</category><category>大杂烩</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481910</comments>
-<description><![CDATA[<p>人是三角形分布的，人和人的差别是提问的不同<br/>
-这个不是说AI提问。说普通中等人之间的差别。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481910">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>人是三角形分布的，人和人的差别是提问的不同。你看人，让他提问题</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481910">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>老的iPad怎么修？</title>
@@ -1632,13 +1496,7 @@ https://www.zhihu.com/question/2 ... 2038597176847251224<br/>
 <dc:creator>eternaltm</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481907</comments>
-<description><![CDATA[<p>12.9第一代全屏，目前屏幕开翘了<br/>
-应该不怎么用，没有理会，现在越翘越开了<br/>
-确认不是电池膨胀的原因，因为翘起来可以看到电池，没有鼓胀起来<br/>
-但电池也不行了，想着还可以继续发挥余热<br/>
-现在一般这样的东西上哪儿去修？<br/>
-若干年没有去过电脑城了<br/>
-Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>老的iPad怎么修？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>有在用iOS“读不舍手”的吗</title>
@@ -1648,8 +1506,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>kanxue</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481906</comments>
-<description><![CDATA[<p>iOS上能订阅书源的阅读软件，我还开了会员订阅，最近一次更新这个软件自宫了，去掉了书源功能。<br/>
-大家还有什么iOS上能用书源的阅读软件给推荐下</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481906">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>有在用iOS“读不舍手”的吗</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481906">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>北京的朋友去捡漏吧</title>
@@ -1659,10 +1516,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>jiandanbill</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481905</comments>
-<description><![CDATA[<p>搞错了，原来只是话筒的钱<br/>
-下载<br/>
-(438.49 KB)<br/>
-2026-12-22 10:11</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481905">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>北京的朋友去捡漏吧</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481905">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>闲鱼无忧卖有坑</title>
@@ -1672,7 +1526,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>lybzone</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481903</comments>
-<description><![CDATA[<p>被扣了什么无忧服务，本来就是论坛交易的，自己没注意看，12315投诉也拿不回来，下次得注意了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481903">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>闲鱼无忧卖有坑</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481903">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>小米的智能插座总是重复上一次的定时。</title>
@@ -1682,8 +1536,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>湖蓝</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481901</comments>
-<description><![CDATA[<p>有一个小米的智能插座，之前给它设了一个定时的，后来就把这个定时给删掉了，重新给它设了一个定时，但是它每次都会把前面的定时都跑一遍，怎么回事？有遇到过吗？<br/>
-就是之前那个定时，比如设的是7点钟开，7:30关。但现在这个定时是6点钟开，6:30关。它会执行6点钟开，六点钟，就是之前那个定时，比如设的是7点钟开，7:30关。但现在这个定时是6点钟开，6:30关。它会执行6点钟开，6:30关，也会执行7点钟开，7:30关，怎么回怎么回事</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481901">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>小米的智能插座总是重复上一次的定时。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481901">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>就算房子跌到现在，房价还是贵，但买不起房或者房少的开心了</title>
@@ -1693,10 +1546,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>爱上一条枪</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481900</comments>
-<description><![CDATA[<p>因为看到买贵房的，买房多的，倒霉了。<br/>
-这就是最朴素的道理。尽管还是买不起房，但是看到那些咬咬牙买了房，被套牢的，跌惨的，觉得自己的生活稍微就好了点，自然就没有人说房价贵了。<br/>
-拿海口举例。现在的新房价格还要12000到17000元。普通民营企业打工收入也就3500 4000.对于买房来说还是很困难的。整体还是很贵。<br/>
-结论就是，政策的预期管理能力还是挺强的。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481900">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>就算房子跌到现在，房价还是贵，但买不起房或者房少的开心了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481900">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>冬至北京金谷园排了 8000 多桌</title>
@@ -1706,10 +1556,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>胡汉山</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481899</comments>
-<description><![CDATA[<p>这排队人数太离谱了，第一次见到这么多排队的店，这饺子是非吃不可吗<br/>
-下载<br/>
-(148.38 KB)<br/>
-2026-12-22 09:20</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481899">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>冬至北京金谷园排了 8000 多桌</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481899">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>腾讯成也微信，败也微信</title>
@@ -1719,9 +1566,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>少年不可欺</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481898</comments>
-<description><![CDATA[<p>因为微信从最初设计的时候是熟人社交，本质上是亲戚朋友圈！<br/>
-结果，随着微信的普及率越来越高，搞得工作和生活的圈子都掺杂在一起！<br/>
-这也就导致微信往哪边发展都不好。。。？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481898">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>腾讯成也微信，败也微信</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481898">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>这期《正文三台》质量仍然很高</title>
@@ -1731,7 +1576,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>xcode</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481896</comments>
-<description><![CDATA[<p>https://www.xiaoyuzhoufm.com/episode/6b24b764b9db55f80b2a53af</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481896">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>这期《正文三台》质量仍然很高</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481896">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>用过特斯拉eap模块帮看看</title>
@@ -1741,10 +1586,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>jun_770</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481897</comments>
-<description><![CDATA[<p>刷到一个做电子硬件的，鼓捣出一个4can方案硬件层面搞定重启的解决方案，好像还是A柱取电，车子可以正常休眠 ，这个靠谱吗<br/>
-下载<br/>
-(157.14 KB)<br/>
-2026-12-22 09:15</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481897">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>用过特斯拉eap模块帮看看</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481897">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>最近老美AI大爆发的一些感受</title>
@@ -1754,11 +1596,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>xiaoxiaosu</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481893</comments>
-<description><![CDATA[<p>逐渐的发现身边用ChatGPT的人越来越多，就因为好用。之前很多人在工作上用kimi，DeepSeek还能半壁江山，但是现在会在工作中大量使用AI的人，必然会科学上网，也大多会选择又便宜又好用的ChatGPT。这一切其实根子还是老美没有上限的各种算力制裁。想想中国似乎成了把老美这个垂垂老矣帝国重新激发活力的对手，人类似乎永远是这样，生于忧患死于安乐。美国从国策上把中国树立为自己的敌人之后，确实政治方面重新聚集了当年二战冷战一样的动员力，特别是美国确实吸引了全世界想要出人头地的人，因为美国就是一个靠霸权剥削全世界其他国家，剥削本国底层，全世界想当人上人的都趋之若鹜，这样一代代积累下来站在社会中上层的骨子里就是一群争强好胜的人。这对于其他国家和本国普通人其实都挺残酷，但是就像当年罗马帝国一样，这一套机制就这么运转下来了。<br/>
-而现在的AI正是美国这套机制运转的集大成者，当年IBM、Oracle这样的软件垄断资本在全世界还没有那么高门槛的情况下，由于当时老美软件业的领先，即使是抽骨吸髓大家也趋之若鹜。直到后来有了Linux慢慢大家才开始用开源，才有了这些传统软件公司的溃败。但是现在这个AI时代，在美式全民体制的支持下，垄断的AI企业手里拿着的有无限的资本，无限的算力，无限的，全世界无限的聪明的脑袋。在欧洲在中国，很多很多聪明的脑袋想要一飞冲天都选择去美国，虽然很多人最终归属是洗盘子，但正是这样1个高智商人群的同时还能吸引到9个廉价劳动力，这恰恰是大殿上那些反派一样的角色所需要的帝国养料。<br/>
-这种无限资源保障下，美国的AI溢出效应已经比较明显了，除去办公编程等常见用途，各种搞研究的，无论文科理工科，几乎都是在用GPT进行研究。大学里面认识的几个研究生清一色都是ChatGPT进行研究，一些搞科研的专业人员也都清一色GPT，而且美国的这些垄断AI甚至在依赖超大算力的基础科学上也都有无限的算力支持。背后更多的是全世界的钱都涌过去，垄断越滚越大。想想老美这一套从经济压制，让钱离开中国再到技术封锁，这一套玩得炉火纯青，效果不可谓不好。<br/>
-以前觉得国内的应用领先一步，但应用是最没有门槛的，最近GPT搞出来的Skydive等一堆东西其实都是应用端发力，其实是不断的在增加用户粘性。国内的算力被卡之后，明显各种新模型发布节奏放缓，因为到了现在这个量级算力已经不是国内一个公司承受了。<br/>
-后续有什么路？个人觉得国内大概率会抱团，超大型算力中心共享AI算力可能是国内大模型厂商不得不走的路，昇腾950现在算力是H200的1/4，960可能是1/2或者更高，但每年100万片的算力和英伟达在美国卖出去的比还是杯水车薪，在光刻机突破前能做的可能就是抱团取暖了。现在都知道大模型厂商是国内AI算力最优先供应的，但这条赛道终究很难，特别是在没有美国那种无限金钱支持的情况下。同时也不得不想起spacex，会讲故事会…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481893">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>最近老美AI大爆发的一些感受</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481893">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>没期待，荣耀X10 NOTE屏幕一泡污</title>
@@ -1768,9 +1606,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>catwang</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481892</comments>
-<description><![CDATA[<p>下载<br/>
-(608.11 KB)<br/>
-2026-12-22 09:02</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481892">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>没期待，荣耀X10 NOTE屏幕一泡污</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481892">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>充电宝鼓包是不是只能扔了？</title>
@@ -1780,7 +1616,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>电饭煲</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481890</comments>
-<description><![CDATA[<p>抽屉里翻出一个2-3年没用的充电宝鼓包了，其实也就用了10次不到。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481890">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>充电宝鼓包是不是只能扔了？</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481890">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>朱瞻基的字</title>
@@ -1790,15 +1626,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>catwang</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481889</comments>
-<description><![CDATA[<p>下载<br/>
-(1.61 MB)<br/>
-2026-12-22 08:46<br/>
-下载<br/>
-(770.41 KB)<br/>
-2026-12-22 08:46<br/>
-下载<br/>
-(680.58 KB)<br/>
-2026-12-22 08:46</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481889">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>朱瞻基的字</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481889">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>又许愿了一个加工小厂的生产发货管理系统</title>
@@ -1808,16 +1636,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>电我</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481887</comments>
-<description><![CDATA[<p>现实中接触到很多个人对外加工的小作坊，他们订单不少，但又找不到合适的管理系统。他们的要求和生产流程很简单，收订单-安排生产-发货-开票。因为是代加工，所以无库存这个环节。根据这样的情况。许愿了一个系统，自动部署在NAS上。<br/>
-分4个角色：<br/>
-1车间主任，仅能看查订单明细（无价格）<br/>
-2老板，仅查看功能<br/>
-3账务，查看功能+编辑开票是否。（账务有专业软件）<br/>
-4管理员，负责录入信息，包括订单发货等。<br/>
-以上是根据实际我工作中遇到的情况和需求所订制。<br/>
-下载<br/>
-(125.18 KB)<br/>
-2026-12-22 08:42</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481887">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>又许愿了一个加工小厂的生产发货管理系统</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481887">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>我看到，很多人理解ai 的思维，对ai和人的关系理解的是错的</title>
@@ -1827,12 +1646,7 @@ Tanzi</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481907">阅�
 <dc:creator>四月风花</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481886</comments>
-<description><![CDATA[<p>有人还在觉得ai是在辅助人，还在觉得是人在用ai<br/>
-这是典型的错误的想法<br/>
-ai被设计的目标，不是【辅助】人的智能，ai的目标是【替代】人的智能。辅助和替代这不是一个概念<br/>
-还有，人在用ai这个理解也是错的。ai被设计的目标是不需要依赖人的智能去用的。目标是自主。所以，用ai只是暂时的一个短暂的阶段。但是大家的目标是，不需要人去用ai，是ai自主完成任务<br/>
-人和ai的关系，更接近于人和人的协作关系，所以是  人  +  ai  的关系，而不是辅助关系，不是 人 × ai<br/>
-这是目前的共识，至于后续的进一步的事，就没人知道了。但是，这两点目前是确定的</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481886">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>我看到，很多人理解ai 的思维，对ai和人的关系理解的是错的</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481886">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>咨询一下外区号码的事情</title>
@@ -1842,8 +1656,7 @@ ai被设计的目标，不是【辅助】人的智能，ai的目标是【替代�
 <dc:creator>vccn2008</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481885</comments>
-<description><![CDATA[<p>咨询一下各位，现在是否有什么靠谱切且高效的外区号码获取途径？<br/>
-目前注册了gpt，plus订阅了，pc端还是需要手机号验证，接码平台一看都是几分钟的，担心二次验证。</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481885">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>咨询一下外区号码的事情</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481885">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>咨询桂林团建餐厅</title>
@@ -1853,7 +1666,7 @@ ai被设计的目标，不是【辅助】人的智能，ai的目标是【替代�
 <dc:creator>sdcolin</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481884</comments>
-<description><![CDATA[<p>各位朋友好！我们公司十几个人，本周五中午到桂林，周六全天游阳朔和漓江，晚上回桂林，周日中午返程。这样周五和周六晚上应该是在桂林市内聚餐。我们计划住桂林的假日酒店。希望各位朋友推荐桂林的餐厅，中档或者稍微高一点的都可以。先谢啦！</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481884">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>咨询桂林团建餐厅</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481884">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>上海清退不合规网约车的现实考验</title>
@@ -1863,24 +1676,7 @@ ai被设计的目标，不是【辅助】人的智能，ai的目标是【替代�
 <dc:creator>tony_127</dc:creator>
 <category>全部</category><category>Discovery</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481883</comments>
-<description><![CDATA[<p>新闻来源：联合早报：<br/>
-https://www.zaobao.com/news/china/story20261221-10185771?ref=home-top-news<br/>
-最近几天，上海人能不能顺利打到车，成了中国网络上的热门话题。<br/>
-一名网民星期天（12月20日）在社媒晒出召车平台截图，称6公里的路程，在追加至豪华车型、车费预估已达195元（人民币，下同，37.8新元）后，仍然叫不到车，最后只能冒雨骑共享单车。也有乘客向媒体反映，通过多平台同时叫车，等候时间仍长达近一小时。<br/>
-这波“打车难”现象，恰逢上海启动新一轮出租车行业整顿。<br/>
-上海时隔31年出台的新版《上海市出租汽车条例》星期天起实施，这是中国首部将巡游出租车（新加坡称德士）和网约车（新加坡称私召车）纳入同一套监管框架的省级地方性法规。<br/>
-条例的核心变化，包括对巡游出租车和网约车实行统一总量调控，并明确网约车司机和车辆必须分别取得从业资格证和运输证，平台也须核验人车资质。<br/>
-上述“人车双证”要求，意味着只有驾驶员证、没有车辆运输证的网约车，无法再像过去那样，以较低成本参与市场竞争。<br/>
-网约车没有取得车辆运输证就上路载客，并非个别现象。《劳动报》去年1月引述上海市人大代表、大众交通集团董事长杨国平指出，上海当时已颁发网约车车辆运输证8万9000件，但每天实际运营的车辆约有11万3000辆。<br/>
-随着新条例落地，网上还流传上海清退了8万辆不合规网约车的消息。上海官方在辟谣相关说法“并不属实”的同时，也表明清退不合规车辆是落实新条例、坚守合规经营底线的必然要求。上海市交通委客运处处长王建军说：“清退不合规车辆，确保合规化，是不会改变的，这个没有任何妥协的余地。”<br/>
-网约车扩张过快 运力供过于求<br/>
-这轮改革背后，是网约车近年快速扩张，市场运力供过于求，司机收入受到挤压。为争夺乘客，平台之间展开价格战，导致行业内卷、进一步压缩利润。<br/>
-与此同时，传统巡游出租车在激烈竞争中逐渐失去优势，面临转型压力。澎湃新闻9月报道称，2017年至2025年间，上海巡游出租车数量从4万6400辆减至2万2200辆，缩减过半；司机月收入则从8000至1万元降至5000至6000元，缩水四成。<br/>
-新规实施后，不少有“双证”的合规网约车司机告诉媒体，竞争环境有所改善，近期营收增加，有人流水实现翻倍；一名巡游出租车司机也说，不合规网约车被清退后，接单明显变快，生意比以前好转。<br/>
-但乘客的体感却不尽相同。不少乘客反映，等车时间明显拉长，甚至遇到乘客同意加价后仍被司机取消订单的情况。<br/>
-《大河报》星期一（21日）凌晨在上海虹桥交通枢纽采访发现，有乘客反映几乎叫不到车，有人等候长达一小时。报道还指出，近两周来，乘客叫车及等待派单的时间明显拉长。<br/>
-对于市民反映的“打车难”问题，王建军回应称，新条例实施初期，运力供应确实存在波动，尤其是在高峰时段和雨天。<br/>
-他说，市交通委已…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481883">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>上海清退不合规网约车的现实考验</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481883">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>z12x lcd可能没有了</title>
@@ -1890,9 +1686,7 @@ https://www.zaobao.com/news/china/story20261221-10185771?ref=home-top-news<br/>
 <dc:creator>huxiaoyin</dc:creator>
 <category>全部</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3481882</comments>
-<description><![CDATA[<p>下载<br/>
-(554.19 KB)<br/>
-2026-12-22 08:17</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481882">阅读原文 / 查看回复</a></p>]]></description>
+<description><![CDATA[<p>z12x lcd可能没有了</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3481882">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 <item>
 <title>最近可以看看的电视剧</title>
