@@ -3,11 +3,29 @@
 <title>每日精选 · 大杂烩</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=38</link>
 <description>大杂烩 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Fri, 01 Jan 2027 12:07:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 14:18:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-38.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>鸡屎果，有喜欢吃的吗？</title>
+<link>https://www.4d4y.com/forum/viewthread.php?tid=3483625</link>
+<guid isPermaLink="false">4d4y-tid-3483625</guid>
+<pubDate>Fri, 01 Jan 2027 14:18:00 +0000</pubDate>
+<dc:creator>yiweiyiwei</dc:creator>
+<category>全部</category><category>大杂烩</category>
+<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483625</comments>
+<description><![CDATA[<p>广州称为鸡屎果，就是番石榴。找到脆甜的特别喜欢吃。今天骑自行车五公里去到附近果园买了十二个，五元一斤，两个人已经吃了五个。<br/>
+有时也会买到味道很一般的。<br/>
+今天天气非常好。<br/>
+下载<br/>
+(552.9 KB)<br/>
+2027-1-1 22:15<br/>
+下载<br/>
+(131.47 KB)<br/>
+2027-1-1 22:17</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483625">阅读原文 / 查看回复</a></p>]]></description>
+</item>
 <item>
 <title>帮忙推荐一下苹果pad和电脑</title>
 <link>https://www.4d4y.com/forum/viewthread.php?tid=3483605</link>
@@ -649,42 +667,5 @@ v1.6.apk<br/>
 <category>全部</category><category>大杂烩</category>
 <comments>https://www.4d4y.com/forum/viewthread.php?tid=3483138</comments>
 <description><![CDATA[<p>年末大戏，有看过的多说两句</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483138">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>人是说死就死啊</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3483118</link>
-<guid isPermaLink="false">4d4y-tid-3483118</guid>
-<pubDate>Tue, 29 Dec 2026 17:59:00 +0000</pubDate>
-<dc:creator>wyfzhuhai</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483118</comments>
-<description><![CDATA[<p>前段时间还看见在直播，突然刷到讣告了<br/>
-下载<br/>
-(1.05 MB)<br/>
-2026-12-30 01:59<br/>
-下载<br/>
-(774.99 KB)<br/>
-2026-12-30 01:59</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483118">阅读原文 / 查看回复</a></p>]]></description>
-</item>
-<item>
-<title>说说AI搞移植的笑话，关于测试</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3483088</link>
-<guid isPermaLink="false">4d4y-tid-3483088</guid>
-<pubDate>Tue, 29 Dec 2026 12:49:00 +0000</pubDate>
-<dc:creator>shamorry</dc:creator>
-<category>全部</category><category>大杂烩</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483088</comments>
-<description><![CDATA[<p>今天又给我的双麒麟平台把席德梅尔的海盗移植过去了。<br/>
-光移植过程本身用了不到300 workbuddy积分，但是测试过程积分烧疯了。<br/>
-AI做无头测试时发现，有段开场即时演算动画，不管是鼠标点击，还是键盘回车，空格，Tab都过不去。<br/>
-它就认为这里出了恶性bug，然后它绕过这段动画，发现读取存档进入游戏，跳过开场动画就没问题。又给搓了一个存档编辑工具。<br/>
-AI认为是音频输出导致的bug。<br/>
-我在忙工作，就信了它的邪，没自己进去看看。不然当场就能告诉它搞错了。<br/>
-后来AI反复无头测试了不知道多少轮，还加了双对比测试。<br/>
-最后它加鼠标点击测试分辨率时，居然发现了，那段动画是选角色，点到角色就可以了。应该是反复移动鼠标截图的时候，发现了，鼠标移到某一块区域，出现了文字对话。<br/>
-我在手机上看到它提醒搞定了的时候，哭笑不得。<br/>
-下班前进去开小船玩了会儿，没发现问题。<br/>
-打包了便携版，晚上或者明天有空就上传发布。<br/>
-Re:Source</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483088">阅读原文 / 查看回复</a></p>]]></description>
 </item>
 </channel></rss>

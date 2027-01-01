@@ -3,63 +3,8 @@
 <title>每日精选 · 推片</title>
 <link>https://www.4d4y.com/forum/forumdisplay.php?fid=2&amp;filter=type&amp;typeid=82</link>
 <description>推片 最近 3 天新帖（纯文字，按发帖时间倒序）</description>
-<lastBuildDate>Tue, 29 Dec 2026 13:53:00 +0000</lastBuildDate>
 <language>zh-CN</language>
 <generator>rss_mvp v4</generator>
 <ttl>15</ttl>
 <atom:link href="https://psterman.github.io/daily-digest/type-82.xml" rel="self" type="application/rss+xml"/>
-<item>
-<title>我用七天时间靠AI修复了1987版忍者神龟</title>
-<link>https://www.4d4y.com/forum/viewthread.php?tid=3483097</link>
-<guid isPermaLink="false">4d4y-tid-3483097</guid>
-<pubDate>Tue, 29 Dec 2026 13:53:00 +0000</pubDate>
-<dc:creator>yuu800</dc:creator>
-<category>全部</category><category>推片</category>
-<comments>https://www.4d4y.com/forum/viewthread.php?tid=3483097</comments>
-<description><![CDATA[<p>家里2.0喜欢看忍者神龟了（其实是我孩子瘾犯了，拖着他一起看）<br/>
-原来下过一个双语版，编码太老了，电视看容易黑屏，清晰度也一般<br/>
-自己在网上找到最清楚的就是美版480P dvd，但清晰度依然不理想，<br/>
-下载<br/>
-(90 KB)<br/>
-2026-12-29 23:41<br/>
-（之前我在网上能找到最清楚的版本）<br/>
-而且有没有中文辽艺的配音，小孩看起来太费劲。<br/>
-忽然想到，为啥不截长补短，自己合成一个呢？<br/>
-虽说视频处理，自己这块也是毫无经验，不过现在有ai事情总觉得想做就能做成，我都没用什么高级ai，就用豆包工作配了个deepseek 4.1 flash就开始了。<br/>
-于是先让它跑了几个方案，开始用的都是些超分模型，发现都不理想，<br/>
-生出来的东西，虽然分辨率高了，但是出来的就一堆高清马赛克。<br/>
-我说你这搞的什么玩意，我用豆包seedance修复的都比这清楚。<br/>
-ai就告诉我那是扩散模型，能凭空补全细节。<br/>
-我又让ai复盘想想有什么更换的方案，于是就找到了topaz starlight的扩散模型，还顺带推了个处理前后的对比视频给我。<br/>
-我一看，这个是真厉害，几乎是脱胎换骨了。<br/>
-下载<br/>
-(288.15 KB)<br/>
-2026-12-29 23:42<br/>
-（starlight效果非常清楚，补了大量细节）<br/>
-但是<br/>
-topaz<br/>
-要付费，我说你给我破解了，ai道德比较高，不给破，<br/>
-闲鱼花1.88 块钱买了个破解版， 我怕有后门，还让ai反编译拆包看看有没有问题。<br/>
-下载<br/>
-(72.1 KB)<br/>
-2026-12-29 23:33<br/>
-本来以为要模拟gui点击的，结果ai发现带命令行的操作输出，那就进入它熟悉的领域了，<br/>
-接下来就是漫长的等待了，我这破4070s只有12g显存，跑一集基本要10个小时，挂了一天多，问题出现了。<br/>
-这里就是国产ai的弱项，持续改进能力不行，跑着跑着任务停了，<br/>
-一问，原来是cpu和gpu分配任务不合理，把显存弄爆了，然后任务就瘫了<br/>
-我就让ai先一个防停的机制，并且隔一个小时发个进度报告到我邮箱，<br/>
-还教育它定期反思总结经验教训，写到文档里，<br/>
-遇到问题、变更任务都要写进这个文档，定期总结也要参考这个文档。<br/>
-定了这些基本的要求，接下来就比较顺了，大约有跑了四天跑完。<br/>
-后来既然做了字幕也得做吧。于是又让ai全网搜集字幕，<br/>
-这个是真厉害，官方字幕、剧本都给它扒拉下来了，全部弄了五份之多，我让它对比校对，自动修正时间轴误差。<br/>
-同时因为中文的配音和英文相差较大，我觉得应该逐字对应，于是让ai听写中文音轨，<br/>
-结果发现一堆错误，手动校对不可能了，就让它对照英文来校对。<br/>
-还有特效字幕，还有超长字幕的处理，经常犯低级错误，<br/>
-常常感觉AI就是一个执行力拉满但是缺乏基础常识的人。<br/>
-这里字幕的事情比其实比之前要麻烦得多，就不赘述了<br/>
-总之又是来来回回两三天，看得我第一集台词几乎都会背了。<br/>
-所幸终于做好了，AI确实能放大个人能力的边界，<br/>
-从前这事儿是…</p><p><a href="https://www.4d4y.com/forum/viewthread.php?tid=3483097">阅读原文 / 查看回复</a></p>]]></description>
-</item>
 </channel></rss>
